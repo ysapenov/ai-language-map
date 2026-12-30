@@ -34,10 +34,10 @@
  },
  "second_pass": {
   "narrow": 947,
-  "wide_done": 2396,
+  "wide_done": 5643,
   "wide_selected": 7077
  },
- "on_map": 15726,
+ "on_map": 15734,
  "eval": {
   "abstract": {
    "lang_p": 0.99,

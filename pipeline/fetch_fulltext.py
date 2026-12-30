@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -27,8 +28,17 @@ def main(src, out):
         url = f"https://aclanthology.org/{pid}.pdf" if r["source"] == "acl" else f"https://export.arxiv.org/pdf/{pid}"
         try:
             req = urllib.request.Request(url, headers={"User-Agent": "ai-language-map research crawler"})
-            with urllib.request.urlopen(req, timeout=90) as resp:
-                pdf = resp.read()
+            try:
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    pdf = resp.read()
+            except urllib.error.HTTPError as e:
+                # export.arxiv.org answers 404 for some ids without a version; the v1 PDF is there
+                if e.code != 404 or r["source"] == "acl":
+                    raise
+                time.sleep(3.5)
+                req = urllib.request.Request(url + "v1", headers={"User-Agent": "ai-language-map research crawler"})
+                with urllib.request.urlopen(req, timeout=90) as resp:
+                    pdf = resp.read()
             with tempfile.NamedTemporaryFile(suffix=".pdf") as fh:
                 fh.write(pdf)
                 fh.flush()
