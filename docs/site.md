@@ -1,6 +1,6 @@
 # Site specification (MVP)
 
-Static site on GitHub Pages: plain HTML and D3 (no build step), country shapes from Natural Earth 1:50m. `pipeline/export_site.py` writes the data to `site/data/`; `.github/workflows/pages.yml` publishes `site/` on every push to main once Pages is set to "GitHub Actions" in the repository settings.
+Static site on GitHub Pages: plain HTML and D3 (no build step), country shapes from Natural Earth 1:50m. `pipeline/export_site.py` writes the data to `site/data/`; `.github/workflows/pages.yml` publishes `site/` at https://ysapenov.github.io/ai-language-map/ on every push to main once Pages is set to "GitHub Actions" in the repository settings. While Pages publishes from the main branch instead, the root `index.html` redirects to `site/`. All paths in the site are relative, so it works under `/ai-language-map/`. A personal page at https://ysapenov.github.io/ would live in a separate repository named `ysapenov.github.io`; this project site stays at `/ai-language-map/` either way.
 
 Run locally: `python -m http.server -d site 8000`, then open http://localhost:8000.
 
