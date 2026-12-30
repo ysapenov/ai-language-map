@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301630";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301635";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([
@@ -48,6 +48,7 @@ const tip = document.getElementById("tip");
 function tooltipHtml(iso, name) {
   const c = summary.countries[iso];
   if (!c) return `<h3>${escapeHtml(name)}</h3><div class="muted">No state language on record</div>`;
+  if (!c.language_code) return `<h3>${escapeHtml(c.name)}</h3><div class="muted">Not enough reliable data on the most spoken language, so no language is shown. See its languages on the Languages page.</div>`;
   const n = count(c);
   const max = Math.max(1, ...Object.values(c.categories));
   const cats = Object.entries(c.categories).map(([k, v]) =>

@@ -130,7 +130,8 @@ def main(lm_dir, glotto_csv, db, out_dir):
         pool = sorted(pool, key=lambda e: (e["speakers"] or 0), reverse=True)
         n_official_non_en = len({macro(e["code"]) for e in cand if e["official"] and macro(e["code"]) != ENGLISH})
         if ov:
-            code, rule = ov["language"], f"override: {ov['reason']}"
+            # an empty language in an override means "not enough data": the country is shown grey
+            code, rule = (ov["language"] or None), f"override: {ov['reason']}"
         elif pool:
             code = macro(pool[0]["code"])
             rule = tier if not non_en or len(non_en) == len(official) else f"{tier}, non-English preferred"
