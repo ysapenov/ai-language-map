@@ -1,0 +1,101 @@
+paper_id,source,title,url,pub_date,stratum
+2020.emnlp-main.105,acl,Learning from Task Descriptions,https://aclanthology.org/2020.emnlp-main.105/,2020-11-01,high_resource
+2020.trac-1.10,acl,Scmhl5 at TRAC-2 Shared Task on Aggression Identification: Bert Based Ensemble Learning Approach,https://aclanthology.org/2020.trac-1.10/,2020-05-01,high_resource
+2022.lrec-1.244,acl,ArMIS - The Arabic Misogyny and Sexism Corpus with Annotator Subjective Disagreements,https://aclanthology.org/2022.lrec-1.244/,2022-06-01,high_resource
+2023.eacl-main.47,acl,ViHOS: Hate Speech Spans Detection for Vietnamese,https://aclanthology.org/2023.eacl-main.47/,2023-05-01,high_resource
+2024.clicit-1.77,acl,Minerva LLMs: The First Family of Large Language Models Trained from Scratch on Italian Data,https://aclanthology.org/2024.clicit-1.77/,2024-12-01,high_resource
+2024.findings-naacl.198,acl,COMMIT: Code-Mixing English-Centric Large Language Model for Multilingual Instruction Tuning,https://aclanthology.org/2024.findings-naacl.198/,2024-06-01,high_resource
+2024.icon-1.30,acl,LangBot-Language Learning Chatbot,https://aclanthology.org/2024.icon-1.30/,2024-12-01,high_resource
+2025.coling-main.2,acl,The PRECOM-SM Corpus: Gambling in Spanish Social Media,https://aclanthology.org/2025.coling-main.2/,2025-01-01,high_resource
+2026.aiwolfdial-1.11,acl,Fine-Grained Absolute Evaluation of Utterance Naturalness in Japanese AIWolf Dialogue: An Agreement Analysis between Human Annotators and LLM Judges,https://aclanthology.org/2026.aiwolfdial-1.11/,2026-10-01,high_resource
+2026.eacl-long.46,acl,"Cetvel: A Unified Benchmark for Evaluating Language Understanding, Generation and Cultural Capacity of LLMs for Turkish",https://aclanthology.org/2026.eacl-long.46/,2026-03-01,high_resource
+2026.emnlp-main.2467,acl,Jury Duty: Calibration and Orientation Failures in MLLM-as-a-Judge Under Cultural Ambiguity,https://aclanthology.org/2026.emnlp-main.2467/,2026-10-01,high_resource
+2026.findings-emnlp.232,acl,Not Truly Multilingual: Script Consistency as a Missing Dimension in VLM Evaluation,https://aclanthology.org/2026.findings-emnlp.232/,2026-10-01,high_resource
+2026.lrec-1.122,acl,Developing the German Medical Text Corpus (GeMTeX): Legal Compliance and Semantic Enrichment,https://aclanthology.org/2026.lrec-1.122/,2026-05-01,high_resource
+2026.neollm-1.1,acl,"From 124 Million Tokens to 1,021 Neologisms: A Large-Scale Pipeline for Automatic Neologism Detection",https://aclanthology.org/2026.neollm-1.1/,2026-05-01,high_resource
+2026.silkroadnlp-1.7,acl,ParsCORE: The Persian Corpus of Online Registers,https://aclanthology.org/2026.silkroadnlp-1.7/,2026-03-01,high_resource
+2112.10668,arxiv,Few-shot Learning with Multilingual Language Models,https://arxiv.org/abs/2112.10668,2021-12-20,high_resource
+2204.12710,arxiv,CREER: A Large-Scale Corpus for Relation Extraction and Entity Recognition,https://arxiv.org/abs/2204.12710,2022-04-27,high_resource
+2209.06422,arxiv,Language Chameleon: Transformation analysis between languages using Cross-lingual Post-training based on Pre-trained language models,https://arxiv.org/abs/2209.06422,2022-09-14,high_resource
+2302.00856,arxiv,idT5: Indonesian Version of Multilingual T5 Transformer,https://arxiv.org/abs/2302.00856,2023-02-02,high_resource
+2302.09303,arxiv,Stress Test for BERT and Deep Models: Predicting Words from Italian Poetry,https://arxiv.org/abs/2302.09303,2023-01-21,high_resource
+2310.14602,arxiv,Generative Pre-trained Transformer for Vietnamese Community-based COVID-19 Question Answering,https://arxiv.org/abs/2310.14602,2023-10-23,high_resource
+2407.17479,arxiv,"The #Somos600M Project: Generating NLP resources that represent the diversity of the languages from LATAM, the Caribbean, and Spain",https://arxiv.org/abs/2407.17479,2024-07-01,high_resource
+2409.06820,arxiv,PingPong: A Benchmark for Role-Playing Language Models with User Emulation and Multi-Model Evaluation,https://arxiv.org/abs/2409.06820,2024-09-10,high_resource
+2507.14693,arxiv,Rethinking Suicidal Ideation Detection: A Trustworthy Annotation Framework and Cross-Lingual Model Evaluation,https://arxiv.org/abs/2507.14693,2025-07-19,high_resource
+2508.07295,arxiv,CCFQA: A Benchmark for Cross-Lingual and Cross-Modal Speech and Text Factuality Evaluation,https://arxiv.org/abs/2508.07295,2025-08-10,high_resource
+2509.22472,arxiv,Evaluating the Limits of Large Language Models in Multilingual Legal Reasoning,https://arxiv.org/abs/2509.22472,2025-09-26,high_resource
+2511.18487,arxiv,InstructAudio: Unified speech and music generation with natural language instruction,https://arxiv.org/abs/2511.18487,2025-11-23,high_resource
+2606.28796,arxiv,Structure-Preserving Document Translation via Multi-Stage LLM Pipeline: A Case Study in Marathi,https://arxiv.org/abs/2606.28796,2026-06-27,high_resource
+2607.10268,arxiv,Language Re-generation: An investigation into information locality effects on reconstruction,https://arxiv.org/abs/2607.10268,2026-07-11,high_resource
+2611.22219,arxiv,Fine-Grained Japanese Clinical Named Entity Recognition: A Controlled Comparison of BERT and Open-Weight Large Language Models,https://arxiv.org/abs/2611.22219,2026-11-17,high_resource
+2012.04307,arxiv,Cross-lingual Transfer of Abstractive Summarizer to Less-resource Language,https://arxiv.org/abs/2012.04307,2020-12-08,low_resource
+2020.lrec-1.719,acl,Are White Ravens Ever White? - Non-Literal Adjective-Noun Phrases in Polish,https://aclanthology.org/2020.lrec-1.719/,2020-05-01,low_resource
+2022.computel-1.14,acl,"Using Speech and NLP Resources to build an iCALL platform for a minority language, the story of An Scéalaí, the Irish experience to date",https://aclanthology.org/2022.computel-1.14/,2022-05-01,low_resource
+2023.emnlp-main.671,acl,BERTie Bott’s Every Flavor Labels: A Tasty Introduction to Semantic Role Labeling for Galician,https://aclanthology.org/2023.emnlp-main.671/,2023-12-01,low_resource
+2024.emnlp-main.317,acl,NLEBench+NorGLM: A Comprehensive Empirical Analysis and Benchmark Dataset for Generative Language Models in Norwegian,https://aclanthology.org/2024.emnlp-main.317/,2024-11-01,low_resource
+2024.findings-acl.269,acl,MRL Parsing Without Tears: The Case of Hebrew,https://aclanthology.org/2024.findings-acl.269/,2024-08-01,low_resource
+2024.lrec-main.1236,acl,RoCode: A Dataset for Measuring Code Intelligence from Problem Definitions in Romanian,https://aclanthology.org/2024.lrec-main.1236/,2024-05-01,low_resource
+2025.ijcnlp-short.36,acl,Can Language Models Handle a Non-Gregorian Calendar? The Case of the Japanese wareki,https://aclanthology.org/2025.ijcnlp-short.36/,2025-12-01,low_resource
+2025.wmt-1.101,acl,ANVITA : A Multi-pronged Approach for Enhancing Machine Translation of Extremely Low-Resource Indian Languages,https://aclanthology.org/2025.wmt-1.101/,2025-11-01,low_resource
+2026.abjadnlp-1.31,acl,OMAN-SPEECH: A Multi-Layer Annotated Speech Corpus for Omani Arabic Dialects,https://aclanthology.org/2026.abjadnlp-1.31/,2026-03-01,low_resource
+2026.acl-long.1580,acl,KinyaProp: Fine-Grained Propaganda Annotation in Kinyarwanda,https://aclanthology.org/2026.acl-long.1580/,2026-07-01,low_resource
+2026.chipsal-1.33,acl,EthosAI@CHiPSAL2026: Hate and Sentiment Understanding in Low-Resource Memes Using a Multimodal Approach,https://aclanthology.org/2026.chipsal-1.33/,2026-05-01,low_resource
+2026.lrec-1.916,acl,Towards the Morphological Annotation of North Markian (Low German),https://aclanthology.org/2026.lrec-1.916/,2026-05-01,low_resource
+2026.semeval-1.210,acl,DeepSemantics at SemEval-2026 Task 9: Label-Wise Optimization with Adaptive Focal Loss for Polarization Manifestation Identification,https://aclanthology.org/2026.semeval-1.210/,2026-07-01,low_resource
+2026.sigul-1.21,acl,Evaluating Nepali NER and POS Tagging Models on the Achhami Dialect,https://aclanthology.org/2026.sigul-1.21/,2026-05-01,low_resource
+2026.wmt-main.80,acl,Krosny at WMT26 General Translation Task: Dictionary Augmentation and Iterative Refinement for English–Belarusian Translation,https://aclanthology.org/2026.wmt-main.80/,2026-10-01,low_resource
+2102.09866,arxiv,KBCNMUJAL@HASOC-Dravidian-CodeMix-FIRE2020: Using Machine Learning for Detection of Hate Speech and Offensive Code-Mixed Social Media text,https://arxiv.org/abs/2102.09866,2021-02-19,low_resource
+2107.14336,arxiv,IIITG-ADBU@HASOC-Dravidian-CodeMix-FIRE2020: Offensive Content Detection in Code-Mixed Dravidian Text,https://arxiv.org/abs/2107.14336,2021-07-29,low_resource
+2212.08550,arxiv,Fine-grained Czech News Article Dataset: An Interdisciplinary Approach to Trustworthiness Analysis,https://arxiv.org/abs/2212.08550,2022-12-16,low_resource
+2409.12386,arxiv,Channel-Aware Domain-Adaptive Generative Adversarial Network for Robust Speech Recognition,https://arxiv.org/abs/2409.12386,2024-09-19,low_resource
+2410.03718,arxiv,Performance Evaluation of Tokenizers in Large Language Models for the Assamese Language,https://arxiv.org/abs/2410.03718,2024-09-28,low_resource
+2501.12826,arxiv,Open or Closed LLM for Lesser-Resourced Languages? Lessons from Greek,https://arxiv.org/abs/2501.12826,2025-01-22,low_resource
+2601.16113,arxiv,synthocr-gen: A synthetic ocr dataset generator for low-resource languages- breaking the data barrier,https://arxiv.org/abs/2601.16113,2026-01-22,low_resource
+2602.16811,arxiv,Evaluating Monolingual and Multilingual Large Language Models for Greek Question Answering: The DemosQA Benchmark,https://arxiv.org/abs/2602.16811,2026-02-18,low_resource
+2606.15510,arxiv,AthDGC: An Open Diachronic Greek Treebank with Indo-European Parallels,https://arxiv.org/abs/2606.15510,2026-06-13,low_resource
+2606.31642,arxiv,Tone-Conditioned Curriculum Learning for Low-Resource Bantu Speech Recognition,https://arxiv.org/abs/2606.31642,2026-06-30,low_resource
+2607.24352,arxiv,Retrieval-Augmented Large Language Models as Components of Cognitive Computing architecture for Regulatory Knowledge Management,https://arxiv.org/abs/2607.24352,2026-07-27,low_resource
+2607.25953,arxiv,Polistemics: Evaluating LLMs as Information Mediators in Politics & Elections,https://arxiv.org/abs/2607.25953,2026-07-28,low_resource
+2610.10592,arxiv,Wieszcz-XIX: A 3.1-Billion-Word Corpus of Pre-1918 Polish and Temporally Bounded Language Models Trained From Scratch,https://arxiv.org/abs/2610.10592,2026-10-06,low_resource
+2610.19190,arxiv,NEPSEE: A Double-Annotated Benchmark for Nepali Sentiment Analysis,https://arxiv.org/abs/2610.19190,2026-10-13,low_resource
+2020.acl-main.653,acl,MLQA: Evaluating Cross-lingual Extractive Question Answering,https://aclanthology.org/2020.acl-main.653/,2020-07-01,multilingual
+2020.coling-main.163,acl,Detecting de minimis Code-Switching in Historical German Books,https://aclanthology.org/2020.coling-main.163/,2020-12-01,multilingual
+2020.wmt-1.96,acl,Ixamed’s submission description for WMT20 Biomedical shared task: benefits and limitations of using terminologies for domain adaptation,https://aclanthology.org/2020.wmt-1.96/,2020-11-01,multilingual
+2021.dravidianlangtech-1.3,acl,Towards Offensive Language Identification for Dravidian Languages,https://aclanthology.org/2021.dravidianlangtech-1.3/,2021-04-01,multilingual
+2025.coling-main.641,acl,Beyond Film Subtitles: Is YouTube the Best Approximation of Spoken Vocabulary?,https://aclanthology.org/2025.coling-main.641/,2025-01-01,multilingual
+2025.mtsummit-1.44,acl,"Optimising ChatGPT for creativity in literary translation: A case study from English into Dutch, Chinese, Catalan and Spanish",https://aclanthology.org/2025.mtsummit-1.44/,2025-06-01,multilingual
+2026.emnlp-main.817,acl,Translation-Induced Label Drift in Natural Language Inference: Evidence from Nine Languages,https://aclanthology.org/2026.emnlp-main.817/,2026-10-01,multilingual
+2026.semeval-1.454,acl,"SemEval-2026 Task 1: MWAHAHA, Models Write Automatic Humor And Humans Annotate",https://aclanthology.org/2026.semeval-1.454/,2026-07-01,multilingual
+2306.08999,arxiv,Voting Booklet Bias: Stance Detection in Swiss Federal Communication,https://arxiv.org/abs/2306.08999,2023-06-15,multilingual
+2307.07331,arxiv,How Different Is Stereotypical Bias Across Languages?,https://arxiv.org/abs/2307.07331,2023-07-14,multilingual
+2307.10814,arxiv,Cross-Corpus Multilingual Speech Emotion Recognition: Amharic vs. Other Languages,https://arxiv.org/abs/2307.10814,2023-07-20,multilingual
+2405.17840,arxiv,Benchmarks Underestimate the Readiness of Multi-lingual Dialogue Agents,https://arxiv.org/abs/2405.17840,2024-05-28,multilingual
+2409.13747,arxiv,Machine Translation with Large Language Models: Decoder Only vs. Encoder-Decoder,https://arxiv.org/abs/2409.13747,2024-09-12,multilingual
+2411.13775,arxiv,"Benchmarking GPT-4 against Human Translators: A Comprehensive Evaluation Across Languages, Domains, and Expertise Levels",https://arxiv.org/abs/2411.13775,2024-11-21,multilingual
+2606.30312,arxiv,DialogPII: A multilingual dataset of synthetic dialog transcripts to detect personal information,https://arxiv.org/abs/2606.30312,2026-06-29,multilingual
+2010.01693,arxiv,DLGNet-Task: An End-to-end Neural Network Framework for Modeling Multi-turn Multi-domain Task-Oriented Dialogue,https://arxiv.org/abs/2010.01693,2020-10-04,no_language
+2020.emnlp-main.412,acl,Simple Data Augmentation with the Mask Token Improves Domain Adaptation for Dialog Act Tagging,https://aclanthology.org/2020.emnlp-main.412/,2020-11-01,no_language
+2022.lrec-1.735,acl,Image Description Dataset for Language Learners,https://aclanthology.org/2022.lrec-1.735/,2022-06-01,no_language
+2024.lrec-main.960,acl,mALBERT: Is a Compact Multilingual BERT Model Still Worth It?,https://aclanthology.org/2024.lrec-main.960/,2024-05-01,no_language
+2025.acl-long.1327,acl,A Dual-Perspective NLG Meta-Evaluation Framework with Automatic Benchmark and Better Interpretability,https://aclanthology.org/2025.acl-long.1327/,2025-07-01,no_language
+2025.acl-long.306,acl,LLaMAs Have Feelings Too: Unveiling Sentiment and Emotion Representations in LLaMA Models Through Probing,https://aclanthology.org/2025.acl-long.306/,2025-07-01,no_language
+2026.emnlp-main.524,acl,One Size Does Not Fit All: Token-Wise Adaptive Compression for KV Cache,https://aclanthology.org/2026.emnlp-main.524/,2026-10-01,no_language
+2026.teachingnlp-1.6,acl,Teaching NLP in the AI Era: Experiences from the University of Latvia,https://aclanthology.org/2026.teachingnlp-1.6/,2026-03-01,no_language
+2026.woah-1.20,acl,Evaluating Automatically Inferred Linguistic Perspective as an Auxiliary Signal for Toxicity Detection,https://aclanthology.org/2026.woah-1.20/,2026-10-01,no_language
+2302.05852,arxiv,"""Why is this misleading?"": Detecting News Headline Hallucinations with Explanations",https://arxiv.org/abs/2302.05852,2023-02-12,no_language
+2310.01846,arxiv,Benchmarking and Improving Generator-Validator Consistency of Language Models,https://arxiv.org/abs/2310.01846,2023-10-03,no_language
+2411.03397,arxiv,SAUCE: Synchronous and Asynchronous User-Customizable Environment for Multi-Agent LLM Interaction,https://arxiv.org/abs/2411.03397,2024-11-05,no_language
+2412.07961,arxiv,Forking Paths in Neural Text Generation,https://arxiv.org/abs/2412.07961,2024-12-10,no_language
+2412.14771,arxiv,ALKAFI-LLAMA3: Fine-Tuning LLMs for Precise Legal Understanding in Palestine,https://arxiv.org/abs/2412.14771,2024-12-19,no_language
+2508.14146,arxiv,MMReview: A Multidisciplinary and Multimodal Benchmark for LLM-Based Peer Review Automation,https://arxiv.org/abs/2508.14146,2025-08-19,no_language
+2005.00480,arxiv,Regex Queries over Incomplete Knowledge Bases,https://arxiv.org/abs/2005.00480,2020-05-01,out_of_scope
+2021.sigtyp-1.8,acl,Measuring Prefixation and Suffixation in the Languages of the World,https://aclanthology.org/2021.sigtyp-1.8/,2021-06-01,out_of_scope
+2022.findings-emnlp.211,acl,Mitigating Covertly Unsafe Text within Natural Language Systems,https://aclanthology.org/2022.findings-emnlp.211/,2022-12-01,out_of_scope
+2022.lchange-1.10,acl,Caveats of Measuring Semantic Change of Cognates and Borrowings using Multilingual Word Embeddings,https://aclanthology.org/2022.lchange-1.10/,2022-05-01,out_of_scope
+2023.mtsummit-users.17,acl,Brand Consistency for Multilingual E-commerce Machine Translation,https://aclanthology.org/2023.mtsummit-users.17/,2023-09-01,out_of_scope
+2024.findings-eacl.116,acl,CMA-R: Causal Mediation Analysis for Explaining Rumour Detection,https://aclanthology.org/2024.findings-eacl.116/,2024-03-01,out_of_scope
+2109.06736,arxiv,"Sequential Modelling with Applications to Music Recommendation, Fact-Checking, and Speed Reading",https://arxiv.org/abs/2109.06736,2021-09-11,out_of_scope
+2510.21652,arxiv,AstaBench: Rigorous Benchmarking of AI Agents with a Scientific Research Suite,https://arxiv.org/abs/2510.21652,2025-10-24,out_of_scope
+2609.04962,arxiv,Why We Care About Understanding: Competence through Predictive Compression,https://arxiv.org/abs/2609.04962,2026-09-04,out_of_scope
+2612.42043,arxiv,Hy3DUniverse: Benchmarking Coding Agents for 3D Creation,https://arxiv.org/abs/2612.42043,2026-12-25,out_of_scope
