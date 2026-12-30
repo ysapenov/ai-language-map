@@ -70,7 +70,7 @@ Charts are by month. `year_only` papers are counted in yearly totals and listed 
 - Public benchmark: 431 papers, 62 languages (Gagnier & Kirubakaran, EACL 2026 SRW).
 - Metrics: exact match, Jaccard, micro/macro F1, also by resource class (Joshi et al., 2020).
 - Pilot (stage 4, provisional until the owner check): abstract-only tags against the full-text gold set agree on scope for 95 of 100 papers. Studied languages have precision 0.99 but recall 0.48, because abstracts of multilingual papers say "N languages" without listing them and English is often left implicit. Categories reach F1 0.89. So the full run tags abstracts first and sends papers marked `language_not_stated` or `many_languages`, or whose abstract says "multilingual", "cross-lingual" or "languages" (69% of in-scope pilot papers), to a second pass over an excerpt of the full text. With that pass, language recall on the gold set rose to 0.96 at precision 1.00 (provisional; gold and second pass were both made by Claude from the same text).
-- Edge cases settled for now, to confirm with the owner: speech-only models without a pretrained text LM are out of scope; dataset papers without a pretrained LM are in scope; all languages in a pre-training mix count as studied; Arabic and Chinese varieties fold into one map language.
+- Edge cases: speech-only papers count (owner's decision, Dec 30, 2026) on the same terms as text papers, see `gold/GUIDELINES.md`; dataset papers without a pretrained LM are in scope; all languages in a pre-training mix count as studied; Arabic and Chinese varieties fold into one map language. 10 pilot papers and 3 gold papers were relabelled for the speech rule (field `relabel`).
 
 ## Data model
 

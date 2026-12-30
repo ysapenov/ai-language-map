@@ -132,10 +132,10 @@ These 20 come from the 100-paper gold set (`gold.jsonl`), labelled by Claude fro
 
 ## 17. [InstructAudio: Unified speech and music generation with natural language instruction](https://arxiv.org/abs/2511.18487)
 
-- **In scope:** no · **confidence:** low · group: high_resource
+- **In scope:** yes (speech rule) · **confidence:** low · group: high_resource
 - **Studied languages:** English (eng), Chinese (zho)
 - **Mentioned only:** —
-- **Categories:** — · **generative LLM:** yes
+- **Categories:** task_finetuning · **generative LLM:** yes
 - **Why:** Speech/music generation (TTS/TTM) diffusion model trained on English and Chinese audio; Qwen2.5-7B used only as frozen instruction encoder; not LM research on a language.
 
 ## 18. [Structure-Preserving Document Translation via Multi-Stage LLM Pipeline: A Case Study in Marathi](https://arxiv.org/abs/2606.28796)
@@ -148,10 +148,10 @@ These 20 come from the 100-paper gold set (`gold.jsonl`), labelled by Claude fro
 
 ## 19. [Tone-Conditioned Curriculum Learning for Low-Resource Bantu Speech Recognition](https://arxiv.org/abs/2606.31642)
 
-- **In scope:** no · **confidence:** low · group: low_resource
+- **In scope:** yes (speech rule) · **confidence:** low · group: low_resource
 - **Studied languages:** Zulu (zul), Xhosa (xho), Southern Sotho (sot), Tswana (tsn), Venda (ven), Tsonga (tso)
 - **Mentioned only:** —
-- **Categories:** — · **generative LLM:** no
+- **Categories:** task_finetuning, evaluation · **generative LLM:** no
 - **Why:** Speech-only ASR: fine-tunes Whisper, W2V-BERT, MMS speech models on Swivuriso and NCHLT for 6 Southern Bantu languages; no text language model. Borderline if speech foundation models count.
 
 ## 20. [Why We Care About Understanding: Competence through Predictive Compression](https://arxiv.org/abs/2609.04962)
