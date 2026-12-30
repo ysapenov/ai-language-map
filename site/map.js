@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301621";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301623";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([
@@ -26,11 +26,19 @@ const fmtSpk = s => s >= 1e6 ? (s / 1e6).toLocaleString("en", { maximumFractionD
 
 // red -> yellow -> green (owner's choice): red = fewest papers, green = most.
 // 12 quantile steps, 4 shades of each colour; about the same number of countries per step.
-const RAMP = [
+const RYG = [
   "#7f0000", "#b30000", "#e34a33", "#fc8d59",   // reds, darkest = fewest
   "#f9a825", "#fbc02d", "#fdd835", "#fff176",   // yellows
   "#c5e1a5", "#8bc34a", "#43a047", "#1b5e20",   // greens, darkest = most
 ];
+// colour-blind-safe option: viridis, one perceptual ramp from dark purple (fewest) to yellow (most),
+// readable with red-green colour blindness and in greyscale
+const VIRIDIS = d3.range(12).map(i => d3.interpolateViridis(i / 11));
+const cb = document.getElementById("f-cb");
+const store = { get: k => { try { return localStorage.getItem(k); } catch { return null; } },
+                set: (k, v) => { try { localStorage.setItem(k, v); } catch { /* private mode */ } } };
+cb.checked = store.get("palette") === "viridis";
+let RAMP = cb.checked ? VIRIDIS : RYG;
 const width = 960, height = 500;
 const proj = d3.geoNaturalEarth1().fitSize([width, height], world);
 const path = d3.geoPath(proj);
@@ -154,5 +162,10 @@ document.querySelectorAll("#tbl th").forEach(th => th.querySelector("button").ad
 gen.addEventListener("change", draw);
 few.addEventListener("change", draw);
 mRaw.addEventListener("change", draw);
+cb.addEventListener("change", () => {
+  RAMP = cb.checked ? VIRIDIS : RYG;
+  store.set("palette", cb.checked ? "viridis" : "default");
+  draw();
+});
 mNorm.addEventListener("change", draw);
 draw();

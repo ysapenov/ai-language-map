@@ -1,4 +1,4 @@
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301621";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301623";
 
 document.getElementById("hdr").innerHTML = header("Languages");
 const [data, summary] = await Promise.all([
