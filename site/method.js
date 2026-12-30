@@ -1,4 +1,4 @@
-import { header } from "./common.js?v=202612301654";
+import { header } from "./common.js?v=202612301720";
 document.getElementById("hdr").innerHTML = header("Method");
 
 const LABELS = { arxiv_submission: "arXiv submission", proceedings_month: "proceedings month",

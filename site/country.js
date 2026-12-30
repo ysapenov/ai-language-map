@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301654";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301720";
 
 document.getElementById("hdr").innerHTML = header("");
 const params = new URLSearchParams(location.search);
