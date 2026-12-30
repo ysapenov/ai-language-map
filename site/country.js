@@ -1,15 +1,15 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301529";
 
 document.getElementById("hdr").innerHTML = header("");
 const iso = new URLSearchParams(location.search).get("c");
-const summary = await fetch("data/summary.json").then(r => r.json());
+const summary = await fetch("data/summary.json", { cache: "no-cache" }).then(r => r.json());
 const c = summary.countries[iso];
 if (!c) { document.getElementById("title").textContent = "Unknown country"; throw new Error("unknown country"); }
 document.title = `LLM research in ${c.language} — ${c.name}`;
 document.getElementById("title").textContent = `${c.name}: ${c.language}`;
 document.getElementById("draft").textContent = summary.status === "draft" ? `Draft data (${summary.generated}). ${summary.note}` : "";
-const data = c.papers ? await fetch(`data/language/${c.language_code}.json`).then(r => r.json()) : { papers: [], year_only: 0 };
+const data = c.papers ? await fetch(`data/language/${c.language_code}.json`, { cache: "no-cache" }).then(r => r.json()) : { papers: [], year_only: 0 };
 const gen = document.getElementById("f-gen"), few = document.getElementById("f-few");
 const tip = document.getElementById("tip");
 const PAGE = 200;

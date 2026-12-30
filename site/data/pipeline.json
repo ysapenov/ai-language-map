@@ -1,0 +1,53 @@
+{
+ "generated": "2026-12-30",
+ "collected": {
+  "total": 156815,
+  "acl": 76993,
+  "arxiv_only": 79822,
+  "arxiv_all": 112447,
+  "merged": 32625
+ },
+ "dates": {
+  "arxiv_submission": 79822,
+  "proceedings_month": 76118,
+  "paper_text": 497,
+  "anthology_publication": 138,
+  "event": 114,
+  "journal_publication": 83,
+  "issue_estimate": 43
+ },
+ "dictionary": {
+  "lm_keyword": 122165,
+  "with_language": 26989
+ },
+ "abstract_pass": {
+  "tagged": 16923,
+  "in_scope": 15166
+ },
+ "second_pass": {
+  "narrow": 947,
+  "wide_done": 696,
+  "wide_selected": 7077
+ },
+ "on_map": 14840,
+ "eval": {
+  "abstract": {
+   "lang_p": 0.99,
+   "lang_r": 0.49,
+   "lang_f1": 0.65,
+   "cat_f1": 0.89,
+   "scope": "96/100"
+  },
+  "second_pass": {
+   "lang_p": 1.0,
+   "lang_r": 0.95,
+   "lang_f1": 0.97,
+   "cat_f1": 0.9,
+   "scope": "96/100"
+  },
+  "owner_check": {
+   "checked": 20,
+   "agreed": 20
+  }
+ }
+}

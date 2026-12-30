@@ -1,10 +1,10 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301529";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([
-  fetch("data/summary.json").then(r => r.json()),
-  fetch("data/countries.geojson").then(r => r.json()),
+  fetch("data/summary.json", { cache: "no-cache" }).then(r => r.json()),
+  fetch("data/countries.geojson", { cache: "no-cache" }).then(r => r.json()),
 ]);
 document.getElementById("draft").textContent = summary.status === "draft"
   ? `Draft data (${summary.generated}). ${summary.note}` : `Data as of ${summary.generated}.`;
@@ -97,7 +97,7 @@ function drawKpis() {
   const withP = cs.filter(c => count(c) > 0).length;
   const fmtN = v => v.toLocaleString("en");
   const items = [
-    [fmtN(summary.corpus.papers), "papers analysed"],
+    [fmtN(summary.corpus.papers), "papers collected"],
     [fmtN(k.papers_used), "papers on the map"],
     [fmtN(k.languages), "languages in papers"],
     [fmtN(new Set(cs.filter(c => count(c) > 0).map(c => c.language_code)).size), "languages on the map"],

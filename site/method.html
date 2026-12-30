@@ -1,17 +1,66 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LLM research by language — method</title><link rel="stylesheet" href="style.css"></head>
+<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301529"></head>
 <body>
 <header id="hdr"></header>
-<main style="max-width:760px">
+<main style="max-width:820px">
 <h2>Method</h2>
-<p><strong>What counts.</strong> Papers from January 2020 on, in the ACL Anthology or arXiv <code>cs.CL</code>, that train, adapt, fine-tune or evaluate a pretrained language model (BERT-style models included) on a specific language, and papers that build a dataset or benchmark for one. A multilingual paper counts once for each language it studies.</p>
-<p><strong>Categories.</strong> Pre-training / adaptation, task fine-tuning, evaluation, dataset / benchmark, analysis, survey / other. A paper can have several.</p>
-<p><strong>Countries.</strong> Each country is shown with one state language: the official language with the most speakers, with a few reviewed exceptions (for example Kazakhstan → Kazakh, India → Hindi). Arabic and Chinese varieties are counted as one language. The full table is in the <a href="https://github.com/ysapenov/ai-language-map/blob/main/data/reference/country_main_language.csv">repository</a>.</p>
-<p><strong>Dates.</strong> Every paper has a month: the proceedings month, the arXiv submission month, a date printed in the paper, the conference dates, or the journal publication date. For 43 papers in the journal TAL no source gives a month, so it is estimated from the issue number.</p>
-<p><strong>Tagging.</strong> Claude reads each title and abstract and decides whether the paper counts, which languages it studies and its categories. Papers whose abstract doesn't list their languages get a second pass over an excerpt of the full text. Accuracy is measured against 100 papers labelled from full text, 20 of them checked by hand. Details and current numbers: <a href="https://github.com/ysapenov/ai-language-map/blob/main/docs/methodology.md">methodology</a>.</p>
-<p><strong>Draft status.</strong> Until the full tagging run is done, most counts come from a dictionary of language names matched in titles and abstracts. That draft under-counts English and some multilingual papers.</p>
+<p>How a paper gets from a conference or arXiv onto the map. The figures below are computed from the data on <span data-k="generated">…</span>; they change as the work goes on.</p>
+
+<ol class="flow" aria-label="Pipeline steps">
+  <li><b>1. Collect</b><span>ACL Anthology + arXiv cs.CL, 2020 on</span><em data-k="collected.total">…</em></li>
+  <li><b>2. Dictionary</b><span>LM keywords and language names</span><em data-k="dictionary.with_language">…</em></li>
+  <li><b>3. Abstract pass</b><span>Claude reads title and abstract</span><em data-k="abstract_pass.tagged">…</em></li>
+  <li><b>4. Full-text pass</b><span>multilingual papers, from the PDF</span><em data-k="second_pass.done">…</em></li>
+  <li><b>5. Check</b><span>gold set of 100, 20 checked by hand</span><em data-k="eval.second_pass.lang_f1">…</em></li>
+  <li><b>6. Map</b><span>language → country, monthly counts</span><em data-k="on_map">…</em></li>
+</ol>
+
+<h3>1. Collect</h3>
+<p>All papers from January 2020 on in the <a href="https://aclanthology.org/">ACL Anthology</a> (<span data-k="collected.acl">…</span>) and in arXiv's computation and language section, <code>cs.CL</code> (<span data-k="collected.arxiv_all">…</span>). An arXiv preprint that is also in the Anthology is merged into one paper by title (<span data-k="collected.merged">…</span> merged), which leaves <span data-k="collected.total">…</span> papers.</p>
+<p><strong>Dates.</strong> Every paper has a month, and the site records where it came from (<code>date_type</code>): <span data-k="dates">…</span>. For papers in the journal TAL no source gives a month, so it is estimated from the issue number.</p>
+
+<h3>2. Dictionary pass</h3>
+<p>A quick filter over titles and abstracts: <span data-k="dictionary.lm_keyword">…</span> papers mention a language model or a dataset, and <span data-k="dictionary.with_language">…</span> name a language other than English (matched against <a href="https://github.com/google-research/url-nlp/tree/main/linguameta">LinguaMeta</a> and <a href="https://glottolog.org/">Glottolog</a> names). This pass only picks which papers to read first; the map uses Claude's labels where they exist.</p>
+
+<h3>3. Abstract pass</h3>
+<p>Claude reads each title and abstract, in batches of 50, and records: whether the paper counts, which languages it studies, its categories, whether it uses a generative LLM, a short quote as evidence and how sure it is. This runs inside Claude sessions, not through a paid API. So far <span data-k="abstract_pass.tagged">…</span> papers, of which <span data-k="abstract_pass.in_scope">…</span> count. Papers on languages other than English went first; English-only papers come next (see "Next steps").</p>
+<p><strong>What counts.</strong></p>
+<ul>
+  <li>Papers that train, adapt, fine-tune or evaluate a pretrained language model on a specific language. BERT-style models count too; the "generative LLMs only" filter on the map narrows to GPT-style models.</li>
+  <li>Papers that build a dataset or benchmark for a language, even without a model.</li>
+  <li>Speech papers, on the same terms: a pretrained speech model is trained or evaluated, or a speech dataset is built.</li>
+  <li>A multilingual paper counts once for each language it studies, including every language of a pretraining mix the paper reports.</li>
+  <li>Arabic and Chinese varieties are counted as one language each.</li>
+</ul>
+<p><strong>Categories</strong> (a paper can have several): pre-training / adaptation, task fine-tuning, evaluation, dataset / benchmark, analysis, survey / other.</p>
+
+<h3>4. Full-text pass</h3>
+<p>Abstracts often say "12 languages" without naming them. For papers that count and look multilingual, the PDF is downloaded, turned into text, and Claude reads an excerpt: the first pages plus every later line that names a language. Its labels replace the abstract-pass labels. The narrow pass covered <span data-k="second_pass.narrow">…</span> papers; the wide pass covers <span data-k="second_pass.wide_selected">…</span> and has done <span data-k="second_pass.wide_done">…</span> so far. Full texts are not stored in the repository.</p>
+
+<h3>5. Check</h3>
+<p>A gold set of 100 random papers was labelled from full text. The owner checked <span data-k="eval.owner_check.checked">…</span> of them and agreed with <span data-k="eval.owner_check.agreed">…</span>. Against that set:</p>
+<table class="small">
+<thead><tr><th>Pass</th><th>In scope agrees</th><th>Languages: precision</th><th>recall</th><th>F1</th><th>Categories F1</th></tr></thead>
+<tbody>
+<tr><td>Abstract only</td><td data-k="eval.abstract.scope">…</td><td data-k="eval.abstract.lang_p">…</td><td data-k="eval.abstract.lang_r">…</td><td data-k="eval.abstract.lang_f1">…</td><td data-k="eval.abstract.cat_f1">…</td></tr>
+<tr><td>Abstract + full text</td><td data-k="eval.second_pass.scope">…</td><td data-k="eval.second_pass.lang_p">…</td><td data-k="eval.second_pass.lang_r">…</td><td data-k="eval.second_pass.lang_f1">…</td><td data-k="eval.second_pass.cat_f1">…</td></tr>
+</tbody></table>
+<p>The full-text pass is what lifts language recall: abstracts alone miss about half of the languages a paper studies.</p>
+
+<h3>6. Map</h3>
+<p>Each country is shown with one state language: the official language with the most speakers, with a few reviewed exceptions (for example Kazakhstan → Kazakh, India → Hindi, Hong Kong and Macau → Chinese). The map shows research <em>on</em> that language, not research <em>from</em> the country, so a language spoken in several countries gives each of them the same count. <span data-k="on_map">…</span> papers have at least one studied language. The full country table is in the <a href="https://github.com/ysapenov/ai-language-map/blob/main/data/reference/country_main_language.csv">repository</a>.</p>
+
+<h3>Next steps</h3>
+<ol>
+  <li><strong>English-only papers, step 1:</strong> drop papers whose abstract shows no sign of a language model, by rule.</li>
+  <li><strong>Step 2:</strong> where no other language is found and the abstract names English data or benchmarks, label English by rule, marked as a default.</li>
+  <li><strong>Step 3:</strong> Claude reads the rest, as in step 3 above. A random 300 papers from each rule step are checked to measure how often the rules are right.</li>
+  <li>New sources: Interspeech and ICASSP from 2020 on.</li>
+  <li>A map normalised by number of speakers, CSV downloads, a languages page.</li>
+</ol>
+<p>Code and the full write-up: <a href="https://github.com/ysapenov/ai-language-map/blob/main/docs/methodology.md">methodology</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/GUIDELINES.md">tagging guidelines</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/pilot_eval.md">evaluation</a>.</p>
 </main>
-<script type="module">import { header } from "./common.js"; document.getElementById("hdr").innerHTML = header("Method");</script>
+<script type="module" src="method.js?v=202612301529"></script>
 </body></html>

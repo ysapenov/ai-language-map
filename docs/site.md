@@ -26,3 +26,5 @@ Status (Dec 30, 2026): skeleton built on draft data (dictionary pass plus the 50
 
 ## About page
 - Purpose of the project and its link to [mmPISA-bench](https://github.com/ysapenov/mmPisa-bench).
+
+**Updates and browser cache.** GitHub Pages lets browsers keep a file for 10 minutes. `pipeline/stamp_site.py` gives every script and style a new `?v=` version, and data files are fetched with `cache: "no-cache"`, so a reload after a deploy shows the new site. The Method page reads its figures from `site/data/pipeline.json` (`pipeline/export_pipeline_stats.py`), so they are never typed by hand.
