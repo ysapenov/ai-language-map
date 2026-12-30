@@ -80,4 +80,4 @@ See the README. Fact table `fact_paper_language` at paper × language × categor
 
 ## Papers per million speakers
 
-The map's second view divides a country's paper count by the estimated number of speakers of its state language worldwide (LinguaMeta `estimated_number_of_speakers`, in millions). It measures research relative to the size of the language community. Languages with very few speakers can get high values from one or two papers (Manx, for example), so the view should be read together with the raw count. Languages without a speaker estimate are shown grey in this view.
+The map's second view divides a country's paper count by the estimated number of speakers of its state language worldwide (LinguaMeta `estimated_number_of_speakers`, in millions). It measures research relative to the size of the language community. Languages with very few speakers would get high values from one or two papers (Manx: 2 papers, 1,176 per million), so the rate is shown only for languages with at least 10 papers (owner's rule, Dec 30, 2026); the others are grey in this view and blank in the CSV. Languages without a speaker estimate are shown grey in this view.

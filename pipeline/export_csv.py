@@ -12,6 +12,7 @@ import csv, json, pathlib
 SITE = pathlib.Path(__file__).resolve().parents[1] / "site/data"
 OUT = SITE / "csv"
 OUT.mkdir(exist_ok=True)
+MIN_PAPERS = 10  # per-million rate only with at least 10 papers (owner's rule)
 CATS = ["pretraining_adaptation", "task_finetuning", "evaluation", "dataset_benchmark", "analysis", "survey_other"]
 
 
@@ -38,7 +39,7 @@ write("paper_language.csv", ["paper_id", "language_code", "iso639_3", "language"
       sorted(links))
 rows = []
 for iso, c in sorted(summary["countries"].items(), key=lambda kv: kv[1]["name"]):
-    per_m = round(c["papers"] / (c["speakers"] / 1e6), 3) if c.get("speakers") and c["papers"] else ""
+    per_m = round(c["papers"] / (c["speakers"] / 1e6), 3) if c.get("speakers") and c["papers"] >= MIN_PAPERS else ""
     rows.append([iso, c["name"], c["language"], c["language_code"], c["papers"], c.get("speakers") or "", per_m,
                  c["categorised"], *[c["categories"][k] for k in CATS], c["latest_month"] or ""])
 write("countries.csv", ["country_iso2", "country", "state_language", "language_code", "papers", "speakers",
@@ -47,5 +48,5 @@ write("languages.csv", ["language_code", "iso639_3", "language", "family", "spea
                         "papers_per_million_speakers", "papers_tagged", "generative_llm_papers", *CATS,
                         "latest_month", "map_countries"],
       [[l["code"], l["iso639_3"] or "", l["name"], l["family"] or "", l["speakers"] or "", l["papers"],
-        round(l["papers"] / (l["speakers"] / 1e6), 3) if l["speakers"] else "", l["tagged"], l["generative"],
+        round(l["papers"] / (l["speakers"] / 1e6), 3) if l["speakers"] and l["papers"] >= MIN_PAPERS else "", l["tagged"], l["generative"],
         *[l["categories"][k] for k in CATS], l["latest_month"] or "", ";".join(l["countries"])] for l in langs])

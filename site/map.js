@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301619";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301621";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([
@@ -17,7 +17,9 @@ const count = c => !c ? 0 : gen.checked && few.checked ? c.filtered.gen_few
 const mRaw = document.getElementById("m-raw"), mNorm = document.getElementById("m-norm");
 const norm = () => mNorm.checked;
 // papers per million speakers of the state language; null when LinguaMeta has no speaker estimate
-const perM = c => c && c.speakers && count(c) > 0 ? count(c) / (c.speakers / 1e6) : null;
+// or when there are fewer than MIN_PAPERS papers (owner's rule: too few for a stable rate)
+const MIN_PAPERS = 10;
+const perM = c => c && c.speakers && count(c) >= MIN_PAPERS ? count(c) / (c.speakers / 1e6) : null;
 const value = c => norm() ? (perM(c) ?? 0) : count(c);
 const fmtPerM = v => v == null ? "–" : v >= 100 ? Math.round(v).toLocaleString("en") : v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v.toPrecision(2);
 const fmtSpk = s => s >= 1e6 ? (s / 1e6).toLocaleString("en", { maximumFractionDigits: 1 }) + " million" : Math.round(s / 1e3).toLocaleString("en") + " thousand";
@@ -45,7 +47,7 @@ function tooltipHtml(iso, name) {
   return `<h3>${escapeHtml(c.name)}</h3>
     <div class="muted">State language: ${escapeHtml(c.language)}</div>
     <div class="big">${n.toLocaleString("en")} papers</div>
-    <div class="muted">${c.speakers ? `${fmtPerM(perM(c))} per million speakers (${fmtSpk(c.speakers)} speakers)` : "No speaker estimate"}</div>
+    <div class="muted">${!c.speakers ? "No speaker estimate" : n < MIN_PAPERS ? `Too few papers for a per-million value (fewer than ${MIN_PAPERS}); ${fmtSpk(c.speakers)} speakers` : `${fmtPerM(perM(c))} per million speakers (${fmtSpk(c.speakers)} speakers)`}</div>
     <div class="muted" style="margin-bottom:6px">Latest month: ${monthLabel(c.latest_month)}</div>
     ${cats}
     <div class="muted" style="margin-top:4px;font-size:11px">Categories for ${c.categorised} tagged papers so far</div>`;
@@ -95,7 +97,7 @@ function draw() {
     const top = k < groups.length - 1 ? (norm() ? groups[k + 1][0] : groups[k + 1][0] - 1) : hi;
     return `<span class="sw" style="background:${RAMP[k]}"></span><span>${fmt(lo) === fmt(top) ? fmt(lo) : fmt(lo) + "–" + fmt(top)}</span>`;
   }).join("");
-  document.getElementById("legend").innerHTML = `<span>${norm() ? "Papers per million speakers" : "Number of papers"}:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>${norm() ? "none or no speaker estimate" : "none"}</span>`;
+  document.getElementById("legend").innerHTML = `<span>${norm() ? "Papers per million speakers" : "Number of papers"}:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>${norm() ? `too few papers (under ${MIN_PAPERS}) or no speaker estimate` : "none"}</span>`;
   document.getElementById("norm-note").hidden = !norm();
   drawTable();
   drawKpis();

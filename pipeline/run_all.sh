@@ -16,5 +16,6 @@ python pipeline/build_model.py "$DB" .
 python pipeline/dictionary_tag.py "$DB" data/raw/url-nlp/linguameta .
 python pipeline/load_answers.py                               # Claude's labels from batches/answers
 python pipeline/export_site.py                                # site/data: map, tables, KPIs
+python pipeline/export_csv.py                                 # CSV downloads in site/data/csv
 python pipeline/export_pipeline_stats.py                      # site/data/pipeline.json for the Method page
 python pipeline/stamp_site.py                                 # new ?v= so browsers skip cached files

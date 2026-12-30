@@ -1,4 +1,4 @@
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301619";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301621";
 
 document.getElementById("hdr").innerHTML = header("Languages");
 const [data, summary] = await Promise.all([
@@ -12,7 +12,7 @@ const fmtSpk = s => s == null ? "–" : s >= 1e6 ? (s / 1e6).toLocaleString("en"
 const fmtPerM = v => v == null ? "–" : v >= 100 ? Math.round(v).toLocaleString("en") : v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v.toPrecision(2);
 const rows = data.languages.map(l => {
   const cats = Object.entries(l.categories).filter(([, n]) => n > 0).sort((a, b) => b[1] - a[1]);
-  return { ...l, per_m: l.speakers ? l.papers / (l.speakers / 1e6) : null,
+  return { ...l, per_m: l.speakers && l.papers >= 10 ? l.papers / (l.speakers / 1e6) : null,
     top_cat: cats.length ? CAT_LABELS[cats[0][0]] : null, n_countries: l.countries.length };
 });
 
@@ -42,7 +42,7 @@ function draw() {
       <td>${fmtSpk(r.speakers)}</td><td>${r.papers.toLocaleString("en")}</td><td>${fmtPerM(r.per_m)}</td>
       <td>${escapeHtml(r.top_cat || "–")}</td><td title="${escapeHtml(r.countries.map(cname).join(", "))}">${escapeHtml(where || "–")}</td></tr>`;
   }).join("");
-  document.getElementById("count").textContent = `${shown.length.toLocaleString("en")} of ${rows.length.toLocaleString("en")} languages. Speakers: LinguaMeta estimate. Main category counts only papers tagged by Claude.`;
+  document.getElementById("count").textContent = `${shown.length.toLocaleString("en")} of ${rows.length.toLocaleString("en")} languages. Speakers: LinguaMeta estimate. Per million speakers is shown only for languages with at least 10 papers. Main category counts only papers tagged by Claude.`;
 }
 document.querySelectorAll("#tbl th").forEach(th => th.querySelector("button").addEventListener("click", () => {
   const k = th.dataset.key;
