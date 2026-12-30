@@ -2465,7 +2465,7 @@ W4414787316,SEA-Spoof: Bridging the Gap in Multilingual Audio Deepfake Detection
 2609.09070,Performance of Clinical AI System and Physicians and Frontier Language Models in primary care diagnostics,2026-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2609.09070,true,1
 2609.08703,TontaubeV1: Streaming Text-to-Speech with Hierarchical Codec Modeling and Bounded Context,2026-09,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2609.08703,true,7
 2609.08672,"X2Streaming-ASR: wait when uncertain, emit when ready for streaming ASR",2026-09,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2609.08672,false,2
-2609.08515,"Same Values, Different Languages? From Multilingual Probing to Steering LLMs Toward Chinese Social Values",2026-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2609.08515,true,1
+2609.08515,"Same Values, Different Languages? From Multilingual Probing to Steering LLMs Toward Chinese Social Values",2026-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2609.08515,true,6
 2609.08373,Structural Jailbreaks Generalize but Do Not Compound: A cross-provider and multilingual study of Involuntary In-Context Learning,2026-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2609.08373,true,4
 2609.08171,EviSI: An Evidence-Based Evaluation Agent for Simultaneous Interpreting,2026-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2609.08171,true,5
 2609.08139,IGT @ FinMMEval 2026 Task 2: Question-Type Prompting with Targeted Extraction for Multilingual Financial QA,2026-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2609.08139,true,5
@@ -6022,7 +6022,7 @@ W4414586766,DoctorAgent-RL: A Multi-Agent Collaborative Reinforcement Learning S
 2602.09388,Effective vocabulary expansion of multilingual language models for extremely low-resource languages,2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.09388,,1
 2602.09379,LingxiDiagBench: A Multi-Agent Framework for Benchmarking LLMs in Chinese Psychiatric Consultation and Diagnosis,2026-02,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2602.09379,true,1
 2602.09346,Evaluating Geographic Lexical Knowledge in Large Language Models Across 21 Spanish-Speaking Countries,2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.09346,true,1
-2602.08698,Challenges in Translating Technical Lectures: Insights from the NPTEL,2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.08698,false,3
+2602.08698,Challenges in Translating Technical Lectures: Insights from the NPTEL,2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.08698,false,4
 2602.08688,Old wine in old glasses: Comparing computational and qualitative methods in identifying incivility on Persian Twitter during the #MahsaAmini movement,2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.08688,true,1
 2602.08600,Beyond Scalar Scores: Reinforcement Learning for Error-Aware Quality Estimation of Machine Translation,2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.08600,true,5
 2602.08437,"Large Language Models and Impossible Language Acquisition: ""False Promise"" or an Overturn of our Current Perspective towards AI",2026-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2602.08437,,1
@@ -8025,7 +8025,7 @@ W4415014512,FT-Boosted SV: Towards Noise Robust Speaker Verification for English
 2508.02268,SHAMI-MT: A Syrian Arabic Dialect to Modern Standard Arabic Bidirectional Machine Translation System,2025-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2508.02268,true,1
 2508.02222,FinCPRG: A Bidirectional Generation Pipeline for Hierarchical Queries and Rich Relevance in Financial Chinese Passage Retrieval,2025-08,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2508.02222,true,1
 2508.02094,"""Harmless to You, Hurtful to Me!"": Investigating the Detection of Toxic Languages Grounded in the Perspective of Youth",2025-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2508.02094,true,1
-2508.01977,TIBSTC-CoT: A Multi-Domain Instruction Dataset for Chain-of-Thought Reasoning in Language Models,2025-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2508.01977,true,1
+2508.01977,TIBSTC-CoT: A Multi-Domain Instruction Dataset for Chain-of-Thought Reasoning in Language Models,2025-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2508.01977,true,3
 2508.01918,Quantum-RAG and PunGPT2: Advancing Low-Resource Language Generation and Retrieval for the Punjabi Language,2025-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2508.01918,true,1
 2508.01812,HeQ: a Large and Diverse Hebrew Reading Comprehension Benchmark,2025-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2508.01812,false,1
 2508.01691,Voxlect: A Speech Foundation Model Benchmark for Modeling Dialects and Regional Languages Around the Globe,2025-08,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2508.01691,false,31
@@ -8874,7 +8874,7 @@ W4415014512,FT-Boosted SV: Towards Noise Robust Speaker Verification for English
 2506.21613,ChildGuard: A Specialized Dataset for Combatting Child-Targeted Hate Speech,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21613,,1
 2506.21595,Thunder-LLM: Efficiently Adapting LLMs to Korean with Minimal Resources,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21595,true,2
 2506.21587,A Cross-Cultural Comparison of LLM-based Public Opinion Simulation: Evaluating Chinese and U.S. Models on Diverse Societies,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21587,true,2
-2506.21583,Hope Speech Detection in code-mixed Roman Urdu tweets: A Positive Turn in Natural Language Processing,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21583,false,1
+2506.21583,Hope Speech Detection in code-mixed Roman Urdu tweets: A Positive Turn in Natural Language Processing,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21583,false,2
 2506.21578,HealthQA-BR: A System-Wide Benchmark Reveals Critical Knowledge Gaps in Large Language Models,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21578,,1
 2506.21567,BioPars: A Pretrained Biomedical Large Language Model for Persian Biomedical Text Mining,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21567,true,1
 2506.21566,The Saturation Point of Backtranslation in High Quality Low Resource English Gujarati Machine Translation,2025-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2506.21566,true,2
@@ -12010,7 +12010,7 @@ W4399757539,Unified Framework for Spoken Language Understanding and Summarizatio
 2407.10510,TCM-FTP: Fine-Tuning Large Language Models for Herbal Prescription Prediction,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.10510,true,1
 2407.10252,Nullpointer at CheckThat! 2024: Identifying Subjectivity from Multilingual Text Sequence,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.10252,false,5
 2407.09855,Building pre-train LLM Dataset for the INDIC Languages: a case study on Hindi,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.09855,false,1
-2407.09652,How Chinese are Chinese Language Models? The Puzzling Lack of Language Policy in China's LLMs,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.09652,true,2
+2407.09652,How Chinese are Chinese Language Models? The Puzzling Lack of Language Policy in China's LLMs,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.09652,true,18
 2407.09395,Deep Bag-of-Words Model: An Efficient and Interpretable Relevance Architecture for Chinese E-Commerce,2024-07,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2407.09395,false,1
 2407.09276,H2O-Danube3 Technical Report,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.09276,,1
 2407.09184,Does Incomplete Syntax Influence Korean Language Model? Focusing on Word Order and Case Markers,2024-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2407.09184,false,1
@@ -13191,7 +13191,7 @@ W4399757539,Unified Framework for Spoken Language Understanding and Summarizatio
 2404.18085,CRE-LLM: A Domain-Specific Chinese Relation Extraction Framework with Fine-tuned Large Language Model,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.18085,true,1
 2404.18072,Contextual Spelling Correction with Language Model for Low-resource Setting,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.18072,false,1
 2404.17832,Evaluation of Few-Shot Learning for Classification Tasks in the Polish Language,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.17832,true,1
-2404.17790,Continual Pre-Training for Cross-Lingual LLM Adaptation: Enhancing Japanese Language Capabilities,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.17790,true,1
+2404.17790,Continual Pre-Training for Cross-Lingual LLM Adaptation: Enhancing Japanese Language Capabilities,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.17790,true,2
 2404.17733,Building a Large Japanese Web Corpus for Large Language Models,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.17733,true,1
 2404.17593,A Continual Relation Extraction Approach for Knowledge Graph Completeness,2024-04,arxiv_submission,arXiv preprint (cs.DL),https://arxiv.org/abs/2404.17593,false,1
 2404.17552,A Semi-Automatic Approach to Create Large Gender- and Age-Balanced Speaker Corpora: Usefulness of Speaker Diarization & Identification,2024-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2404.17552,false,1
@@ -13215,7 +13215,7 @@ W4399757539,Unified Framework for Spoken Language Understanding and Summarizatio
 2404.12365,When LLMs are Unfit Use FastFit: Fast and Effective Text Classification with Many Classes,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.12365,,1
 2404.12342,Large Language Models in Targeted Sentiment Analysis,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.12342,true,1
 2404.12241,Introducing v0.5 of the AI Safety Benchmark from MLCommons,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.12241,,1
-2404.12177,EuSQuAD: Automatically Translated and Aligned SQuAD2.0 for Basque,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.12177,false,2
+2404.12177,EuSQuAD: Automatically Translated and Aligned SQuAD2.0 for Basque,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.12177,false,3
 2404.12010,ParaFusion: A Large-Scale LLM-Driven English Paraphrase Dataset Infused with High-Quality Lexical and Syntactic Diversity,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.12010,,1
 2404.11726,Investigating Gender Bias in Turkish Language Models,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.11726,false,1
 2404.11553,Language Ranker: A Metric for Quantifying LLM Performance Across High and Low-Resource Languages,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.11553,true,21
@@ -13228,9 +13228,9 @@ W4399757539,Unified Framework for Spoken Language Understanding and Summarizatio
 2404.09615,"If there's a Trigger Warning, then where's the Trigger? Investigating Trigger Warnings at the Passage Level",2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09615,,1
 2404.09260,JaFIn: Japanese Financial Instruction Dataset,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09260,true,1
 2404.09220,Compass: Large Multilingual Language Model for South-east Asia,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09220,true,3
-2404.09163,GeMQuAD : Generating Multilingual Question Answering Datasets from Large Language Models using Few Shot Learning,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09163,true,3
+2404.09163,GeMQuAD : Generating Multilingual Question Answering Datasets from Large Language Models using Few Shot Learning,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09163,true,7
 2404.09047,Multilingual Evaluation of Semantic Textual Relatedness,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09047,false,4
-2404.09045,Adapting Mental Health Prediction Tasks for Cross-lingual Learning via Meta-Training and In-context Learning with Large Language Model,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09045,true,2
+2404.09045,Adapting Mental Health Prediction Tasks for Cross-lingual Learning via Meta-Training and In-context Learning with Large Language Model,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.09045,true,3
 2404.08821,Constrained C-Test Generation via Mixed-Integer Programming,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.08821,,1
 2404.08684,Is English the New Programming Language? How About Pseudo-code Engineering?,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.08684,,1
 2404.08617,Synthetic Dataset Creation and Fine-Tuning of Transformer Models for Question Answering in Serbian,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.08617,false,1
@@ -13247,7 +13247,7 @@ W4399757539,Unified Framework for Spoken Language Understanding and Summarizatio
 2404.06621,"What is Your Favorite Gender, MLM? Gender Bias Evaluation in Multilingual Masked Language Models",2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.06621,false,5
 2404.06367,ClinLinker: Medical Entity Linking of Clinical Concept Mentions in Spanish,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.06367,false,1
 2404.05961,LLM2Vec: Large Language Models Are Secretly Powerful Text Encoders,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.05961,,1
-2404.05866,GeniL: A Multilingual Dataset on Generalizing Language,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.05866,false,9
+2404.05866,GeniL: A Multilingual Dataset on Generalizing Language,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.05866,true,9
 2404.05590,MedExpQA: Multilingual Benchmarking of Large Language Models for Medical Question Answering,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.05590,,1
 2404.05540,OPSD: an Offensive Persian Social media Dataset and its baseline evaluations,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.05540,false,1
 2404.05446,XL$^2$Bench: A Benchmark for Extremely Long Context Understanding with Long-range Dependencies,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.05446,true,2
@@ -13257,13 +13257,13 @@ W4399757539,Unified Framework for Spoken Language Understanding and Summarizatio
 2404.03938,Data Augmentation with In-Context Learning and Comparative Evaluation in Math Word Problem Solving,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.03938,,1
 2404.02512,Towards Large Language Model driven Reference-less Translation Evaluation for English and Indian Languages,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.02512,,1
 2404.02335,Multi-BERT: Leveraging Adapters and Prompt Tuning for Low-Resource Multi-Domain Adaptation,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.02335,false,1
-2404.01954,HyperCLOVA X Technical Report,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01954,true,2
+2404.01954,HyperCLOVA X Technical Report,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01954,true,4
 2404.01940,Towards Better Understanding of Cybercrime: The Role of Fine-Tuned LLMs in Translation,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01940,,1
 2404.01140,KoCoNovel: Annotated Dataset of Character Coreference in Korean Novels,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01140,false,1
 2404.01070,Advancing AI with Integrity: Ethical Challenges and Solutions in Neural Machine Translation,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01070,false,2
-2404.01009,Constructing and Expanding Low-Resource and Underrepresented Parallel Datasets for Indonesian Local Languages,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01009,false,1
+2404.01009,Constructing and Expanding Low-Resource and Underrepresented Parallel Datasets for Indonesian Local Languages,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.01009,false,5
 2404.00934,ChatGLM-RLHF: Practices of Aligning Large Language Models with Human Feedback,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.00934,true,1
-2404.00862,Bailong: Bilingual Transfer Learning based on QLoRA and Zip-tie Embedding,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.00862,true,1
+2404.00862,Bailong: Bilingual Transfer Learning based on QLoRA and Zip-tie Embedding,2024-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2404.00862,true,2
 2024.tacl-1.32,Eliciting the Translation Ability of Large Language Models via Multilingual Finetuning with Translation Instructions,2024-04,paper_text,"Transactions of the Association for Computational Linguistics, Volume 12",https://aclanthology.org/2024.tacl-1.32/,,1
 W4392932002,Visual Speech Recognition for Languages with Limited Labeled Data Using Automatic Labels from Whisper,2024-03,conference_publication,ICASSP 2024,https://doi.org/10.1109/icassp48485.2024.10446720,false,4
 W4392931518,Bridging the Gap: A Self-Learning Model Using Implicit Knowledge for Chinese Spelling Correction,2024-03,conference_publication,ICASSP 2024,http://dx.doi.org/10.1109/icassp48485.2024.10448357,false,1
@@ -13349,7 +13349,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2403.07747,FineMath: A Fine-Grained Mathematical Evaluation Benchmark for Chinese Large Language Models,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.07747,true,1
 2403.07039,From English to ASIC: Hardware Implementation with Large Language Model,2024-03,arxiv_submission,arXiv preprint (cs.AR),https://arxiv.org/abs/2403.07039,,1
 2403.06537,On the Consideration of AI Openness: Can Good Intent Be Abused?,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.06537,true,1
-2403.06354,Amharic LLaMA and LLaVA: Multimodal LLMs for Low Resource Languages,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.06354,true,1
+2403.06354,Amharic LLaMA and LLaVA: Multimodal LLMs for Low Resource Languages,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.06354,true,2
 2403.06249,"No Language is an Island: Unifying Chinese and English in Financial Large Language Models, Instruction Data, and Benchmarks",2024-03,arxiv_submission,arXiv preprint (cs.CE),https://arxiv.org/abs/2403.06249,true,2
 2403.06097,Can LLM Substitute Human Labeling? A Case Study of Fine-grained Chinese Address Entity Recognition Dataset for UAV Delivery,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.06097,true,1
 2403.06060,Ensemble Language Models for Multilingual Sentiment Analysis,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.06060,false,2
@@ -13376,16 +13376,16 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2403.01851,Rethinking LLM Language Adaptation: A Case Study on Chinese Mixtral,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01851,true,2
 2403.01616,Towards Comprehensive Vietnamese Retrieval-Augmented Generation and Large Language Models,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01616,true,1
 2403.01580,"Enhancing Neural Machine Translation of Low-Resource Languages: Corpus Development, Human Evaluation and Explainable AI Architectures",2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01580,true,3
-2403.01469,KorMedMCQA: Multi-Choice Question Answering Benchmark for Korean Healthcare Professional Licensing Examinations,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01469,true,1
+2403.01469,KorMedMCQA: Multi-Choice Question Answering Benchmark for Korean Healthcare Professional Licensing Examinations,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01469,true,2
 2403.01308,VBART: The Turkish LLM,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01308,true,1
 2403.01270,A comprehensive cross-language framework for harmful content detection with the aid of sentiment analysis,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01270,false,1
 2403.01196,Machine Translation in the Covid domain: an English-Irish case study for LoResMT 2021,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01196,false,2
-2403.01116,MulCogBench: A Multi-modal Cognitive Benchmark Dataset for Evaluating Chinese and English Computational Language Models,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01116,false,2
+2403.01116,MulCogBench: A Multi-modal Cognitive Benchmark Dataset for Evaluating Chinese and English Computational Language Models,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.01116,true,2
 2403.00742,"Dialect prejudice predicts AI decisions about people's character, employability, and criminality",2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.00742,,1
 2403.00553,Standardizing the Measurement of Text Diversity: A Tool and a Comparative Analysis of Scores,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.00553,,1
 2403.00528,Large Language Models for Simultaneous Named Entity Extraction and Spelling Correction,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.00528,true,1
 2403.00277,Gender Bias in Large Language Models across Multiple Languages,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.00277,,1
-2403.00212,Transcription and translation of videos using fine-tuned XLSR Wav2Vec2 on custom dataset and mBART,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.00212,true,1
+2403.00212,Transcription and translation of videos using fine-tuned XLSR Wav2Vec2 on custom dataset and mBART,2024-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2403.00212,true,2
 2024.wnut-1.4,Stanceosaurus 2.0 - Classifying Stance Towards Russian and Spanish Misinformation,2024-03,proceedings_month,Proceedings of the Ninth Workshop on Noisy and User-generated Text (W-NUT 2024),https://aclanthology.org/2024.wnut-1.4/,false,3
 2024.wnut-1.3,Effects of different types of noise in user-generated reviews on human and machine translations including ChatGPT,2024-03,proceedings_month,Proceedings of the Ninth Workshop on Noisy and User-generated Text (W-NUT 2024),https://aclanthology.org/2024.wnut-1.3/,true,4
 2024.wnut-1.10,Stars Are All You Need: A Distantly Supervised Pyramid Network for Unified Sentiment Analysis,2024-03,proceedings_month,Proceedings of the Ninth Workshop on Noisy and User-generated Text (W-NUT 2024),https://aclanthology.org/2024.wnut-1.10/,false,2
@@ -13599,7 +13599,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2402.12730,UMBCLU at SemEval-2024 Task 1A and 1C: Semantic Textual Relatedness with and without machine translation,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.12730,false,12
 2402.12649,Bias in Language Models: Beyond Trick Tests and Toward RUTEd Evaluation,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.12649,,1
 2402.12036,Language Model Adaptation to Specialized Domains through Selective Masking based on Genre and Topical Characteristics,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.12036,,1
-2402.11818,Where It Really Matters: Few-Shot Environmental Conservation Media Monitoring for Low-Resource Languages,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.11818,true,1
+2402.11818,Where It Really Matters: Few-Shot Environmental Conservation Media Monitoring for Low-Resource Languages,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.11818,true,3
 2402.11757,"Large Language Models for Stemming: Promises, Pitfalls and Failures",2024-02,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2402.11757,,1
 2402.11671,Autocorrect for Estonian texts: final report from project EKTB25,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.11671,true,1
 2402.11297,MMMModal -- Multi-Images Multi-Audio Multi-turn Multi-Modal,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.11297,true,2
@@ -13637,7 +13637,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2402.03067,Multilingual transformer and BERTopic for short text topic modeling: The case of Serbian,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.03067,false,1
 2402.03053,Multi-Lingual Malaysian Embedding: Leveraging Large Language Models for Semantic Representations,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.03053,true,1
 2402.02380,Evaluating Large Language Models in Analysing Classroom Dialogue,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.02380,true,1
-2402.01917,Whispering in Norwegian: Navigating Orthographic and Dialectic Challenges,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.01917,false,1
+2402.01917,Whispering in Norwegian: Navigating Orthographic and Dialectic Challenges,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.01917,false,2
 2402.01613,Nomic Embed: Training a Reproducible Long Context Text Embedder,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.01613,,1
 2402.01158,LLM-Detector: Improving AI-Generated Chinese Text Detection with Open-Source LLM Instruction Tuning,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.01158,true,1
 2402.00786,CroissantLLM: A Truly Bilingual French-English Language Model,2024-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2402.00786,true,2
@@ -13652,7 +13652,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2401.17043,CRUD-RAG: A Comprehensive Chinese Benchmark for Retrieval-Augmented Generation of Large Language Models,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.17043,true,1
 2401.16748,Detecting Racist Text in Bengali: An Ensemble Deep Learning Framework,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.16748,false,1
 2401.16731,Towards Generating Informative Textual Description for Neurons in Language Models,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.16731,true,1
-2401.16640,TeenyTinyLlama: open-source tiny language models trained in Brazilian Portuguese,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.16640,true,1
+2401.16640,TeenyTinyLlama: open-source tiny language models trained in Brazilian Portuguese,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.16640,true,2
 2401.16561,Multi-class Regret Detection in Hindi Devanagari Script,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.16561,false,1
 2401.16430,An Information Retrieval and Extraction Tool for Covid-19 Related Papers,2024-01,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2401.16430,,1
 2401.16182,LLaMandement: Large Language Models for Summarization of French Legislative Proposals,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.16182,true,1
@@ -13661,12 +13661,12 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2401.15569,Efficient Tuning and Inference for Large Language Models on Textual Graphs,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.15569,true,1
 2401.15391,MultiHop-RAG: Benchmarking Retrieval-Augmented Generation for Multi-Hop Queries,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.15391,,1
 2401.15378,Improving LLM Reliability with RAG in Religious Question-Answering: MufassirQAS,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.15378,true,1
-2401.15006,Airavata: Introducing Hindi Instruction-tuned LLM,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.15006,true,1
+2401.15006,Airavata: Introducing Hindi Instruction-tuned LLM,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.15006,true,2
 2401.14688,Taiyi-Diffusion-XL: Advancing Bilingual Text-to-Image Generation with Large Vision-Language Model Support,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14688,false,2
 2401.14680,MaLLaM -- Malaysia Large Language Model,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14680,true,1
 2401.14654,A Korean Legal Judgment Prediction Dataset for Insurance Disputes,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14654,false,1
 2401.14630,An Empirical Investigation of Domain Adaptation Ability for Chinese Spelling Check Models,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14630,true,1
-2401.14240,Enhanced Labeling Technique for Reddit Text and Fine-Tuned Longformer Models for Classifying Depression Severity in English and Luganda,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14240,false,2
+2401.14240,Enhanced Labeling Technique for Reddit Text and Fine-Tuned Longformer Models for Classifying Depression Severity in English and Luganda,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14240,true,2
 2401.14067,Ta'keed: The First Generative Fact-Checking System for Arabic Claims,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14067,true,1
 2401.14011,CMMU: A Benchmark for Chinese Multi-modal Multi-type Question Understanding and Reasoning,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.14011,true,1
 2401.13565,Large Malaysian Language Model Based on Mistral for Enhanced Local Language Understanding,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.13565,true,1
@@ -13708,12 +13708,12 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2401.05908,EpilepsyLLM: Domain-Specific Large Language Model Fine-tuned with Epilepsy Medical Knowledge,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.05908,true,1
 2401.05707,CAT-LLM: Style-enhanced Large Language Models with Text Style Definition for Chinese Article-style Transfer,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.05707,true,1
 2401.05655,"Unveiling the Tapestry of Automated Essay Scoring: A Comprehensive Investigation of Accuracy, Fairness, and Generalizability",2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.05655,,1
-2401.05632,Natural Language Processing for Dialects of a Language: A Survey,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.05632,false,3
+2401.05632,Natural Language Processing for Dialects of a Language: A Survey,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.05632,false,4
 2401.05433,Enhancing Essay Scoring with Adversarial Weights Perturbation and Metric-specific AttentionPooling,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.05433,,1
 2401.05314,ANIM-400K: A Large-Scale Dataset for Automated End-To-End Dubbing of Video,2024-01,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2401.05314,false,2
 2401.04898,ANGO: A Next-Level Evaluation Benchmark For Generation-Oriented Language Models In Chinese Domain,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.04898,true,1
 2401.04848,Arabic Text Diacritization In The Age Of Transfer Learning: Token Classification Is All You Need,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.04848,true,1
-2401.04619,Language Detection for Transliterated Content,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.04619,false,2
+2401.04619,Language Detection for Transliterated Content,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.04619,false,3
 2401.04507,TechGPT-2.0: A large language model project to solve the task of knowledge graph construction,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.04507,true,1
 2401.04348,LAMPAT: Low-Rank Adaption for Multilingual Paraphrasing Using Adversarial Training,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.04348,,1
 2401.03804,TeleChat Technical Report,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.03804,true,2
@@ -13733,16 +13733,16 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2401.00811,PerSHOP -- A Persian dataset for shopping dialogue systems modeling,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.00811,false,1
 2401.00689,Large language model for Bible sentiment analysis: Sermon on the Mount,2024-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.00689,,1
 2024.tacl-1.5,Cultural Adaptation of Recipes,2024-01,paper_text,"Transactions of the Association for Computational Linguistics, Volume 12",https://aclanthology.org/2024.tacl-1.5/,true,2
-2401.09446,Explainable Multimodal Sentiment Analysis on Bengali Memes,2023-12,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2401.09446,false,1
+2401.09446,Explainable Multimodal Sentiment Analysis on Bengali Memes,2023-12,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2401.09446,false,2
 2401.02974,Efficacy of Utilizing Large Language Models to Detect Public Threat Posted Online,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.02974,true,1
 2401.00170,L3Cube-MahaSocialNER: A Social Media based Marathi NER Dataset and BERT models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2401.00170,false,1
 2401.00020,"ShennongAlpha: an AI-driven sharing and collaboration platform for intelligent curation, acquisition, and translation of natural medicinal material knowledge",2023-12,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2401.00020,true,1
 2312.17704,TuPy-E: detecting hate speech in Brazilian Portuguese social media with a novel dataset and comprehensive analysis of models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.17704,false,1
-2312.17535,Olapa-MCoT: Enhancing the Chinese Mathematical Reasoning Capability of LLMs,2023-12,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2312.17535,true,1
+2312.17535,Olapa-MCoT: Enhancing the Chinese Mathematical Reasoning Capability of LLMs,2023-12,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2312.17535,true,2
 2312.17522,Overview of the PromptCBLUE Shared Task in CHIP2023,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.17522,true,1
 2312.17342,SentinelLMs: Encrypted Input Adaptation and Fine-tuning of Language Models for Private and Secure Inference,2023-12,arxiv_submission,arXiv preprint (cs.CR),https://arxiv.org/abs/2312.17342,,1
 2312.17292,Effect of dimensionality change on the bias of word embeddings,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.17292,,1
-2312.16975,Few-shot learning for automated content analysis: Efficient coding of arguments and claims in the debate on arms deliveries to Ukraine,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.16975,false,1
+2312.16975,Few-shot learning for automated content analysis: Efficient coding of arguments and claims in the debate on arms deliveries to Ukraine,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.16975,false,2
 2312.16845,Evaluating the Performance of Large Language Models for Spanish Language in Undergraduate Admissions Exams,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.16845,true,1
 2312.16623,Make BERT-based Chinese Spelling Check Model Enhanced by Layerwise Attention and Gaussian Mixture Model,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.16623,false,1
 2312.16144,Towards Better Monolingual Japanese Retrievers with Multi-Vector Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.16144,false,1
@@ -13755,10 +13755,10 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2312.15548,YAYI-UIE: A Chat-Enhanced Instruction Tuning Framework for Universal Information Extraction,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.15548,true,2
 2312.15099,Moderating New Waves of Online Hate with Chain-of-Thought Reasoning in Large Language Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.15099,true,1
 2312.15098,Unsupervised Auditory and Semantic Entrainment Models with Deep Neural Networks,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.15098,,1
-2312.14862,YAYI 2: Multilingual Open-Source Large Language Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.14862,true,2
+2312.14862,YAYI 2: Multilingual Open-Source Large Language Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.14862,true,4
 2312.14557,Aurora:Activating Chinese chat capability for Mixtral-8x7B sparse Mixture-of-Experts through Instruction-Tuning,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.14557,true,2
 2312.13961,ChatGPT as a commenter to the news: can LLMs generate human-like opinions?,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.13961,true,1
-2312.13951,Typhoon: Thai Large Language Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.13951,true,1
+2312.13951,Typhoon: Thai Large Language Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.13951,true,2
 2312.13585,Speech Translation with Large Language Models: An Industrial Practice,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.13585,true,2
 2312.13193,"HCDIR: End-to-end Hate Context Detection, and Intensity Reduction model for online comments",2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.13193,,1
 2312.13096,In Generative AI we Trust: Can Chatbots Effectively Verify Political Information?,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.13096,true,3
@@ -13774,7 +13774,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2312.10528,"Cross-Linguistic Offensive Language Detection: BERT-Based Analysis of Bengali, Assamese, & Bodo Conversational Hateful Content from Social Media",2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.10528,false,3
 2312.10523,Paloma: A Benchmark for Evaluating Language Model Fit,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.10523,,1
 2312.10372,When Graph Data Meets Multimodal: A New Paradigm for Graph Understanding and Reasoning,2023-12,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2312.10372,true,1
-2312.10171,Pipeline and Dataset Generation for Automated Fact-checking in Almost Any Language,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.10171,false,4
+2312.10171,Pipeline and Dataset Generation for Automated Fact-checking in Almost Any Language,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.10171,true,4
 2312.09993,LLaMAntino: LLaMA 2 Models for Effective Text Generation in Italian Language,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.09993,true,1
 2312.09917,Red AI? Inconsistent Responses from GPT3.5 Models on Political Issues in the US and China,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.09917,true,2
 2312.09897,A Novel Dataset for Financial Education Text Simplification in Spanish,2023-12,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2312.09897,true,1
@@ -13783,18 +13783,18 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2312.09304,Well-calibrated Confidence Measures for Multi-label Text Classification with a Large Number of Labels,2023-12,arxiv_submission,arXiv preprint (cs.LG),https://arxiv.org/abs/2312.09304,false,2
 2312.09000,ComOM at VLSP 2023: A Dual-Stage Framework with BERTology and Unified Multi-Task Instruction Tuning Model for Vietnamese Comparative Opinion Mining,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.09000,true,1
 2312.08968,Detecting value-expressive text posts in Russian social media,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.08968,true,1
-2312.08688,TigerBot: An Open Multilingual Multitask LLM,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.08688,true,2
+2312.08688,TigerBot: An Open Multilingual Multitask LLM,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.08688,true,4
 2312.07831,Abusive Span Detection for Vietnamese Narrative Texts,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.07831,false,1
 2312.07599,Contrastive News and Social Media Linking using BERT for Articles and Tweets across Dual Platforms,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.07599,false,2
 2312.07592,Evaluating ChatGPT as a Question Answering System: A Comprehensive Analysis and Comparison with Existing Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.07592,true,2
 2312.07250,Neural Machine Translation of Clinical Text: An Empirical Investigation into Multilingual Pre-Trained Language Models and Transfer-Learning,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.07250,true,2
-2312.06926,Content-Localization based Neural Machine Translation for Informal Dialectal Arabic: Spanish/French to Levantine/Gulf Arabic,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.06926,false,3
+2312.06926,Content-Localization based Neural Machine Translation for Informal Dialectal Arabic: Spanish/French to Levantine/Gulf Arabic,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.06926,true,3
 2312.06374,UstanceBR: a social media language resource for stance prediction,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.06374,false,1
 2312.06281,EQ-Bench: An Emotional Intelligence Benchmark for Large Language Models,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.06281,,1
 2312.05671,Hate Speech and Offensive Content Detection in Indo-Aryan Languages: A Battle of LSTM and Transformers,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.05671,false,5
 2312.05531,KEN: Kernel Extensions using Natural Language,2023-12,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2312.05531,,1
 2312.05467,Textual Toxicity in Social Media: Understanding the Bangla Toxic Language Expressed in Facebook Comment,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.05467,false,1
-2312.05061,LaCour!: Enabling Research on Argumentation in Hearings of the European Court of Human Rights,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.05061,false,2
+2312.05061,LaCour!: Enabling Research on Argumentation in Hearings of the European Court of Human Rights,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.05061,true,16
 2312.04362,PCoQA: Persian Conversational Question Answering Dataset,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.04362,false,1
 2312.04193,Language Model Knowledge Distillation for Efficient Question Answering in Spanish,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.04193,false,1
 2312.04127,Analyzing the Inherent Response Tendency of LLMs: Real-World Instructions-Driven Jailbreak,2023-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2312.04127,true,2
@@ -14185,7 +14185,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2312.00053,Anti-Sexism Alert System: Identification of Sexist Comments on Social Media Using AI Techniques,2023-11,arxiv_submission,arXiv preprint (cs.CY),https://arxiv.org/abs/2312.00053,false,1
 2311.18658,ArcMMLU: A Library and Information Science Benchmark for Large Language Models,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.18658,true,1
 2311.18215,Automatic Construction of a Korean Toxic Instruction Dataset for Ethical Tuning of Large Language Models,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.18215,true,1
-2311.18063,TurkishBERTweet: Fast and Reliable Large Language Model for Social Media Analysis,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.18063,false,1
+2311.18063,TurkishBERTweet: Fast and Reliable Large Language Model for Social Media Analysis,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.18063,true,1
 2311.17487,Taiwan LLM: Bridging the Linguistic Divide with a Culturally Aligned Language Model,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.17487,true,1
 2311.17355,Are Large Language Models Good Fact Checkers: A Preliminary Study,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.17355,true,1
 2311.17307,RoKEPG: RoBERTa and Knowledge Enhancement for Prescription Generation of Traditional Chinese Medicine,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.17307,false,1
@@ -14199,8 +14199,8 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2311.15698,Cerbero-7B: A Leap Forward in Language-Specific LLMs Through Enhanced Chat Corpus Generation and Evaluation,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.15698,true,1
 2311.15525,Overview of the VLSP 2022 -- Abmusu Shared Task: A Data Challenge for Vietnamese Abstractive Multi-document Summarization,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.15525,false,1
 2311.14836,Custom Data Augmentation for low resource ASR using Bark and Retrieval-Based Voice Conversion,2023-11,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2311.14836,false,1
-2311.14727,Optimal strategies to perform multilingual analysis of social content for a novel dataset in the tourism domain,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.14727,false,3
-2311.14685,Comprehensive Assessment of Toxicity in ChatGPT,2023-11,arxiv_submission,arXiv preprint (cs.CY),https://arxiv.org/abs/2311.14685,true,2
+2311.14727,Optimal strategies to perform multilingual analysis of social content for a novel dataset in the tourism domain,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.14727,true,3
+2311.14685,Comprehensive Assessment of Toxicity in ChatGPT,2023-11,arxiv_submission,arXiv preprint (cs.CY),https://arxiv.org/abs/2311.14685,true,17
 2311.14583,GPT Struct Me: Probing GPT Models on Narrative Entity Extraction,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.14583,true,1
 2311.14539,CMed-GPT: Prompt Tuning for Entity-Aware Chinese Medical Dialogue Generation,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.14539,true,1
 2311.14169,Evaluating GPT-4's Vision Capabilities on Brazilian University Admission Exams,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.14169,true,1
@@ -14222,7 +14222,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2311.10514,When a Language Question Is at Stake. A Revisited Approach to Label Sensitive Content,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.10514,false,1
 2311.09861,ConceptPsy:A Benchmark Suite with Conceptual Comprehensiveness in Psychology,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.09861,true,1
 2311.09829,FollowEval: A Multi-Dimensional Benchmark for Assessing the Instruction-Following Capability of Large Language Models,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.09829,true,2
-2311.09774,"HuatuoGPT-II, One-stage Training for Medical Adaption of LLMs",2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.09774,true,1
+2311.09774,"HuatuoGPT-II, One-stage Training for Medical Adaption of LLMs",2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.09774,true,2
 2311.09748,Translation Aligned Sentence Embeddings for Turkish Language,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.09748,false,1
 2311.08836,Evaluating Gender Bias in the Translation of Gender-Neutral Languages into English,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.08836,true,5
 2311.08793,German FinBERT: A German Pre-trained Language Model,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.08793,false,1
@@ -14231,7 +14231,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2311.08097,Empowering Multi-step Reasoning across Languages via Tree-of-Thoughts,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.08097,,1
 2311.07767,GreekT5: A Series of Greek Sequence-to-Sequence Models for News Summarization,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.07767,true,1
 2311.07583,Cross-Dialect Sentence Transformation: A Comparative Analysis of Language Models for Adapting Sentences to British English,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.07583,true,1
-2311.07264,Danish Foundation Models,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.07264,true,1
+2311.07264,Danish Foundation Models,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.07264,false,1
 2311.07037,Phonological Level wav2vec2-based Mispronunciation Detection and Diagnosis Method,2023-11,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2311.07037,,1
 2311.06898,Retrieval and Generative Approaches for a Pregnancy Chatbot in Nepali with Stemmed and Non-Stemmed Data : A Comparative Study,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.06898,false,1
 2311.06851,Automatic Textual Normalization for Hate Speech Detection,2023-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2311.06851,false,1
@@ -14342,7 +14342,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2310.09089,Qilin-Med: Multi-stage Knowledge Injection Advanced Medical Large Language Model,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.09089,true,1
 2310.08166,Ziya-Visual: Bilingual Large Vision-Language Model via Multi-Task Instruction Tuning,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.08166,true,2
 2310.08102,QASiNa: Religious Domain Question Answering using Sirah Nabawiyah,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.08102,true,1
-2310.08085,Low-Resource Clickbait Spoiling for Indonesian via Question Answering,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.08085,false,1
+2310.08085,Low-Resource Clickbait Spoiling for Indonesian via Question Answering,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.08085,false,2
 2310.07637,OpsEval: A Comprehensive IT Operations Benchmark Suite for Large Language Models,2023-10,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2310.07637,true,2
 2310.07488,KwaiYiiMath: Technical Report,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.07488,true,2
 2310.07225,Do Large Language Models have Shared Weaknesses in Medical Question Answering?,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.07225,true,1
@@ -14370,7 +14370,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2310.01846,Benchmarking and Improving Generator-Validator Consistency of Language Models,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.01846,true,1
 2310.01271,LEEC: A Legal Element Extraction Dataset with an Extensive Domain-Specific Label System,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.01271,false,1
 2310.00905,All Languages Matter: On the Multilingual Safety of Large Language Models,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.00905,,1
-2310.00734,Robust Sentiment Analysis for Low Resource languages Using Data Augmentation Approaches: A Case Study in Marathi,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.00734,false,1
+2310.00734,Robust Sentiment Analysis for Low Resource languages Using Data Augmentation Approaches: A Case Study in Marathi,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.00734,true,1
 2310.00572,Colloquial Persian POS (CPPOS) Corpus: A Novel Corpus for Colloquial Persian Part of Speech Tagging,2023-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2310.00572,false,1
 2023.rocling-1.44,LingX at ROCLING 2023 MultiNER-Health Task: Intelligent Capture of Chinese Medical Named Entities by LLMs,2023-10,proceedings_month,Proceedings of the 35th Conference on Computational Linguistics and Speech Processing (ROCLING 2023),https://aclanthology.org/2023.rocling-1.44/,,1
 2023.rocling-1.41,YNU-ISE-ZXW at ROCLING 2023 MultiNER-Health Task: A Transformer-based Model with LoRA for Chinese Healthcare Named Entity Recognition,2023-10,proceedings_month,Proceedings of the 35th Conference on Computational Linguistics and Speech Processing (ROCLING 2023),https://aclanthology.org/2023.rocling-1.41/,,1
@@ -14432,7 +14432,7 @@ W4392903148,Pre-Trained Acoustic-and-Textual Modeling for End-To-End Speech-To-T
 2309.06844,Gpachov at CheckThat! 2023: A Diverse Multi-Approach Ensemble for Subjectivity Detection in News Articles,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06844,,1
 2309.06460,Widely Interpretable Semantic Representation: Frameless Meaning Representation for Broader Applicability,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06460,,1
 2309.06163,Overview of GUA-SPA at IberLEF 2023: Guarani-Spanish Code Switching Analysis,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06163,false,2
-2309.06132,Measuring vagueness and subjectivity in texts: from symbolic to neural VAGO,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06132,false,1
+2309.06132,Measuring vagueness and subjectivity in texts: from symbolic to neural VAGO,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06132,false,2
 2309.06105,Towards Visual Taxonomy Expansion,2023-09,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2309.06105,true,1
 2309.06089,Measuring Catastrophic Forgetting in Cross-Lingual Transfer Paradigms: Exploring Tuning Strategies,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06089,,1
 2309.06085,BHASA: A Holistic Southeast Asian Linguistic and Cultural Evaluation Suite for Large Language Models,2023-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2309.06085,true,4
@@ -14649,9 +14649,9 @@ W4385807460,SASPEECH: A Hebrew Single Speaker Dataset for Text To Speech and Voi
 2308.12568,A Small and Fast BERT for Chinese Medical Punctuation Restoration,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.12568,false,1
 2308.12477,American Stories: A Large-Scale Structured Text Dataset of Historical U.S. Newspapers,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.12477,,1
 2308.12131,Semantic Change Detection for the Romanian Language,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.12131,false,2
-2308.12038,Large Multilingual Models Pivot Zero-Shot Multimodal Learning across Languages,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.12038,true,2
+2308.12038,Large Multilingual Models Pivot Zero-Shot Multimodal Learning across Languages,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.12038,true,7
 2308.12025,Knowledge-injected Prompt Learning for Chinese Biomedical Entity Normalization,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.12025,false,1
-2308.11878,Cabrita: closing the gap for foreign languages,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.11878,true,1
+2308.11878,Cabrita: closing the gap for foreign languages,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.11878,true,2
 2308.11863,KinSPEAK: Improving speech recognition for Kinyarwanda via semi-supervised learning methods,2023-08,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2308.11863,false,1
 2308.11596,SeamlessM4T: Massively Multilingual & Multimodal Machine Translation,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.11596,,1
 2308.11589,Indonesian Automatic Speech Recognition with XLSR-53,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.11589,false,1
@@ -14673,7 +14673,7 @@ W4385807460,SASPEECH: A Hebrew Single Speaker Dataset for Text To Speech and Voi
 2308.08747,An Empirical Study of Catastrophic Forgetting in Large Language Models During Continual Fine-tuning,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.08747,true,1
 2308.08610,FootGPT : A Large Language Model Development Experiment on a Minimal Setting,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.08610,true,1
 2308.08147,MDDial: A Multi-turn Differential Diagnosis Dialogue Dataset with Reliability Evaluation,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.08147,,1
-2308.07556,A User-Centered Evaluation of Spanish Text Simplification,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.07556,false,1
+2308.07556,A User-Centered Evaluation of Spanish Text Simplification,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.07556,true,1
 2308.07282,Comparison between parameter-efficient techniques and full fine-tuning: A case study on multilingual news article classification,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.07282,,1
 2308.06463,GPT-4 Is Too Smart To Be Safe: Stealthy Chat with LLMs via Cipher,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.06463,true,2
 2308.05336,Developing an Informal-Formal Persian Corpus,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.05336,false,1
@@ -14695,7 +14695,7 @@ W4385807460,SASPEECH: A Hebrew Single Speaker Dataset for Text To Speech and Voi
 2308.01497,Large Language Model Displays Emergent Ability to Interpret Novel Literary Metaphors,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.01497,true,1
 2308.01408,UPB at IberLEF-2023 AuTexTification: Detection of Machine-Generated Text using Transformer Ensembles,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.01408,false,2
 2308.00802,GRDD: A Dataset for Greek Dialectal NLP,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.00802,false,2
-2308.00624,JIANG: Chinese Open Foundation Language Model,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.00624,true,1
+2308.00624,JIANG: Chinese Open Foundation Language Model,2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.00624,true,2
 2308.00240,"Towards Effective Ancient Chinese Translation: Dataset, Model, and Evaluation",2023-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2308.00240,true,1
 2023.tacl-1.56,Collective Human Opinions in Semantic Textual Similarity,2023-08,paper_text,"Transactions of the Association for Computational Linguistics, Volume 11",https://aclanthology.org/2023.tacl-1.56/,false,1
 2023.tacl-1.52,Multilingual Coreference Resolution in Multiparty Dialogue,2023-08,paper_text,"Transactions of the Association for Computational Linguistics, Volume 11",https://aclanthology.org/2023.tacl-1.52/,false,3
@@ -14783,9 +14783,9 @@ W4385807460,SASPEECH: A Hebrew Single Speaker Dataset for Text To Speech and Voi
 2307.02120,Multilingual Controllable Transformer-Based Lexical Simplification,2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.02120,true,3
 2307.01609,A Language Model for Grammatical Error Correction in L2 Russian,2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.01609,false,1
 2307.01458,CARE-MI: Chinese Benchmark for Misinformation Evaluation in Maternity and Infant Care,2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.01458,true,1
-2307.01387,"ALBERTI, a Multilingual Domain Specific Language Model for Poetry Analysis",2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.01387,false,3
+2307.01387,"ALBERTI, a Multilingual Domain Specific Language Model for Poetry Analysis",2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.01387,false,12
 2307.01163,Improving Language Plasticity via Pretraining with Active Forgetting,2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.01163,,1
-2307.00382,Low-Resource Cross-Lingual Adaptive Training for Nigerian Pidgin,2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.00382,false,2
+2307.00382,Low-Resource Cross-Lingual Adaptive Training for Nigerian Pidgin,2023-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2307.00382,true,2
 2023.woah-1.7,Benchmarking Offensive and Abusive Language in Dutch Tweets,2023-07,proceedings_month,The 7th Workshop on Online Abuse and Harms (WOAH),https://aclanthology.org/2023.woah-1.7/,false,1
 2023.woah-1.3,Towards Safer Communities: Detecting Aggression and Offensive Language in Code-Mixed Tweets to Combat Cyberbullying,2023-07,proceedings_month,The 7th Workshop on Online Abuse and Harms (WOAH),https://aclanthology.org/2023.woah-1.3/,,1
 2023.woah-1.20,HOMO-MEX: A Mexican Spanish Annotated Corpus for LGBT+phobia Detection on Twitter,2023-07,proceedings_month,The 7th Workshop on Online Abuse and Harms (WOAH),https://aclanthology.org/2023.woah-1.20/,false,1
@@ -15168,7 +15168,7 @@ W4391828777,"Lightweight, Multi-Speaker, Multi-Lingual Indic Text-to-Speech",202
 2306.16710,Automatic Speech Recognition of Non-Native Child Speech for Language Learning Applications,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16710,false,1
 2306.16644,Probabilistic Linguistic Knowledge and Token-level Text Augmentation,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16644,false,2
 2306.16636,CMATH: Can Your Language Model Pass Chinese Elementary School Math Test?,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16636,true,1
-2306.16322,Taqyim: Evaluating Arabic NLP Tasks Using ChatGPT Models,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16322,true,1
+2306.16322,Taqyim: Evaluating Arabic NLP Tasks Using ChatGPT Models,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16322,true,2
 2306.16313,An Adversarial Multi-Task Learning Method for Chinese Text Correction with Semantic Detection,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16313,false,1
 2306.16092,Chatlaw: A Multi-Agent Legal Assistant based on a Role-Aligned Mixture-of-Experts Architecture,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.16092,true,1
 2306.15978,Sentence-to-Label Generation Framework for Multi-task Learning of Japanese Sentence Classification and Named Entity Recognition,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.15978,true,1
@@ -15193,7 +15193,7 @@ W4391828777,"Lightweight, Multi-Speaker, Multi-Lingual Indic Text-to-Speech",202
 2306.11300,RS5M and GeoRSCLIP: A Large Scale Vision-Language Dataset and A Large Vision-Language Model for Remote Sensing,2023-06,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2306.11300,,1
 2306.11252,HK-LegiCoST: Leveraging Non-Verbatim Transcripts for Speech Translation,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.11252,false,2
 2306.11027,JiuZhang 2.0: A Unified Chinese Pre-trained Language Model for Multi-task Mathematical Problem Solving,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.11027,true,1
-2306.10968,BayLing: Bridging Cross-lingual Alignment and Instruction Following through Interactive Translation for Large Language Models,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.10968,true,2
+2306.10968,BayLing: Bridging Cross-lingual Alignment and Instruction Following through Interactive Translation for Large Language Models,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.10968,true,8
 2306.10821,Comparison of L2 Korean pronunciation error patterns from five L1 backgrounds by using automatic phonetic transcription,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.10821,false,1
 2306.10339,Persian Semantic Role Labeling Using Transfer Learning and BERT-Based Models,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.10339,false,1
 2306.10241,Snowman: A Million-scale Chinese Commonsense Knowledge Graph Distilled from Foundation Model,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.10241,true,1
@@ -15252,7 +15252,7 @@ W4391828777,"Lightweight, Multi-Speaker, Multi-Lingual Indic Text-to-Speech",202
 2306.03030,Benchmarking Large Language Models on CMExam -- A Comprehensive Chinese Medical Exam Dataset,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.03030,true,1
 2306.02982,PolyVoice: Language Models for Speech to Speech Translation,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.02982,true,3
 2306.02864,Leveraging Large Language Models for Topic Classification in the Domain of Public Affairs,2023-06,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2306.02864,false,1
-2306.02680,BeAts: Bengali Speech Acts Recognition using Multimodal Attention Fusion,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.02680,false,1
+2306.02680,BeAts: Bengali Speech Acts Recognition using Multimodal Attention Fusion,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.02680,false,2
 2306.02596,A Novel Interpretable and Generalizable Re-synchronization Model for Cued Speech based on a Multi-Cuer Corpus,2023-06,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2306.02596,false,1
 2306.02408,Evaluating and Improving Tool-Augmented Computation-Intensive Math Reasoning,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.02408,true,1
 2306.02334,Long Text Generation Challenge,2023-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2306.02334,,1
@@ -15338,7 +15338,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2305.14610,"This Land is {Your, My} Land: Evaluating Geopolitical Biases in Language Models",2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14610,true,11
 2305.14556,Unraveling ChatGPT: A Critical Analysis of AI-Generated Goal-Oriented Dialogues and Annotations,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14556,true,2
 2305.14471,CGCE: A Chinese Generative Chat Evaluation Benchmark for General and Financial Domains,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14471,true,1
-2305.14091,Revisiting Acceptability Judgements,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14091,true,1
+2305.14091,Revisiting Acceptability Judgements,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14091,true,2
 2305.14070,Assessing Linguistic Generalisation in Language Models: A Dataset for Brazilian Portuguese,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14070,false,1
 2305.14006,Multi-Granularity Prompts for Topic Shift Detection in Dialogue,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.14006,false,2
 2305.13821,GenSpectrum Chat: Data Exploration in Public Health Using Large Language Models,2023-05,arxiv_submission,arXiv preprint (q-bio.GN),https://arxiv.org/abs/2305.13821,,1
@@ -15348,7 +15348,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2305.13512,Can ChatGPT Detect Intent? Evaluating Large Language Models for Spoken Language Understanding,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.13512,true,6
 2305.13330,Unsupervised ASR via Cross-Lingual Pseudo-Labeling,2023-05,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2305.13330,false,3
 2305.13047,Automated stance detection in complex topics and small languages: the challenging case of immigration in polarizing news media,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.13047,true,1
-2305.12720,llm-japanese-dataset v0: Construction of Japanese Chat Dataset for Large Language Models and its Methodology,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.12720,true,1
+2305.12720,llm-japanese-dataset v0: Construction of Japanese Chat Dataset for Large Language Models and its Methodology,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.12720,true,2
 2305.12620,Keeping Up with the Language Models: Systematic Benchmark Extension for Bias Auditing,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.12620,,1
 2305.12518,VAKTA-SETU: A Speech-to-Speech Machine Translation Service in Select Indic Languages,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.12518,false,3
 2305.12480,Is Translation Helpful? An Empirical Analysis of Cross-Lingual Transfer in Low-Resource Dialog Generation,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.12480,true,2
@@ -15405,7 +15405,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2305.02810,Interpretable Sentence Representation with Variational Autoencoders and Attention,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.02810,false,1
 2305.02777,Unified Model Learning for Various Neural Machine Translation,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.02777,false,2
 2305.02606,"Re$^3$Dial: Retrieve, Reorganize and Rescale Dialogue Corpus for Long-Turn Open-Domain Dialogue Pre-training",2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.02606,true,1
-2305.02531,Can LLMs Capture Human Preferences?,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.02531,true,2
+2305.02531,Can LLMs Capture Human Preferences?,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.02531,true,22
 2305.02426,evaluating bert and parsbert for analyzing persian advertisement data,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.02426,false,1
 2305.01965,Analysing the Impact of Audio Quality on the Use of Naturalistic Long-Form Recordings for Infant-Directed Speech Research,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.01965,false,2
 2305.01710,From Stars to Insights: Exploration and Implementation of Unified Sentiment Analysis with Distant Supervision,2023-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2305.01710,false,2
@@ -15639,12 +15639,12 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2304.02757,The Saudi Privacy Policy Dataset,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.02757,false,1
 2304.02739,Bengali Fake Review Detection using Semi-supervised Generative Adversarial Networks,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.02739,false,1
 2304.01746,Is ChatGPT a Highly Fluent Grammatical Error Correction System? A Comprehensive Evaluation,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01746,,1
-2304.01352,A Simple and Effective Method of Cross-Lingual Plagiarism Detection,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01352,false,3
+2304.01352,A Simple and Effective Method of Cross-Lingual Plagiarism Detection,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01352,false,4
 2304.01246,Safety Analysis in the Era of Large Language Models: A Case Study of STPA using ChatGPT,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01246,true,1
 2304.01241,Detection of Homophobia & Transphobia in Dravidian Languages: Exploring Deep Learning Methods,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01241,false,2
 2304.01106,Crossword: A Semantic Approach to Data Compression via Masking,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01106,,1
 2304.01097,DoctorGLM: Fine-tuning your Chinese Doctor is not a Herculean Task,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.01097,true,1
-2304.01019,Simple Yet Effective Neural Ranking and Reranking Baselines for Cross-Lingual Information Retrieval,2023-04,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2304.01019,false,3
+2304.01019,Simple Yet Effective Neural Ranking and Reranking Baselines for Cross-Lingual Information Retrieval,2023-04,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2304.01019,false,4
 2304.00913,LAHM : Large Annotated Dataset for Multi-Domain and Multilingual Hate Speech Identification,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.00913,false,6
 2304.00717,MiniRBT: A Two-stage Distilled Small Chinese Pre-trained Model,2023-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.00717,false,1
 2304.12191,"""Genlangs"" and Zipf's Law: Do languages generated by ChatGPT statistically look human?",2023-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2304.12191,,1
@@ -15747,7 +15747,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2302.04511,A Large-Scale Analysis of Persian Tweets Regarding Covid-19 Vaccination,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.04511,false,1
 2302.03512,"A Survey on Arabic Named Entity Recognition: Past, Recent Advances, and Future Trends",2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.03512,false,1
 2302.02500,TempEL: Linking Dynamically Evolving and Newly Emerging Entities,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.02500,,1
-2302.01398,The unreasonable effectiveness of few-shot learning for machine translation,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.01398,true,2
+2302.01398,The unreasonable effectiveness of few-shot learning for machine translation,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.01398,true,4
 2302.01308,Large language models predict human sensory judgments across six modalities,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.01308,true,2
 2302.00856,idT5: Indonesian Version of Multilingual T5 Transformer,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.00856,true,1
 2302.00765,Visually Grounded Keyword Detection and Localisation for Low-Resource Languages,2023-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2302.00765,false,2
@@ -15780,7 +15780,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2301.03416,ERNIE 3.0 Tiny: Frustratingly Simple Method to Improve Task-Agnostic Distillation Generalization,2023-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2301.03416,false,2
 2301.03391,AI2: The next leap toward native language based and explainable machine learning framework,2023-01,arxiv_submission,arXiv preprint (cs.LG),https://arxiv.org/abs/2301.03391,,1
 2301.03319,FullStop:Punctuation and Segmentation Prediction for Dutch with Transformers,2023-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2301.03319,false,1
-2301.03136,Removing Non-Stationary Knowledge From Pre-Trained Language Models for Entity-Level Sentiment Classification in Finance,2023-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2301.03136,false,1
+2301.03136,Removing Non-Stationary Knowledge From Pre-Trained Language Models for Entity-Level Sentiment Classification in Finance,2023-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2301.03136,true,2
 2301.03119,Automatic Generation of German Drama Texts Using Fine Tuned GPT-2 Models,2023-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2301.03119,true,1
 2301.03029,Topic Modelling of Swedish Newspaper Articles about Coronavirus: a Case Study using Latent Dirichlet Allocation Method,2023-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2301.03029,false,1
 2301.02998,InPars-Light: Cost-Effective Unsupervised Training of Efficient Rankers,2023-01,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2301.02998,,1
@@ -15862,10 +15862,10 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2212.01779,MiLMo:Minority Multilingual Pre-trained Language Model,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.01779,false,5
 2212.01326,Legal Prompting: Teaching a Language Model to Think Like a Lawyer,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.01326,true,1
 2212.01083,Cross-Modal Mutual Learning for Cued Speech Recognition,2022-12,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2212.01083,false,3
-2212.00851,SOLD: Sinhala Offensive Language Dataset,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00851,false,1
+2212.00851,SOLD: Sinhala Offensive Language Dataset,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00851,false,2
 2212.00587,Embedding generation for text classification of Brazilian Portuguese user reviews: from bag-of-words to transformers,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00587,false,1
-2212.00586,Long-Document Cross-Lingual Summarization,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00586,false,2
-2212.00298,A Commonsense-Infused Language-Agnostic Learning Framework for Enhancing Prediction of Political Polarity in Multilingual News Headlines,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00298,false,1
+2212.00586,Long-Document Cross-Lingual Summarization,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00586,true,2
+2212.00298,A Commonsense-Infused Language-Agnostic Learning Framework for Enhancing Prediction of Political Polarity in Multilingual News Headlines,2022-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.00298,false,5
 2022.wmt-1.89,Unbabel-IST at the WMT Chat Translation Shared Task,2022-12,proceedings_month,Proceedings of the Seventh Conference on Machine Translation (WMT),https://aclanthology.org/2022.wmt-1.89/,true,4
 2022.wmt-1.86,Optum’s Submission to WMT22 Biomedical Translation Tasks,2022-12,proceedings_month,Proceedings of the Seventh Conference on Machine Translation (WMT),https://aclanthology.org/2022.wmt-1.86/,false,2
 2022.wmt-1.71,Findings of the First WMT Shared Task on Sign Language Translation (WMT-SLT22),2022-12,proceedings_month,Proceedings of the Seventh Conference on Machine Translation (WMT),https://aclanthology.org/2022.wmt-1.71/,false,1
@@ -16134,8 +16134,8 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2212.07424,Hope Speech Detection on Social Media Platforms,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.07424,,1
 2212.06041,"Sentiment Analysis of Persian Language: Review of Algorithms, Approaches and Datasets",2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2212.06041,false,1
 2211.17163,Misogyny classification of German newspaper forum comments,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.17163,false,1
-2211.16319,Benchmarking Evaluation Metrics for Code-Switching Automatic Speech Recognition,2022-11,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2211.16319,false,2
-2211.16172,Learnings from Technological Interventions in a Low Resource Language: Enhancing Information Access in Gondi,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.16172,false,2
+2211.16319,Benchmarking Evaluation Metrics for Code-Switching Automatic Speech Recognition,2022-11,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2211.16319,false,3
+2211.16172,Learnings from Technological Interventions in a Low Resource Language: Enhancing Information Access in Gondi,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.16172,true,2
 2211.15262,HERDPhobia: A Dataset for Hate Speech against Fulani in Nigeria,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.15262,false,3
 2211.15199,Large Pre-Trained Models with Extra-Large Vocabularies: A Contrastive Analysis of Hebrew BERT Models and a New One to Outperform Them All,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.15199,false,1
 2211.14402,An Analysis of Social Biases Present in BERT Variants Across Multiple Languages,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.14402,false,3
@@ -16144,7 +16144,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2211.13112,"This is the way: designing and compiling LEPISZCZE, a comprehensive NLP benchmark for Polish",2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.13112,false,1
 2211.13003,Detecting Conspiracy Theory Against COVID-19 Vaccines,2022-11,arxiv_submission,arXiv preprint (cs.CY),https://arxiv.org/abs/2211.13003,false,1
 2211.12796,IMaSC -- ICFOSS Malayalam Speech Corpus,2022-11,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2211.12796,false,1
-2211.12570,Predicting the Type and Target of Offensive Social Media Posts in Marathi,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.12570,false,1
+2211.12570,Predicting the Type and Target of Offensive Social Media Posts in Marathi,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.12570,false,3
 2211.12512,NLP meets psychotherapy: Using predicted client emotions and self-reported client emotions to measure emotional coherence,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.12512,false,1
 2211.11418,L3Cube-HindBERT and DevBERT: Pre-Trained BERT Transformer models for Devanagari based Hindi and Marathi Languages,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.11418,false,11
 2211.11363,AF Adapter: Continual Pretraining for Building Chinese Biomedical Language Model,2022-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2211.11363,false,1
@@ -16283,7 +16283,7 @@ W4372259832,FindAdaptNet: Find and Insert Adapters by Learned Layer Importance,2
 2210.05780,Cross-Lingual Speaker Identification Using Distant Supervision,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05780,false,2
 2210.05756,Streaming Punctuation for Long-form Dictation with Transformers,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05756,,1
 2210.05726,Automatic Speech Recognition of Low-Resource Languages Based on Chukchi,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05726,false,1
-2210.05715,Language Independent Stance Detection: Social Interaction-based Embeddings and Large Language Models,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05715,false,4
+2210.05715,Language Independent Stance Detection: Social Interaction-based Embeddings and Large Language Models,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05715,true,4
 2210.05610,MTet: Multi-domain Translation for English and Vietnamese,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05610,true,2
 2210.05487,Like a bilingual baby: The advantage of visually grounding a bilingual language model,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05487,false,2
 2210.05296,Natural Language Processing for Cognitive Analysis of Emotions,2022-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2210.05296,false,1
@@ -16487,7 +16487,7 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2209.11830,Multiple-Choice Question Generation: Towards an Automated Assessment Framework,2022-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2209.11830,,1
 2209.10848,MnTTS: An Open-Source Mongolian Text-to-Speech Synthesis Dataset and Accompanied Baseline,2022-09,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2209.10848,false,1
 2209.10583,Representing Affect Information in Word Embeddings,2022-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2209.10583,,1
-2209.10372,WeLM: A Well-Read Pre-trained Language Model for Chinese,2022-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2209.10372,true,1
+2209.10372,WeLM: A Well-Read Pre-trained Language Model for Chinese,2022-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2209.10372,true,3
 2209.09631,De-Identification of French Unstructured Clinical Notes for Machine Learning Tasks,2022-09,arxiv_submission,arXiv preprint (cs.CR),https://arxiv.org/abs/2209.09631,false,1
 2209.09433,Non-Linguistic Supervision for Contrastive Learning of Sentence Embeddings,2022-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2209.09433,,1
 2209.08524,A Benchmark for Understanding and Generating Dialogue between Characters in Stories,2022-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2209.08524,true,1
@@ -16554,7 +16554,7 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2208.12097,Training a T5 Using Lab-sized Resources,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.12097,true,1
 2208.11761,IndicSUPERB: A Speech Processing Universal Performance Benchmark for Indian languages,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.11761,,1
 2208.11484,An End-to-End OCR Framework for Robust Arabic-Handwriting Recognition using a Novel Transformers-based Model and an Innovative 270 Million-Words Multi-Font Corpus of Classical Arabic with Diacritics,2022-08,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2208.11484,false,1
-2208.11194,Bitext Mining for Low-Resource Languages via Contrastive Learning,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.11194,false,2
+2208.11194,Bitext Mining for Low-Resource Languages via Contrastive Learning,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.11194,false,3
 2208.06216,Is Your Model Sensitive? SPeDaC: A New Benchmark for Detecting and Classifying Sensitive Personal Data,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.06216,,1
 2208.04799,Thai Wav2Vec2.0 with CommonVoice V8,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.04799,false,1
 2208.04568,The Impact of Data Corruption on Named Entity Recognition for Low-resourced Languages,2022-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.04568,,1
@@ -16570,11 +16570,11 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2022.nejlt-1.9,Contextualized embeddings for semantic change detection: Lessons learned,2022-08,journal_publication,"Northern European Journal of Language Technology, Volume 8",https://aclanthology.org/2022.nejlt-1.9/,,1
 2022.nejlt-1.8,"Lexical variation in English language podcasts, editorial media, and social media",2022-08,journal_publication,"Northern European Journal of Language Technology, Volume 8",https://aclanthology.org/2022.nejlt-1.8/,,1
 2208.11488,MEG-MASC: a high-quality magneto-encephalography dataset for evaluating natural speech processing,2022-07,arxiv_submission,arXiv preprint (q-bio.QM),https://arxiv.org/abs/2208.11488,,1
-2208.00463,Mismatching-Aware Unsupervised Translation Quality Estimation For Low-Resource Languages,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.00463,false,2
+2208.00463,Mismatching-Aware Unsupervised Translation Quality Estimation For Low-Resource Languages,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2208.00463,false,7
 2207.14636,Detecting Spam Reviews on Vietnamese E-commerce Websites,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.14636,false,1
 2207.13988,Sequence to sequence pretraining for a less-resourced Slovenian language,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.13988,true,1
 2207.13948,An Interpretability Evaluation Benchmark for Pre-trained Language Models,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.13948,false,2
-2207.13005,Hansel: A Chinese Few-Shot and Zero-Shot Entity Linking Benchmark,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.13005,false,1
+2207.13005,Hansel: A Chinese Few-Shot and Zero-Shot Entity Linking Benchmark,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.13005,true,1
 2207.12940,Learning structures of the French clinical language:development and validation of word embedding models using 21 million clinical reports from electronic health records,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.12940,false,1
 2207.12759,Training Effective Neural Sentence Encoders from Automatically Mined Paraphrases,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.12759,false,1
 2207.12406,UrduFake@FIRE2020: Shared Track on Fake News Identification in Urdu,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.12406,false,1
@@ -16608,7 +16608,7 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2207.01893,ASR-Generated Text for Language Model Pre-training Applied to Speech Tasks,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.01893,false,1
 2207.01672,A Cascade Model for Argument Mining in Japanese Political Discussions: the QA Lab-PoliInfo-3 Case Study,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.01672,false,1
 2207.01312,Vietnamese Capitalization and Punctuation Recovery Models,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.01312,false,1
-2207.01054,Multi-aspect Multilingual and Cross-lingual Parliamentary Speech Analysis,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.01054,false,6
+2207.01054,Multi-aspect Multilingual and Cross-lingual Parliamentary Speech Analysis,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.01054,false,8
 2207.00785,ANEC: An Amharic Named Entity Corpus and Transformer Based Recognizer,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.00785,false,1
 2207.00774,Computer-assisted Pronunciation Training -- Speech synthesis is almost all you need,2022-07,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2207.00774,false,1
 2207.00560,Is neural language acquisition similar to natural? A chronological probing study,2022-07,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2207.00560,,1
@@ -16825,10 +16825,10 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2206.07106,NewsEdits: A News Article Revision Dataset and a Document-Level Reasoning Challenge,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.07106,false,2
 2206.06588,Shopping Queries Dataset: A Large-Scale ESCI Benchmark for Improving Product Search,2022-06,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2206.06588,false,3
 2206.06315,JiuZhang: A Chinese Pre-trained Language Model for Mathematical Problem Understanding,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.06315,true,1
-2206.05224,A Multi-Task Benchmark for Korean Legal Language Understanding and Judgement Prediction,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.05224,false,1
+2206.05224,A Multi-Task Benchmark for Korean Legal Language Understanding and Judgement Prediction,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.05224,true,1
 2206.04925,RuCoCo: a new Russian corpus with coreference annotation,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.04925,false,1
 2206.04253,CLTS+: A New Chinese Long Text Summarization Dataset with Abstractive Summaries,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.04253,false,1
-2206.03870,The Open corpus of the Veps and Karelian languages: overview and applications,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.03870,false,2
+2206.03870,The Open corpus of the Veps and Karelian languages: overview and applications,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.03870,false,3
 2206.03390,"Gender Bias in Word Embeddings: A Comprehensive Analysis of Frequency, Syntax, and Semantics",2022-06,arxiv_submission,arXiv preprint (cs.CY),https://arxiv.org/abs/2206.03390,,1
 2206.03354,cViL: Cross-Lingual Training of Vision-Language Models using Knowledge Distillation,2022-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2206.03354,false,3
 2206.03132,CitySpec: An Intelligent Assistant System for Requirement Specification in Smart Cities,2022-06,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2206.03132,,1
@@ -17291,7 +17291,7 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2205.14484,Happenstance: Utilizing Semantic Search to Track Russian State Media Narratives about the Russo-Ukrainian War On Reddit,2022-05,arxiv_submission,arXiv preprint (cs.SI),https://arxiv.org/abs/2205.14484,false,1
 2205.14140,CEBaB: Estimating the Causal Effects of Real-World Concepts on NLP Model Behavior,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.14140,true,1
 2205.12598,RobustLR: Evaluating Robustness to Logical Perturbation in Deductive Reasoning,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.12598,,1
-2205.12012,Analysing the Greek Parliament Records with Emotion Classification,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.12012,false,1
+2205.12012,Analysing the Greek Parliament Records with Emotion Classification,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.12012,false,2
 2205.11737,PERT: A New Solution to Pinyin to Character Conversion Task,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.11737,false,1
 2205.11162,A Self-Paced Mixed Distillation Method for Non-Autoregressive Generation,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.11162,,1
 2205.11159,RuNNE-2022 Shared Task: Recognizing Nested Named Entities,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.11159,false,1
@@ -17300,7 +17300,7 @@ W4224861836,Linguistic-Acoustic Similarity Based Accent Shift for Accent Recogni
 2205.10530,Scenario-based Multi-product Advertising Copywriting Generation for E-Commerce,2022-05,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2205.10530,true,1
 2205.10412,Current Trends and Approaches in Synonyms Extraction: Potential Adaptation to Arabic,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.10412,false,1
 2205.09744,Overcoming Language Disparity in Online Content Classification with Multimodal Learning,2022-05,arxiv_submission,arXiv preprint (cs.LG),https://arxiv.org/abs/2205.09744,,1
-2205.08024,Harnessing Multilingual Resources to Question Answering in Arabic,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.08024,false,1
+2205.08024,Harnessing Multilingual Resources to Question Answering in Arabic,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.08024,false,2
 2205.07303,TiBERT: Tibetan Pre-trained Language Model,2022-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2205.07303,false,1
 2205.06985,Generating Tips from Song Reviews: A New Dataset and Framework,2022-05,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2205.06985,false,1
 2205.06887,AVCAffe: A Large Scale Audio-Visual Dataset of Cognitive Load and Affect for Remote Work,2022-05,arxiv_submission,arXiv preprint (cs.HC),https://arxiv.org/abs/2205.06887,,1
@@ -17555,16 +17555,16 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2204.13604,MeSHup: A Corpus for Full Text Biomedical Document Indexing,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.13604,,1
 2204.13511,RobBERTje: a Distilled Dutch BERT Model,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.13511,false,1
 2204.13418,Simplifying Multilingual News Clustering Through Projection From a Shared Space,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.13418,,1
-2204.12753,A Comprehensive Understanding of Code-mixed Language Semantics using Hierarchical Transformer,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.12753,false,7
+2204.12753,A Comprehensive Understanding of Code-mixed Language Semantics using Hierarchical Transformer,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.12753,false,8
 2204.12710,CREER: A Large-Scale Corpus for Relation Extraction and Entity Recognition,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.12710,false,1
 2204.12633,Developing Universal Dependency Treebanks for Magahi and Braj,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.12633,false,2
 2204.12093,Approach to Predicting News -- A Precise Multi-LSTM Network With BERT,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.12093,false,1
 2204.12052,Pretraining Chinese BERT for Detecting Word Insertion and Deletion Errors,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.12052,false,1
 2204.10543,Zero and Few-shot Learning for Author Profiling,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.10543,false,2
 2204.10196,Multimodal Hate Speech Detection from Bengali Memes and Texts,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.10196,false,1
-2204.10195,IIITDWD-ShankarB@ Dravidian-CodeMixi-HASOC2021: mBERT based model for identification of offensive content in south Indian languages,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.10195,false,2
+2204.10195,IIITDWD-ShankarB@ Dravidian-CodeMixi-HASOC2021: mBERT based model for identification of offensive content in south Indian languages,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.10195,false,3
 2204.10080,Identifying and Characterizing Active Citizens who Refute Misinformation in Social Media,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.10080,false,2
-2204.09711,yosm: A new yoruba sentiment corpus for movie reviews,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.09711,false,1
+2204.09711,yosm: A new yoruba sentiment corpus for movie reviews,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.09711,false,2
 2204.09220,LingYi: Medical Conversational Question Answering System based on Multi-modal Knowledge Graphs,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.09220,false,1
 2204.08960,Building Odia Shallow Parser,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.08960,false,1
 2204.08832,Impact of Tokenization on Language Models: An Analysis for Turkish,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.08832,false,1
@@ -17579,20 +17579,20 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2204.07182,Analysing similarities between legal court documents using natural language processing approaches based on Transformers,2022-04,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2204.07182,true,1
 2204.07002,XLMRQA: Open-Domain Question Answering on Vietnamese Wikipedia-based Textual Knowledge Source,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.07002,false,1
 2204.06502,Study of Indian English Pronunciation Variabilities relative to Received Pronunciation,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.06502,,1
-2204.06457,The Impact of Cross-Lingual Adjustment of Contextual Word Representations on Zero-Shot Transfer,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.06457,false,4
+2204.06457,The Impact of Cross-Lingual Adjustment of Contextual Word Representations on Zero-Shot Transfer,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.06457,false,5
 2204.05879,Generating Full Length Wikipedia Biographies: The Impact of Gender Bias on the Retrieval-Based Generation of Women Biographies,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.05879,,1
 2204.05634,Idiomify -- Building a Collocation-supplemented Reverse Dictionary of English Idioms with Word2Vec for non-native learners,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.05634,,1
 2204.05617,ASR in German: A Detailed Error Analysis,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.05617,false,1
 2204.05232,Survey of Aspect-based Sentiment Analysis Datasets,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.05232,,1
 2204.05208,"""FIJO"": a French Insurance Soft Skill Detection Dataset",2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.05208,false,1
 2204.05042,Resources for Turkish Natural Language Processing: A critical survey,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.05042,false,1
-2204.04873,Adapting BigScience Multilingual Model to Unseen Languages,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.04873,true,2
+2204.04873,Adapting BigScience Multilingual Model to Unseen Languages,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.04873,true,3
 2204.04748,Breaking Character: Are Subwords Good Enough for MRLs After All?,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.04748,false,3
 2204.04611,Decay No More: A Persistent Twitter Dataset for Learning Social Meaning,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.04611,,1
 2204.03951,RuBioRoBERTa: a pre-trained biomedical language model for Russian language biomedical text mining,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.03951,false,1
 2204.03939,"GigaST: A 10,000-hour Pseudo Speech Translation Corpus",2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.03939,false,3
 2204.03863,Automatic Pronunciation Assessment using Self-Supervised Speech Representation Learning,2022-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2204.03863,false,1
-2204.03831,Marvelous Agglutinative Language Effect on Cross Lingual Transfer Learning,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.03831,false,1
+2204.03831,Marvelous Agglutinative Language Effect on Cross Lingual Transfer Learning,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.03831,false,4
 2204.03465,BERTuit: Understanding Spanish language in Twitter through a native transformer,2022-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2204.03465,false,1
 2204.03428,Detecting Vocal Fatigue with Neural Embeddings,2022-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2204.03428,,1
 2204.03417,Detecting Dysfluencies in Stuttering Therapy Using wav2vec 2.0,2022-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2204.03417,false,2
@@ -17625,9 +17625,9 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2203.15173,An Evaluation Dataset for Legal Word Embedding: A Case Study On Chinese Codex,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.15173,false,1
 2203.14876,"Finnish Parliament ASR corpus - Analysis, benchmarks and statistics",2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.14876,false,1
 2203.14757,STUDIES: Corpus of Japanese Empathetic Dialogue Speech Towards Friendly Voice Agent,2022-03,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2203.14757,false,1
-2203.14049,Joint Transformer/RNN Architecture for Gesture Typing in Indic Languages,2022-03,arxiv_submission,arXiv preprint (cs.LG),https://arxiv.org/abs/2203.14049,false,2
+2203.14049,Joint Transformer/RNN Architecture for Gesture Typing in Indic Languages,2022-03,arxiv_submission,arXiv preprint (cs.LG),https://arxiv.org/abs/2203.14049,false,8
 2203.13430,Plagiarism Detection in the Bengali Language: A Text Similarity-Based Approach,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.13430,false,1
-2203.13344,Linking Emergent and Natural Languages via Corpus Transfer,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.13344,true,1
+2203.13344,Linking Emergent and Natural Languages via Corpus Transfer,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.13344,true,12
 2203.12907,Mono vs Multilingual BERT: A Case Study in Hindi and Marathi Named Entity Recognition,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.12907,false,2
 2203.12906,Lahjoita puhetta -- a large-scale corpus of spoken Finnish with some benchmarks,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.12906,false,1
 2203.12886,Automatic Speech Recognition for Speech Assessment of Persian Preschool Children,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.12886,false,1
@@ -17635,11 +17635,11 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2203.11400,VLSP 2021 - ViMRC Challenge: Vietnamese Machine Reading Comprehension,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.11400,false,1
 2203.11008,Transformer-based HTR for Historical Documents,2022-03,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2203.11008,,1
 2203.10929,General and Domain Adaptive Chinese Spelling Check with Error Consistent Pretraining,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.10929,false,1
-2203.10845,Neural Token Segmentation for High Token-Internal Complexity,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.10845,false,2
+2203.10845,Neural Token Segmentation for High Token-Internal Complexity,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.10845,false,3
 2203.10024,Offensive Language Detection in Under-resourced Algerian Dialectal Arabic Language,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.10024,false,1
 2203.09963,Towards Lithuanian grammatical error correction,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.09963,true,1
 2203.09946,Prompt-based Generative Approach towards Multi-Hierarchical Medical Dialogue State Tracking,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.09946,true,1
-2203.07742,ViWOZ: A Multi-Domain Task-Oriented Dialogue Systems Dataset For Low-resource Language,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.07742,false,1
+2203.07742,ViWOZ: A Multi-Domain Task-Oriented Dialogue Systems Dataset For Low-resource Language,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.07742,true,2
 2203.07644,Efficient Long Sequence Encoding via Synchronization,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.07644,false,1
 2203.06925,WCL-BBCD: A Contrastive Learning and Knowledge Graph Approach to Named Entity Recognition,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.06925,,1
 2203.06906,PERT: Pre-training BERT with Permuted Language Model,2022-03,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.06906,false,2
@@ -17656,7 +17656,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2022.cl-1.2,To Augment or Not to Augment? A Comparative Study on Text Augmentation Techniques for Low-Resource NLP,2022-03,proceedings_month,"Computational Linguistics, Volume 48, Issue 1 - March 2022",https://aclanthology.org/2022.cl-1.2/,false,13
 2203.03542,Fine-Tuning Approach for Arabic Offensive Language Detection System: BERT-Based Model,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2203.03542,false,1
 2202.12575,Mining Naturally-occurring Corrections and Paraphrases from Wikipedia's Revision History,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.12575,false,1
-2202.12142,Pretraining without Wordpieces: Learning Over a Vocabulary of Millions of Words,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.12142,false,1
+2202.12142,Pretraining without Wordpieces: Learning Over a Vocabulary of Millions of Words,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.12142,false,2
 2202.11929,Word Segmentation on Discovered Phone Units with Dynamic Programming and Self-Supervised Scoring,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.11929,false,5
 2202.10710,Incorporating Constituent Syntax for Coreference Resolution,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.10710,false,2
 2202.10290,Speaker Adaptation Using Spectro-Temporal Deep Features for Dysarthric and Elderly Speech Recognition,2022-02,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2202.10290,,1
@@ -17665,8 +17665,8 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2202.09509,PETCI: A Parallel English Translation Dataset of Chinese Idioms,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.09509,false,2
 2202.09022,TURNER: The Uncertainty-based Retrieval Framework for Chinese NER,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.09022,false,1
 2202.08533,AISHELL-NER: Named Entity Recognition from Chinese Speech,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.08533,false,1
-2202.08011,"Towards Identifying Social Bias in Dialog Systems: Frame, Datasets, and Benchmarks",2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.08011,false,1
-2202.07791,Russian SuperGLUE 1.1: Revising the Lessons not Learned by Russian NLP models,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.07791,false,1
+2202.08011,"Towards Identifying Social Bias in Dialog Systems: Frame, Datasets, and Benchmarks",2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.08011,true,1
+2202.07791,Russian SuperGLUE 1.1: Revising the Lessons not Learned by Russian NLP models,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.07791,true,1
 2202.07094,Matching Tweets With Applicable Fact-Checks Across Languages,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.07094,false,4
 2202.06871,Sequence-to-Sequence Resources for Catalan,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.06871,true,2
 2202.06769,Punctuation restoration in Swedish through fine-tuned KB-BERT,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.06769,false,1
@@ -17676,7 +17676,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2202.05209,Improving Automatic Speech Recognition for Non-Native English with Transfer Learning and Language Model Decoding,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.05209,,1
 2202.04725,TamilEmo: Finegrained Emotion Detection Dataset for Tamil,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.04725,false,1
 2202.03612,HistBERT: A Pre-trained Language Model for Diachronic Lexical Semantic Analysis,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.03612,,1
-2202.03371,Cedille: A large autoregressive French language model,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.03371,true,1
+2202.03371,Cedille: A large autoregressive French language model,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.03371,true,2
 2202.02635,Multilingual Hate Speech and Offensive Content Detection using Modified Cross-entropy Loss,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.02635,false,2
 2202.02398,Pirá: A Bilingual Portuguese-English Dataset for Question-Answering about the Ocean,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.02398,false,2
 2202.02312,A Dataset for Interactive Vision-Language Navigation with Unknown Command Feasibility,2022-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2202.02312,false,1
@@ -17733,7 +17733,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2112.13800,"""A Passage to India"": Pre-trained Word Embeddings for Indian Languages",2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.13800,false,13
 2112.13634,A Survey on non-English Question Answering Dataset,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.13634,false,14
 2112.13610,CUGE: A Chinese Language Understanding and Generation Evaluation Benchmark,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.13610,true,1
-2112.13237,CABACE: Injecting Character Sequence Information and Domain Knowledge for Enhanced Acronym and Long-Form Extraction,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.13237,false,4
+2112.13237,CABACE: Injecting Character Sequence Information and Domain Knowledge for Enhanced Acronym and Long-Form Extraction,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.13237,false,5
 2112.12731,ERNIE 3.0 Titan: Exploring Larger-scale Knowledge Enhanced Pre-training for Language Understanding and Generation,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.12731,true,1
 2112.12356,Do Multi-Lingual Pre-trained Language Models Reveal Consistent Token Attributions in Different Languages?,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.12356,false,14
 2112.12318,Investigating Effect of Dialogue History in Multilingual Task Oriented Dialogue Systems,2021-12,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2112.12318,,1
@@ -17812,7 +17812,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2111.14301,PSG: Prompt-based Sequence Generation for Acronym Extraction,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.14301,true,2
 2111.14192,Zero-Shot Cross-Lingual Transfer in Legal Domain Using Transformer Models,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.14192,false,3
 2111.13982,Language models in word sense disambiguation for Polish,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.13982,false,1
-2111.13974,Exploring Transformer Based Models to Identify Hate Speech and Offensive Content in English and Indo-Aryan Languages,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.13974,false,2
+2111.13974,Exploring Transformer Based Models to Identify Hate Speech and Offensive Content in English and Indo-Aryan Languages,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.13974,false,3
 2111.12939,Probabilistic Impact Score Generation using Ktrain-BERT to Identify Hate Words from Twitter Discussions,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.12939,,1
 2111.12872,Less is More: Generating Grounded Navigation Instructions from Landmarks,2021-11,arxiv_submission,arXiv preprint (cs.CV),https://arxiv.org/abs/2111.12872,true,3
 2111.12421,Few-shot Named Entity Recognition with Cloze Questions,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.12421,false,2
@@ -17828,7 +17828,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2111.10100,Does BERT look at sentiment lexicon?,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.10100,false,1
 2111.10097,Lexicon-based Methods vs. BERT for Text Sentiment Analysis,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.10097,false,1
 2111.10047,Semi-supervised transfer learning for language expansion of end-to-end speech recognition models to low-resource languages,2021-11,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2111.10047,false,2
-2111.09836,Pegasus@Dravidian-CodeMix-HASOC2021: Analyzing Social Media Content for Detection of Offensive Text,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.09836,false,2
+2111.09836,Pegasus@Dravidian-CodeMix-HASOC2021: Analyzing Social Media Content for Detection of Offensive Text,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.09836,false,3
 2111.09543,DeBERTaV3: Improving DeBERTa using ELECTRA-Style Pre-Training with Gradient-Disentangled Embedding Sharing,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.09543,,1
 2111.09344,The People's Speech: A Large-Scale Diverse English Speech Recognition Dataset for Commercial Usage,2021-11,arxiv_submission,arXiv preprint (cs.LG),https://arxiv.org/abs/2111.09344,,1
 2111.09296,XLS-R: Self-supervised Cross-lingual Speech Representation Learning at Scale,2021-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2111.09296,,1
@@ -18099,7 +18099,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2110.14532,FacTeR-Check: Semi-automated fact-checking through Semantic Similarity and Natural Language Inference,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.14532,false,2
 2110.13658,Can Character-based Language Models Improve Downstream Task Performance in Low-Resource and Noisy Language Scenarios?,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.13658,false,2
 2110.13032,Paradigm Shift in Language Modeling: Revisiting CNN for Modeling Sanskrit Originated Bengali and Hindi Language,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.13032,false,2
-2110.12687,"Fine-tuning of Pre-trained Transformers for Hate, Offensive, and Profane Content Detection in English and Marathi",2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.12687,false,2
+2110.12687,"Fine-tuning of Pre-trained Transformers for Hate, Offensive, and Profane Content Detection in English and Marathi",2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.12687,false,3
 2110.12201,Spanish Legalese Language Model and Corpora,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.12201,false,1
 2110.12200,Hate and Offensive Speech Detection in Hindi and Marathi,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.12200,false,2
 2110.10874,CNewSum: A Large-scale Chinese News Summarization Dataset with Human-annotated Adequacy and Deducibility Level,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.10874,false,1
@@ -18108,7 +18108,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2110.09393,Ceasing hate withMoH: Hate Speech Detection in Hindi-English Code-Switched Language,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.09393,false,2
 2110.09086,ViraPart: A Text Refinement Framework for Automatic Speech Recognition and Natural Language Processing Tasks in Persian,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.09086,false,1
 2110.08731,Improving End-To-End Modeling for Mispronunciation Detection with Effective Augmentation Mechanisms,2021-10,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2110.08731,,1
-2110.07982,Scribosermo: Fast Speech-to-Text models for German and other Languages,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.07982,false,4
+2110.07982,Scribosermo: Fast Speech-to-Text models for German and other Languages,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.07982,false,5
 2110.07592,DeToxy: A Large-Scale Multimodal Dataset for Toxicity Classification in Spoken Utterances,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.07592,,1
 2110.07244,Building Chinese Biomedical Language Models via Multi-Level Text Discrimination,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.07244,false,1
 2110.06847,Ousiometrics: The essence of meaning aligns with a power-danger-structure framework instead of valence-arousal-dominance,2021-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2110.06847,,1
@@ -18161,7 +18161,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2109.12683,On the Prunability of Attention Heads in Multilingual BERT,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.12683,,1
 2109.12346,DziriBERT: a Pre-trained Language Model for the Algerian Dialect,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.12346,false,1
 2109.12104,GERNERMED -- An Open German Medical NER Model,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.12104,false,1
-2109.11087,BiRdQA: A Bilingual Dataset for Question Answering on Tricky Riddles,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.11087,false,2
+2109.11087,BiRdQA: A Bilingual Dataset for Question Answering on Tricky Riddles,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.11087,true,2
 2109.10952,Cross-linguistically Consistent Semantic and Syntactic Annotation of Child-directed Speech,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.10952,false,2
 2109.10724,Low-Latency Incremental Text-to-Speech Synthesis with Distilled Context Prediction Network,2021-09,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2109.10724,,1
 2109.10294,DeepSTL -- From English Requirements to Signal Temporal Logic,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.10294,,1
@@ -18186,7 +18186,7 @@ W3206801991,KaraSinger: Score-Free Singing Voice Synthesis with VQ-VAE Using Mel
 2109.02325,MyProfessors: Mining Turkish Student Reviews,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.02325,false,1
 2109.01839,Towards Expressive Communication with Internet Memes: A New Multimodal Conversation Dataset and Benchmark,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.01839,false,1
 2109.01653,CREAK: A Dataset for Commonsense Reasoning over Entity Knowledge,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.01653,,1
-2109.01628,Cross-Lingual Training with Dense Retrieval for Document Retrieval,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.01628,false,7
+2109.01628,Cross-Lingual Training with Dense Retrieval for Document Retrieval,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.01628,true,7
 2109.01293,An Open-Source Dataset and A Multi-Task Model for Malay Named Entity Recognition,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.01293,false,1
 2109.00993,LegaLMFiT: Efficient Short Legal Text Classification with LSTM Language Model Pre-Training,2021-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.00993,,1
 2021.tacl-1.60,Measuring and Improving Consistency in Pretrained Language Models,2021-09,paper_text,"Transactions of the Association for Computational Linguistics, Volume 9",https://aclanthology.org/2021.tacl-1.60/,,1
@@ -18312,7 +18312,7 @@ W3145189018,Comparing CTC and LFMMI for Out-of-Domain Adaptation of wav2vec 2.0 
 2109.00025,Sense representations for Portuguese: experiments with sense embeddings and deep neural language models,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2109.00025,false,1
 2108.13897,mMARCO: A Multilingual Version of the MS MARCO Passage Ranking Dataset,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.13897,,1
 2108.13653,Explaining Classes through Word Attribution,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.13653,,1
-2108.13620,Cross-Lingual Text Classification of Transliterated Hindi and Malayalam,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.13620,false,2
+2108.13620,Cross-Lingual Text Classification of Transliterated Hindi and Malayalam,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.13620,false,3
 2108.12531,Speech Representations and Phoneme Classification for Preserving the Endangered Language of Ladin,2021-08,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2108.12531,false,1
 2108.12465,Code-switched inspired losses for generic spoken dialog representations,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.12465,false,5
 2108.12177,Offensive Language Identification in Low-resourced Code-mixed Dravidian languages using Pseudo-labeling,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.12177,false,3
@@ -18321,7 +18321,7 @@ W3145189018,Comparing CTC and LFMMI for Out-of-Domain Adaptation of wav2vec 2.0 
 2108.11308,What do pre-trained code models know about code?,2021-08,arxiv_submission,arXiv preprint (cs.SE),https://arxiv.org/abs/2108.11308,,1
 2108.10939,Towards Offensive Language Identification for Tamil Code-Mixed YouTube Comments and Posts,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.10939,false,2
 2108.10580,Detection of Criminal Texts for the Polish State Border Guard,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.10580,false,1
-2108.09889,A Unified Transformer-based Framework for Duplex Text Normalization,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.09889,false,3
+2108.09889,A Unified Transformer-based Framework for Duplex Text Normalization,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.09889,true,3
 2108.09814,UzBERT: pretraining a BERT model for Uzbek,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.09814,false,1
 2108.09546,How Cute is Pikachu? Gathering and Ranking Pokémon Properties from Data with Pokémon Word Embeddings,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.09546,,1
 2108.08708,Czech News Dataset for Semantic Textual Similarity,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.08708,false,1
@@ -18336,7 +18336,7 @@ W3145189018,Comparing CTC and LFMMI for Out-of-Domain Adaptation of wav2vec 2.0 
 2108.03067,Deriving Disinformation Insights from Geolocalized Twitter Callouts,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.03067,false,3
 2108.02830,Hate Speech Detection in Roman Urdu,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.02830,false,1
 2108.02725,VisualTextRank: Unsupervised Graph-based Content Extraction for Automating Ad Text to Image Search,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.02725,,1
-2108.02524,Bambara Language Dataset for Sentiment Analysis,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.02524,false,1
+2108.02524,Bambara Language Dataset for Sentiment Analysis,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.02524,false,2
 2108.01812,Improving Distinction between ASR Errors and Speech Disfluencies with Feature Space Interpolation,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.01812,false,2
 2108.01547,EVA: An Open-Domain Chinese Dialogue System with Large-Scale Generative Pre-Training,2021-08,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2108.01547,true,1
 2108.01469,Creation and Detection of German Voice Deepfakes,2021-08,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2108.01469,false,1
@@ -18749,7 +18749,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2106.03937,Byakto Speech: Real-time long speech synthesis with convolutional neural network: Transfer learning from English to Bangla,2021-05,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2106.03937,,1
 2105.15079,SA2SL: From Aspect-Based Sentiment Analysis to Social Listening System for Business Intelligence,2021-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2105.15079,false,1
 2105.15033,DiaKG: an Annotated Diabetes Dataset for Medical Knowledge Graph Construction,2021-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2105.15033,false,1
-2105.14880,A Multilingual Modeling Method for Span-Extraction Reading Comprehension,2021-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2105.14880,false,2
+2105.14880,A Multilingual Modeling Method for Span-Extraction Reading Comprehension,2021-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2105.14880,false,3
 2105.14309,A Simple Voting Mechanism for Online Sexist Content Identification,2021-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2105.14309,false,2
 2105.14201,CNTLS: A Benchmark Dataset for Abstractive or Extractive Chinese Timeline Summarization,2021-05,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2105.14201,true,1
 2105.13578,Hierarchical Transformer Encoders for Vietnamese Spelling Correction,2021-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2105.13578,false,1
@@ -18828,7 +18828,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2104.09647,NewsEdits: A Dataset of Revision Histories for News Articles (Technical Report: Data Processing),2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.09647,false,2
 2104.09047,Neural Unsupervised Semantic Role Labeling,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.09047,,1
 2104.09006,Sentiment Classification in Swahili Language Using Multilingual BERT,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.09006,false,1
-2104.08836,LayoutXLM: Multimodal Pre-training for Multilingual Visually-rich Document Understanding,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.08836,false,7
+2104.08836,LayoutXLM: Multimodal Pre-training for Multilingual Visually-rich Document Understanding,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.08836,false,8
 2104.08755,DCH-2: A Parallel Customer-Helpdesk Dialogue Corpus with Distributions of Annotators' Labels,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.08755,false,2
 2104.08578,GupShup: An Annotated Corpus for Abstractive Summarization of Open-Domain Code-Switched Conversations,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.08578,,1
 2104.08459,KazakhTTS: An Open-Source Kazakh Text-to-Speech Synthesis Dataset,2021-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2104.08459,false,1
@@ -18844,7 +18844,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2104.06591,Zero-Resource Multi-Dialectal Arabic Natural Language Understanding,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.06591,false,1
 2104.05848,Family of Origin and Family of Choice: Massively Parallel Lexiconized Iterative Pretraining for Severely Low Resource Machine Translation,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.05848,,1
 2104.05753,Towards a parallel corpus of Portuguese and the Bantu language Emakhuwa of Mozambique,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.05753,false,2
-2104.04896,A Toolbox for Construction and Analysis of Speech Datasets,2021-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2104.04896,false,1
+2104.04896,A Toolbox for Construction and Analysis of Speech Datasets,2021-04,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2104.04896,false,2
 2104.04197,BERT-based Chinese Text Classification for Emergency Domain with a Novel Loss Function,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.04197,false,1
 2104.04108,XFORMAL: A Benchmark for Multilingual Formality Style Transfer,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.04108,false,3
 2104.04091,Grapheme-to-Phoneme Transformer Model for Transfer Learning Dialects,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.04091,,1
@@ -18861,7 +18861,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2104.01443,Sexism detection: The first corpus in Algerian dialect with a code-switching in Arabic/ French and English,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.01443,false,3
 2104.01378,speechocean762: An Open-Source Non-native English Speech Corpus For Pronunciation Assessment,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.01378,,1
 2104.01299,Finding Variants for Construction-Based Dialectometry: A Corpus-Based Approach to Regional CxGs,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.01299,,1
-2104.00772,Low-Resource Language Modelling of South African Languages,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.00772,false,2
+2104.00772,Low-Resource Language Modelling of South African Languages,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.00772,false,9
 2104.00235,Multilingual and code-switching ASR challenges for low resource Indian languages,2021-04,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2104.00235,false,8
 2021.wassa-1.9,An End-to-End Network for Emotion-Cause Pair Extraction,2021-04,proceedings_month,"Proceedings of the Eleventh Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis",https://aclanthology.org/2021.wassa-1.9/,,1
 2021.wassa-1.8,FEEL-IT: Emotion and Sentiment Classification for the Italian Language,2021-04,proceedings_month,"Proceedings of the Eleventh Workshop on Computational Approaches to Subjectivity, Sentiment and Social Media Analysis",https://aclanthology.org/2021.wassa-1.8/,false,1
@@ -19069,7 +19069,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2102.08513,A Context-Enhanced De-identification System,2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.08513,,1
 2102.07935,Hierarchical Transformer-based Large-Context End-to-end ASR with Large-Context Knowledge Distillation,2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.07935,false,1
 2102.07539,Crowdsourcing Parallel Corpus for English-Oromo Neural Machine Translation using Community Engagement Platform,2021-02,arxiv_submission,arXiv preprint (cs.AI),https://arxiv.org/abs/2102.07539,false,2
-2102.06991,The first large scale collection of diverse Hausa language datasets,2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.06991,false,1
+2102.06991,The first large scale collection of diverse Hausa language datasets,2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.06991,false,2
 2102.06815,"Exploring Classic and Neural Lexical Translation Models for Information Retrieval: Interpretability, Effectiveness, and Efficiency Benefits",2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.06815,,1
 2102.06788,"They, Them, Theirs: Rewriting with Gender-Neutral English",2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.06788,,1
 2102.06380,Neural Inverse Text Normalization,2021-02,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2102.06380,false,4
@@ -19117,7 +19117,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2101.03382,Task Adaptive Pretraining of Transformers for Hostility Detection,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.03382,false,1
 2101.03207,Leveraging Multilingual Transformers for Hate Speech Detection,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.03207,false,3
 2101.02359,Exploring Text-transformers in AAAI 2021 Shared Task: COVID-19 Fake News Detection in English,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.02359,,1
-2101.01213,Improving Portuguese Semantic Role Labeling with Transformers and Transfer Learning,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.01213,false,1
+2101.01213,Improving Portuguese Semantic Role Labeling with Transformers and Transfer Learning,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.01213,false,2
 2101.00737,Coreference Resolution: Are the eliminated spans totally worthless?,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.00737,,1
 2101.00396,Lex-BERT: Enhancing BERT based NER with lexicons,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.00396,false,1
 2101.00180,Transformer based Automatic COVID-19 Fake News Detection System,2021-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2101.00180,,1
@@ -19651,7 +19651,7 @@ W3041048110,NISP: A Multi-lingual Multi-accent Dataset for Speaker Profiling,202
 2011.06445,"How to Measure Gender Bias in Machine Translation: Optimal Translators, Multiple Reference Points",2020-11,arxiv_submission,arXiv preprint (stat.ML),https://arxiv.org/abs/2011.06445,false,2
 2011.06380,Automatic Neural Lyrics and Melody Composition,2020-11,arxiv_submission,arXiv preprint (cs.SD),https://arxiv.org/abs/2011.06380,,1
 2011.06326,SigmaLaw-ABSA: Dataset for Aspect-Based Sentiment Analysis in Legal Opinion Texts,2020-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2011.06326,,1
-2011.06226,Cross-lingual and Multilingual Spoken Term Detection for Low-Resource Indian Languages,2020-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2011.06226,false,3
+2011.06226,Cross-lingual and Multilingual Spoken Term Detection for Low-Resource Indian Languages,2020-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2011.06226,false,13
 2011.05932,Overview of CAPITEL Shared Tasks at IberLEF 2020: Named Entity Recognition and Universal Dependencies Parsing,2020-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2011.05932,false,1
 2011.05367,Detecting Social Media Manipulation in Low-Resource Languages,2020-11,arxiv_submission,arXiv preprint (cs.SI),https://arxiv.org/abs/2011.05367,,1
 2011.04446,Bangla Text Classification using Transformers,2020-11,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2011.04446,,1
@@ -19752,7 +19752,7 @@ W2975704529,DiPCo — Dinner Party Corpus,2020-10,conference_publication,Intersp
 2010.06857,Learning Word Representations for Tunisian Sentiment Analysis,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.06857,,1
 2010.06447,Pagsusuri ng RNN-based Transfer Learning Technique sa Low-Resource Language,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.06447,false,1
 2010.05961,Perceptimatic: A human speech perception benchmark for unsupervised subword modelling,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.05961,false,2
-2010.05533,Toward Cross-Lingual Definition Generation for Language Learners,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.05533,true,2
+2010.05533,Toward Cross-Lingual Definition Generation for Language Learners,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.05533,false,2
 2010.03481,ELMo and BERT in semantic change detection for Russian,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.03481,false,1
 2010.03065,Anubhuti -- An annotated dataset for emotional analysis of Bengali short stories,2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.03065,false,1
 2010.02810,"Swiss Parliaments Corpus, an Automatically Aligned Swiss German Speech to Standard German Text Corpus",2020-10,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2010.02810,false,2
@@ -19795,7 +19795,7 @@ W2975704529,DiPCo — Dinner Party Corpus,2020-10,conference_publication,Intersp
 2009.04639,Improving Coreference Resolution by Leveraging Entity-Centric Features with Graph Neural Networks and Second-order Inference,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.04639,,1
 2009.04215,Unmanned Aerial Vehicle Control Through Domain-based Automatic Speech Recognition,2020-09,arxiv_submission,arXiv preprint (cs.RO),https://arxiv.org/abs/2009.04215,false,2
 2009.04087,Central Yup'ik and Machine Translation of Low-Resource Polysynthetic Languages,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.04087,,1
-2009.03116,Why Not Simply Translate? A First Swedish Evaluation Benchmark for Semantic Similarity,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.03116,false,1
+2009.03116,Why Not Simply Translate? A First Swedish Evaluation Benchmark for Semantic Similarity,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.03116,false,2
 2009.02931,Team Alex at CLEF CheckThat! 2020: Identifying Check-Worthy Tweets With Transformer Models,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.02931,,1
 2009.02431,Accenture at CheckThat! 2020: If you say so: Post-hoc fact-checking of claims using transformer-based models,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.02431,false,2
 2009.00901,A Practical Chinese Dependency Parser Based on A Large-scale Dataset,2020-09,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2009.00901,false,1
@@ -20002,12 +20002,12 @@ W2975704529,DiPCo — Dinner Party Corpus,2020-10,conference_publication,Intersp
 2006.11063,Dataset for Automatic Summarization of Russian News,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.11063,true,1
 2006.10842,SenWave: Monitoring the Global Sentiments under the COVID-19 Pandemic,2020-06,arxiv_submission,arXiv preprint (cs.SI),https://arxiv.org/abs/2006.10842,false,6
 2006.09723,A Tweet-based Dataset for Company-Level Stock Return Prediction,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.09723,,1
-2006.09627,Building Low-Resource NER Models Using Non-Speaker Annotation,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.09627,false,3
+2006.09627,Building Low-Resource NER Models Using Non-Speaker Annotation,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.09627,false,4
 2006.09479,EPIE Dataset: A Corpus For Possible Idiomatic Expressions,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.09479,,1
 2006.09222,Towards Automated Assessment of Stuttering and Stuttering Therapy,2020-06,arxiv_submission,arXiv preprint (q-bio.QM),https://arxiv.org/abs/2006.09222,false,1
 2006.08881,Scalable Cross Lingual Pivots to Model Pronoun Gender for Translation,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.08881,false,2
 2006.07890,FinEst BERT and CroSloEngual BERT: less is more in multilingual models,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.07890,false,5
-2006.07698,Transferring Monolingual Model to Low-Resource Language: The Case of Tigrinya,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.07698,false,3
+2006.07698,Transferring Monolingual Model to Low-Resource Language: The Case of Tigrinya,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.07698,false,5
 2006.06434,TableQA: a Large-Scale Chinese Text-to-SQL Dataset for Table-Aware SQL Generation,2020-06,arxiv_submission,arXiv preprint (cs.DB),https://arxiv.org/abs/2006.06434,false,1
 2006.04928,Learning to Count Words in Fluent Speech enables Online Speech Recognition,2020-06,arxiv_submission,arXiv preprint (eess.AS),https://arxiv.org/abs/2006.04928,,1
 2006.04229,Pre-training Polish Transformer-based Language Models at Scale,2020-06,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2006.04229,false,1
@@ -20416,7 +20416,7 @@ W2975704529,DiPCo — Dinner Party Corpus,2020-10,conference_publication,Intersp
 2005.01879,FarsBase-KBP: A Knowledge Base Population System for the Persian Knowledge Graph,2020-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2005.01879,false,1
 2005.01556,Compose Like Humans: Jointly Improving the Coherence and Novelty for Modern Chinese Poetry Generation,2020-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2005.01556,false,1
 2005.01006,An Accurate Model for Predicting the (Graded) Effect of Context in Word Similarity Based on Bert,2020-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2005.01006,false,2
-2005.00318,Can Multilingual Language Models Transfer to an Unseen Dialect? A Case Study on North African Arabizi,2020-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2005.00318,false,2
+2005.00318,Can Multilingual Language Models Transfer to an Unseen Dialect? A Case Study on North African Arabizi,2020-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2005.00318,false,5
 2005.00278,Unsupervised Transfer of Semantic Role Models from Verbal to Nominal Domain,2020-05,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2005.00278,,1
 W3016168927,Pseudo Likelihood Correction Technique for Low Resource Accented ASR,2020-04,conference_publication,ICASSP 2020,https://doi.org/10.1109/icassp40776.2020.9053647,,1
 W3016137096,Improving Prosody with Linguistic and Bert Derived Features in Multi-Speaker Based Mandarin Chinese Neural TTS,2020-04,conference_publication,ICASSP 2020,https://doi.org/10.1109/icassp40776.2020.9054337,false,1
@@ -20514,7 +20514,7 @@ W2981182029,Clotho: an Audio Captioning Dataset,2020-04,conference_publication,I
 2001.10340,Deep Learning for Hindi Text Classification: A Comparison,2020-01,arxiv_submission,arXiv preprint (cs.IR),https://arxiv.org/abs/2001.10340,false,1
 2001.10071,SemClinBr -- a multi institutional and multi specialty semantically annotated corpus for Portuguese clinical NLP tasks,2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.10071,false,1
 2001.09907,PMIndia -- A Collection of Parallel Corpora of Languages of India,2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.09907,,1
-2001.08353,Pre-training via Leveraging Assisting Languages and Data Selection for Neural Machine Translation,2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.08353,true,4
+2001.08353,Pre-training via Leveraging Assisting Languages and Data Selection for Neural Machine Translation,2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.08353,true,6
 2001.08053,Contextualized Embeddings in Named-Entity Recognition: An Empirical Study on Generalization,2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.08053,,1
 2001.08010,ARAACOM: ARAbic Algerian Corpus for Opinion Mining,2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.08010,false,1
 2001.05714,"Comparing Rule-based, Feature-based and Deep Neural Methods for De-identification of Dutch Medical Records",2020-01,arxiv_submission,arXiv preprint (cs.CL),https://arxiv.org/abs/2001.05714,false,2
