@@ -1,5 +1,7 @@
 # Gold set: 20 papers for the owner to check
 
+**Result (Dec 30, 2026):** the owner agreed with all 20 labels. His notes: #1 is not about languages and stays out; #17 is in scope (speech, English and Chinese); #19 is in scope (speech, Southern Bantu languages, kept as six separate languages).
+
 These 20 come from the 100-paper gold set (`gold.jsonl`), labelled by Claude from the full text. They include every low-confidence label, 8 medium and 8 high. For each one, check the title and, if needed, the paper; then reply with the numbers that are wrong and what should change (e.g. "5: Kazakh should be studied"). Rules: `docs/methodology.md` and `gold/GUIDELINES.md`.
 
 ## 1. [Regex Queries over Incomplete Knowledge Bases](https://arxiv.org/abs/2005.00480)

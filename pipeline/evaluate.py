@@ -103,8 +103,8 @@ def main():
     fold = {"acx": "ar", "afb": "ar", "aeb": "ar", "arz": "ar", "ary": "ar", "apc": "ar",
             "cmn": "zh", "yue": "zh", "lzh": "zh"}
 
-    head = ["# Pilot evaluation (provisional)", "",
-            "Provisional until the owner has checked 20 gold papers (gold/owner_check.md). "
+    head = ["# Pilot evaluation", "",
+            "The owner checked 20 gold papers and agreed with all 20. "
             "Gold labels come from full texts.", ""]
     lines = head + report(gold, pred1, to_map, fold, "Abstract pass only")
     lines += [""] + report(gold, pred, to_map, fold,

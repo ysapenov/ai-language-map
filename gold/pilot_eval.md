@@ -1,6 +1,6 @@
-# Pilot evaluation (provisional)
+# Pilot evaluation
 
-Provisional until the owner has checked 20 gold papers (gold/owner_check.md). Gold labels come from full texts.
+The owner checked 20 gold papers and agreed with all 20. Gold labels come from full texts.
 
 ## Abstract pass only
 

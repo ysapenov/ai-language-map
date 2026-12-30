@@ -46,7 +46,9 @@ Updated: 2026-12-30 (stage 5, second pass on the pilot)
 - Full run estimate: about 122,000 keyword-flagged papers; about 70% would need the second pass. That is roughly 250M tokens for abstracts and 400M for excerpts, so about 2,000 Claude sessions. Options: tag everything, or start with papers from 2024 on, or with papers where the dictionary found a non-English language.
 - Add historical languages to `dim_language` from Glottolog.
 
+- Owner check of 20 gold papers: 20 of 20 agree (Dec 30).
+- Site: country table sorted by name, every column sortable.
+
 ## Waiting on the owner
-- Check of 20 gold papers in `gold/owner_check.md` (~30–40 min). Reply with the numbers that are wrong.
 - Edge cases (see methodology, Validation): speech-only models, dataset papers without an LM, languages in a pre-training mix.
 - Full-run scope (see Next).

@@ -32,3 +32,6 @@ td a { color:var(--accent); }
 .chart .axis text { fill:var(--muted); font-size:11px; }
 .chart .axis path, .chart .axis line { stroke:var(--border); }
 .tag { display:inline-block; font-size:11px; padding:1px 6px; border:1px solid var(--border); border-radius:10px; margin:1px 2px; color:var(--muted); }
+th button { all:unset; cursor:pointer; color:var(--muted); font-weight:500; }
+th button:hover, th button:focus-visible { color:var(--text); text-decoration:underline; }
+th button::after { content: attr(data-arrow); }

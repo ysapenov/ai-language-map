@@ -85,11 +85,33 @@ function draw() {
     return `<span class="sw" style="background:${RAMP[k]}"></span><span>${lo === top ? fmt(lo) : fmt(lo) + "–" + fmt(top)}</span>`;
   }).join("");
   document.getElementById("legend").innerHTML = `<span>Papers:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>none</span>`;
+  drawTable();
+}
+
+// country table: alphabetical by default, every column sortable (click again to reverse)
+let sortKey = "name", sortDir = 1;
+function drawTable() {
   const rows = Object.entries(summary.countries).map(([iso, c]) => ({ iso, ...c, n: count(c) }))
-    .filter(r => r.n > 0).sort((a, b) => b.n - a.n || a.name.localeCompare(b.name));
+    .filter(r => r.n > 0);
+  const cmp = (a, b) => {
+    const x = a[sortKey] ?? "", y = b[sortKey] ?? "";
+    const d = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y));
+    return d * sortDir || a.name.localeCompare(b.name);
+  };
+  rows.sort(cmp);
+  document.querySelectorAll("#tbl th").forEach(th => {
+    const on = th.dataset.key === sortKey;
+    th.setAttribute("aria-sort", on ? (sortDir > 0 ? "ascending" : "descending") : "none");
+    th.querySelector("button").dataset.arrow = on ? (sortDir > 0 ? " ▲" : " ▼") : "";
+  });
   document.querySelector("#tbl tbody").innerHTML = rows.map(r =>
     `<tr><td><a href="country.html?c=${r.iso}">${escapeHtml(r.name)}</a></td><td>${escapeHtml(r.language)}</td><td>${r.n.toLocaleString("en")}</td><td>${monthLabel(r.latest_month)}</td></tr>`).join("");
 }
+document.querySelectorAll("#tbl th").forEach(th => th.querySelector("button").addEventListener("click", () => {
+  const k = th.dataset.key;
+  if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = k === "n" || k === "latest_month" ? -1 : 1; }
+  drawTable();
+}));
 gen.addEventListener("change", draw);
 few.addEventListener("change", draw);
 draw();
