@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301635";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301654";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([

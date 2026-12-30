@@ -1,9 +1,10 @@
-import { header } from "./common.js?v=202612301635";
+import { header } from "./common.js?v=202612301654";
 document.getElementById("hdr").innerHTML = header("Method");
 
 const LABELS = { arxiv_submission: "arXiv submission", proceedings_month: "proceedings month",
   paper_text: "date in the paper", anthology_publication: "Anthology publication", event: "conference dates",
-  journal_publication: "journal publication", issue_estimate: "estimated from issue" };
+  journal_publication: "journal publication", issue_estimate: "estimated from issue",
+  conference_publication: "conference publication (OpenAlex)" };
 const s = await fetch("data/pipeline.json", { cache: "no-cache" }).then(r => r.json());
 s.second_pass.done = s.second_pass.narrow + s.second_pass.wide_done;
 const fmt = (v, k = "") => typeof v === "number" ? (k.startsWith("eval.") && !k.includes("owner") ? v.toFixed(2) : v.toLocaleString("en")) : String(v ?? "–");

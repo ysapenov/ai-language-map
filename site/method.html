@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301635"></head>
+<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301654"></head>
 <body>
 <header id="hdr"></header>
 <main style="max-width:820px">
@@ -9,7 +9,7 @@
 <p>How a paper gets from a conference or arXiv onto the map. The figures below are computed from the data on <span data-k="generated">…</span>; they change as the work goes on.</p>
 
 <ol class="flow" aria-label="Pipeline steps">
-  <li><b>1. Collect</b><span>ACL Anthology + arXiv cs.CL, 2020 on</span><em data-k="collected.total">…</em></li>
+  <li><b>1. Collect</b><span>ACL Anthology, arXiv cs.CL, Interspeech, ICASSP; 2020 on</span><em data-k="collected.total">…</em></li>
   <li><b>2. Dictionary</b><span>LM keywords and language names</span><em data-k="dictionary.with_language">…</em></li>
   <li><b>3. Abstract pass</b><span>Claude reads title and abstract</span><em data-k="abstract_pass.tagged">…</em></li>
   <li><b>4. Full-text pass</b><span>multilingual papers, from the PDF</span><em data-k="second_pass.done">…</em></li>
@@ -18,7 +18,7 @@
 </ol>
 
 <h3>1. Collect</h3>
-<p>All papers from January 2020 on in the <a href="https://aclanthology.org/">ACL Anthology</a> (<span data-k="collected.acl">…</span>) and in arXiv's computation and language section, <code>cs.CL</code> (<span data-k="collected.arxiv_all">…</span>). An arXiv preprint that is also in the Anthology is merged into one paper by title (<span data-k="collected.merged">…</span> merged), which leaves <span data-k="collected.total">…</span> papers.</p>
+<p>All papers from January 2020 on in the <a href="https://aclanthology.org/">ACL Anthology</a> (<span data-k="collected.acl">…</span>) and in arXiv's computation and language section, <code>cs.CL</code> (<span data-k="collected.arxiv_all">…</span>). An arXiv preprint that is also in the Anthology is merged into one paper by title (<span data-k="collected.merged">…</span> merged), Speech research comes from <a href="https://openalex.org/">OpenAlex</a>: Interspeech (<span data-k="collected.interspeech">…</span> papers added) and ICASSP (<span data-k="collected.icassp">…</span>); <span data-k="collected.speech_merged">…</span> of their papers were already in the collection as arXiv or Anthology papers and were not added twice. That leaves <span data-k="collected.total">…</span> papers. Interspeech and ICASSP papers on languages other than English are tagged; the rest wait for the English steps below.</p>
 <p><strong>Dates.</strong> Every paper has a month, and the site records where it came from (<code>date_type</code>): <span data-k="dates">…</span>. For papers in the journal TAL no source gives a month, so it is estimated from the issue number.</p>
 
 <h3>2. Dictionary pass</h3>
@@ -61,9 +61,9 @@
   <li><strong>English-only papers, step 1:</strong> drop papers whose abstract shows no sign of a language model, by rule.</li>
   <li><strong>Step 2:</strong> where no other language is found and the abstract names English data or benchmarks, label English by rule, marked as a default.</li>
   <li><strong>Step 3:</strong> Claude reads the rest, as in step 3 above. A random 300 papers from each rule step are checked to measure how often the rules are right.</li>
-  <li>New sources: Interspeech and ICASSP from 2020 on.</li>
+  <li>More sources: speech and NLP journals.</li>
   </ol>
 <p>Code and the full write-up: <a href="https://github.com/ysapenov/ai-language-map/blob/main/docs/methodology.md">methodology</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/GUIDELINES.md">tagging guidelines</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/pilot_eval.md">evaluation</a>.</p>
 </main>
-<script type="module" src="method.js?v=202612301635"></script>
+<script type="module" src="method.js?v=202612301654"></script>
 </body></html>

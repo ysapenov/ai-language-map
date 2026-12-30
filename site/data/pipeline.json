@@ -1,15 +1,19 @@
 {
  "generated": "2026-12-30",
  "collected": {
-  "total": 156815,
+  "total": 180528,
   "acl": 76993,
   "arxiv_only": 79822,
   "arxiv_all": 112447,
-  "merged": 32625
+  "merged": 32625,
+  "interspeech": 6160,
+  "icassp": 17553,
+  "speech_merged": 2744
  },
  "dates": {
   "arxiv_submission": 79822,
   "proceedings_month": 76118,
+  "conference_publication": 23713,
   "paper_text": 497,
   "anthology_publication": 138,
   "event": 114,
@@ -17,19 +21,19 @@
   "issue_estimate": 43
  },
  "dictionary": {
-  "lm_keyword": 122165,
-  "with_language": 26989
+  "lm_keyword": 130990,
+  "with_language": 28328
  },
  "abstract_pass": {
-  "tagged": 16923,
-  "in_scope": 15166
+  "tagged": 17928,
+  "in_scope": 15529
  },
  "second_pass": {
   "narrow": 947,
   "wide_done": 2164,
   "wide_selected": 7077
  },
- "on_map": 14847,
+ "on_map": 15204,
  "eval": {
   "abstract": {
    "lang_p": 0.99,
