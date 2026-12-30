@@ -17,5 +17,5 @@ export function escapeHtml(s) {
 export function header(active) {
   const links = [["index.html", "Map"], ["method.html", "Method"], ["about.html", "About"]]
     .map(([h, t]) => `<a href="${h}"${t === active ? ' aria-current="page"' : ""}>${t}</a>`).join("");
-  return `<h1>LLM research by language</h1><nav>${links}</nav>`;
+  return `<h1>AI Language Map</h1><nav>${links}</nav>`;
 }

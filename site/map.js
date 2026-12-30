@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301529";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301606";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([
@@ -9,6 +9,7 @@ const [summary, world] = await Promise.all([
 document.getElementById("draft").textContent = summary.status === "draft"
   ? `Draft data (${summary.generated}). ${summary.note}` : `Data as of ${summary.generated}.`;
 
+document.getElementById("period").textContent = `${summary.corpus.from.slice(0, 4)}–${summary.corpus.to.slice(0, 4)}`;
 const gen = document.getElementById("f-gen"), few = document.getElementById("f-few");
 const count = c => !c ? 0 : gen.checked && few.checked ? c.filtered.gen_few
   : gen.checked ? c.filtered.gen : few.checked ? c.filtered.few : c.papers;
@@ -84,7 +85,7 @@ function draw() {
     const top = k < groups.length - 1 ? groups[k + 1][0] - 1 : hi;  // ranges meet, no gaps
     return `<span class="sw" style="background:${RAMP[k]}"></span><span>${lo === top ? fmt(lo) : fmt(lo) + "–" + fmt(top)}</span>`;
   }).join("");
-  document.getElementById("legend").innerHTML = `<span>Papers:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>none</span>`;
+  document.getElementById("legend").innerHTML = `<span>Number of papers:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>none</span>`;
   drawTable();
   drawKpis();
 }

@@ -44,3 +44,5 @@ th button::after { content: attr(data-arrow); }
 .flow li:not(:last-child)::after { content:"→"; position:absolute; right:-15px; top:50%; transform:translateY(-50%); color:var(--muted); }
 .flow b { font-size:13px; } .flow span { font-size:12px; color:var(--muted); } .flow em { font-style:normal; font-weight:600; font-size:15px; margin-top:auto; }
 table.small { border-collapse:collapse; font-size:13px; margin:8px 0; } table.small th, table.small td { border-bottom:1px solid var(--border); padding:4px 8px; text-align:left; }
+.hero { margin:4px 0 12px; } .hero .title { font-size:26px; margin:0 0 4px; line-height:1.2; }
+.hero .subtitle { margin:0; font-size:15px; color:var(--muted); max-width:760px; line-height:1.4; }
