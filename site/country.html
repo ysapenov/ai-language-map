@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM research by language — country</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hdr"></header>
+<main>
+  <p><a href="index.html">← Back to the map</a></p>
+  <h2 id="title"></h2>
+  <p class="muted" id="sub"></p>
+  <p class="draft" id="draft"></p>
+  <div class="filters">
+    <label><input type="checkbox" id="f-gen"> Generative LLMs only</label>
+    <label><input type="checkbox" id="f-few"> Papers with 5 languages or fewer</label>
+  </div>
+  <h3>Papers per month</h3>
+  <div class="chart" id="chart"></div>
+  <p class="muted" id="yearonly"></p>
+  <h3>By category</h3>
+  <div id="cats"></div>
+  <h3>Papers, newest first</h3>
+  <table id="list"><thead><tr><th>Date</th><th>Title</th><th>Venue</th><th>Categories</th></tr></thead><tbody></tbody></table>
+  <p class="muted" id="more"></p>
+</main>
+<div class="tooltip" id="tip" role="tooltip"></div>
+<script type="module" src="country.js"></script>
+</body>
+</html>

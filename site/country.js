@@ -1,0 +1,62 @@
+import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js";
+
+document.getElementById("hdr").innerHTML = header("");
+const iso = new URLSearchParams(location.search).get("c");
+const summary = await fetch("data/summary.json").then(r => r.json());
+const c = summary.countries[iso];
+if (!c) { document.getElementById("title").textContent = "Unknown country"; throw new Error("unknown country"); }
+document.title = `LLM research in ${c.language} — ${c.name}`;
+document.getElementById("title").textContent = `${c.name}: ${c.language}`;
+document.getElementById("draft").textContent = summary.status === "draft" ? `Draft data (${summary.generated}). ${summary.note}` : "";
+const data = c.papers ? await fetch(`data/language/${c.language_code}.json`).then(r => r.json()) : { papers: [], year_only: 0 };
+const gen = document.getElementById("f-gen"), few = document.getElementById("f-few");
+const tip = document.getElementById("tip");
+const PAGE = 200;
+
+function draw() {
+  const papers = data.papers.filter(p => (!gen.checked || p.generative) && (!few.checked || p.n_languages <= 5));
+  document.getElementById("sub").textContent =
+    `${papers.length.toLocaleString("en")} papers since January 2020 that study ${c.language}, the state language of ${c.name}.`;
+  // monthly counts, empty months as zero, Jan 2020 to the latest month
+  const counts = d3.rollup(papers.filter(p => p.date_type !== "year_only"), v => v.length, p => p.date.slice(0, 7));
+  const last = d3.max([...counts.keys()]) || "2020-01";
+  const months = d3.timeMonths(new Date(2020, 0, 1), d3.timeMonth.offset(new Date(+last.slice(0, 4), +last.slice(5, 7) - 1, 1), 1));
+  const series = months.map(m => ({ m, key: d3.timeFormat("%Y-%m")(m), v: counts.get(d3.timeFormat("%Y-%m")(m)) || 0 }));
+  const W = 960, H = 220, M = { t: 10, r: 10, b: 24, l: 36 };
+  const x = d3.scaleBand().domain(series.map(d => d.key)).range([M.l, W - M.r]).paddingInner(0.15);
+  const y = d3.scaleLinear().domain([0, d3.max(series, d => d.v) || 1]).nice().range([H - M.b, M.t]);
+  const el = d3.select("#chart").html("").append("svg").attr("viewBox", `0 0 ${W} ${H}`);
+  el.append("g").attr("class", "axis").attr("transform", `translate(0,${H - M.b})`)
+    .call(d3.axisBottom(x).tickValues(series.filter(d => d.m.getMonth() === 0).map(d => d.key)).tickFormat(k => k.slice(0, 4)));
+  el.append("g").attr("class", "axis").attr("transform", `translate(${M.l},0)`).call(d3.axisLeft(y).ticks(4));
+  el.append("g").selectAll("rect").data(series).join("rect").attr("class", "bar")
+    .attr("x", d => x(d.key)).attr("width", x.bandwidth()).attr("y", d => y(d.v)).attr("height", d => y(0) - y(d.v));
+  // hover targets wider than the bars
+  el.append("g").selectAll("rect").data(series).join("rect").attr("fill", "transparent")
+    .attr("x", d => x(d.key)).attr("width", x.step()).attr("y", M.t).attr("height", H - M.b - M.t)
+    .on("mousemove", (ev, d) => {
+      tip.innerHTML = `<strong>${monthLabel(d.key)}</strong><br>${d.v} papers`;
+      tip.style.display = "block"; tip.style.left = ev.clientX + 12 + "px"; tip.style.top = ev.clientY + 12 + "px";
+    })
+    .on("mouseleave", () => { tip.style.display = "none"; });
+  const yo = papers.filter(p => p.date_type === "year_only").length;
+  document.getElementById("yearonly").textContent = yo ? `${yo} papers have only a year of publication and are not in the monthly chart.` : "";
+  // categories
+  const tagged = papers.filter(p => p.source === "claude");
+  const cc = d3.rollup(tagged.flatMap(p => p.categories), v => v.length, k => k);
+  const max = d3.max([...cc.values()]) || 1;
+  document.getElementById("cats").innerHTML = Object.keys(CAT_LABELS).map(k =>
+    `<div class="catrow" style="grid-template-columns:200px 1fr 40px;font-size:13px;margin:3px 0"><span>${CAT_LABELS[k]}</span><span class="bar" style="width:${((cc.get(k) || 0) / max) * 100}%"></span><span>${cc.get(k) || 0}</span></div>`).join("")
+    + `<p class="muted" style="font-size:12px">Counted over the ${tagged.length} papers tagged by Claude so far; a paper can have several categories.</p>`;
+  // list
+  document.querySelector("#list tbody").innerHTML = papers.slice(0, PAGE).map(p =>
+    `<tr><td>${p.date_type === "year_only" ? p.date.slice(0, 4) : monthLabel(p.date.slice(0, 7))}</td>
+     <td><a href="${escapeHtml(p.url)}" rel="noopener">${escapeHtml(p.title)}</a></td>
+     <td>${escapeHtml(p.venue)}</td>
+     <td>${p.categories.map(k => `<span class="tag">${CAT_LABELS[k]}</span>`).join("") || '<span class="muted">not tagged yet</span>'}</td></tr>`).join("");
+  document.getElementById("more").textContent = papers.length > PAGE ? `Showing the newest ${PAGE} of ${papers.length.toLocaleString("en")}.` : "";
+}
+gen.addEventListener("change", draw);
+few.addEventListener("change", draw);
+draw();

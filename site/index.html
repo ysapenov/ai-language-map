@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM research by language — world map</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hdr"></header>
+<main>
+  <p class="draft" id="draft"></p>
+  <p class="muted">Each country is coloured by the number of papers since 2020 that train or evaluate language models on its state language. Hover for details; click a country to see its papers.</p>
+  <div class="filters">
+    <label><input type="checkbox" id="f-gen"> Generative LLMs only</label>
+    <label><input type="checkbox" id="f-few"> Papers with 5 languages or fewer</label>
+  </div>
+  <div id="map" role="img" aria-label="World map of papers per country"></div>
+  <div class="legend" id="legend"></div>
+  <h2>Table</h2>
+  <p class="muted">The same numbers as the map, sorted by papers.</p>
+  <table id="tbl"><thead><tr><th>Country</th><th>State language</th><th>Papers</th><th>Latest month</th></tr></thead><tbody></tbody></table>
+</main>
+<div class="tooltip" id="tip" role="tooltip"></div>
+<script type="module" src="map.js"></script>
+</body>
+</html>

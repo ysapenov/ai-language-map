@@ -36,7 +36,7 @@ NLP research is concentrated on a handful of languages. Earlier work measured th
 | 3 ✓ | Gold set of 100 papers (20 checked by the owner) | `gold/` |
 | 4 ✓ | Pilot tagging of 500 papers, accuracy report | [`gold/pilot_eval.md`](gold/pilot_eval.md) |
 | 5 | Tag the full corpus: abstract pass, then a full-text pass for papers whose abstract doesn't name the languages | `fact_paper_language` |
-| 6 | Site: country heatmap with hover details, country page with papers and monthly trend ([spec](docs/site.md)) | MVP on GitHub Pages |
+| 6 (skeleton) | Site: country heatmap with hover details, country page with papers and monthly trend ([spec](docs/site.md)) | MVP on GitHub Pages |
 | 7 | Write-up | README, method page |
 | 8+ | OpenAlex, time slider, monthly refresh, dataset release | Full version |
 

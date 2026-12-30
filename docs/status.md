@@ -36,7 +36,10 @@ Updated: 2026-12-30 (stage 5, second pass on the pilot)
   - Results against the gold set (provisional): language recall from 0.48 to 0.96, precision 1.00, exact language set 74 of 84 papers; categories F1 0.89; scope 95%. The gold labels and the second pass were both made by Claude from the same paper text, so these numbers are likely optimistic until the owner check.
   - Still missing from `dim_language`: Latin, Ancient Greek, Gothic, Old Church Slavonic, Classical Armenian, Classical Chinese, Old Spanish, Middle French.
 
+- Stage 6, site skeleton (on draft data): see `docs/site.md`. Checked by running both pages in jsdom (239 country shapes, tooltip, filters, Kazakhstan and US country pages); not yet looked at in a real browser.
+
 ## Next
+- Turn on GitHub Pages (Settings → Pages → Source: GitHub Actions) to publish the site.
 - Waits for the owner: check of 20 gold papers and an answer on the three edge cases, then the full run.
 - Full run estimate: about 122,000 keyword-flagged papers; about 70% would need the second pass. That is roughly 250M tokens for abstracts and 400M for excerpts, so about 2,000 Claude sessions. Options: tag everything, or start with papers from 2024 on, or with papers where the dictionary found a non-English language.
 - Add historical languages to `dim_language` from Glottolog.

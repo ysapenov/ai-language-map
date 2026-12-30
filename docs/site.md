@@ -1,6 +1,10 @@
 # Site specification (MVP)
 
-Static site on GitHub Pages (Observable Framework + MapLibre GL, country shapes from Natural Earth).
+Static site on GitHub Pages: plain HTML and D3 (no build step), country shapes from Natural Earth 1:50m. `pipeline/export_site.py` writes the data to `site/data/`; `.github/workflows/pages.yml` publishes `site/` on every push to main once Pages is set to "GitHub Actions" in the repository settings.
+
+Run locally: `python -m http.server -d site 8000`, then open http://localhost:8000.
+
+Status (Dec 30, 2026): skeleton built on draft data (dictionary pass plus the 500 pilot papers): map with tooltip and filters, a table view of the same numbers, country page with monthly chart, category breakdown and paper list (newest 200), Method and About pages. Countries that share a state language share one data file (`site/data/language/<code>.json`).
 
 ## World map
 - Heatmap of countries. Colour = number of papers about the country's state language (`dim_country.state_language`, matched through `dim_language.map_language`).
