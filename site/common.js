@@ -15,7 +15,7 @@ export function escapeHtml(s) {
   return String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 }
 export function header(active) {
-  const links = [["index.html", "Map"], ["method.html", "Method"], ["about.html", "About"]]
+  const links = [["index.html", "Map"], ["languages.html", "Languages"], ["method.html", "Method"], ["about.html", "About"]]
     .map(([h, t]) => `<a href="${h}"${t === active ? ' aria-current="page"' : ""}>${t}</a>`).join("");
   return `<h1>AI Language Map</h1><nav>${links}</nav>`;
 }

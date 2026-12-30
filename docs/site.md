@@ -28,3 +28,5 @@ Status (Dec 30, 2026): skeleton built on draft data (dictionary pass plus the 50
 - Purpose of the project and its link to [mmPISA-bench](https://github.com/ysapenov/mmPisa-bench).
 
 **Updates and browser cache.** GitHub Pages lets browsers keep a file for 10 minutes. `pipeline/stamp_site.py` gives every script and style a new `?v=` version, and data files are fetched with `cache: "no-cache"`, so a reload after a deploy shows the new site. The Method page reads its figures from `site/data/pipeline.json` (`pipeline/export_pipeline_stats.py`), so they are never typed by hand.
+
+**Languages page.** `languages.html` lists every language that papers study (from `site/data/languages.json`), not only the state languages on the map: ISO 639-3 code, Glottolog family, LinguaMeta speakers, papers, papers per million speakers, main category and the countries where it is the map language. It can be searched and sorted by every column. Each language opens `country.html?l=<code>` with its monthly chart and paper list.

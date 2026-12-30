@@ -1,13 +1,20 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301610";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301617";
 
 document.getElementById("hdr").innerHTML = header("");
-const iso = new URLSearchParams(location.search).get("c");
+const params = new URLSearchParams(location.search);
+const iso = params.get("c"), lcode = params.get("l");
 const summary = await fetch("data/summary.json", { cache: "no-cache" }).then(r => r.json());
-const c = summary.countries[iso];
-if (!c) { document.getElementById("title").textContent = "Unknown country"; throw new Error("unknown country"); }
-document.title = `LLM research in ${c.language} — ${c.name}`;
-document.getElementById("title").textContent = `${c.name}: ${c.language}`;
+// a country page (?c=KZ) or a language page (?l=kk) for any language in the languages table
+let c = summary.countries[iso];
+if (!c && lcode) {
+  const l = (await fetch("data/languages.json", { cache: "no-cache" }).then(r => r.json())).languages.find(x => x.code === lcode);
+  if (l) c = { name: null, language: l.name, language_code: l.code, papers: l.papers,
+               countries: l.countries.map(i => summary.countries[i]?.name || i) };
+}
+if (!c) { document.getElementById("title").textContent = "Unknown country or language"; throw new Error("unknown page"); }
+document.title = c.name ? `AI Language Map: ${c.language} (${c.name})` : `AI Language Map: ${c.language}`;
+document.getElementById("title").textContent = c.name ? `${c.name}: ${c.language}` : c.language;
 document.getElementById("draft").textContent = summary.status === "draft" ? `Draft data (${summary.generated}). ${summary.note}` : "";
 const data = c.papers ? await fetch(`data/language/${c.language_code}.json`, { cache: "no-cache" }).then(r => r.json()) : { papers: [], year_only: 0 };
 const gen = document.getElementById("f-gen"), few = document.getElementById("f-few");
@@ -17,7 +24,10 @@ const PAGE = 200;
 function draw() {
   const papers = data.papers.filter(p => (!gen.checked || p.generative) && (!few.checked || p.n_languages <= 5));
   document.getElementById("sub").textContent =
-    `${papers.length.toLocaleString("en")} papers since January 2020 that study ${c.language}, the state language of ${c.name}.`;
+    c.name ? `${papers.length.toLocaleString("en")} papers since January 2020 that study ${c.language}, the state language of ${c.name}.`
+      : `${papers.length.toLocaleString("en")} papers since January 2020 that study ${c.language}.` +
+        (c.countries.length ? ` On the map as the state language of ${c.countries.length > 8
+          ? `${c.countries.slice(0, 8).join(", ")} and ${c.countries.length - 8} more` : c.countries.join(", ")}.` : " Not a state language on the map.");
   // monthly counts, empty months as zero, Jan 2020 to the latest month
   const counts = d3.rollup(papers.filter(p => p.date_type !== "year_only"), v => v.length, p => p.date.slice(0, 7));
   const last = d3.max([...counts.keys()]) || "2020-01";

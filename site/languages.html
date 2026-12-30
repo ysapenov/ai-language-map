@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Language Map: languages</title><link rel="stylesheet" href="style.css?v=202612301617"></head>
+<body>
+<header id="hdr"></header>
+<main>
+  <h2>Languages</h2>
+  <p class="muted" id="sub">Every language that papers in the collection study, not only the state languages on the map.</p>
+  <p class="draft" id="draft"></p>
+  <div class="filters">
+    <label>Search <input type="search" id="q" placeholder="Language, code or family" autocomplete="off"></label>
+    <label><input type="checkbox" id="f-map"> Only languages on the map</label>
+  </div>
+  <table id="tbl"><thead><tr>
+    <th data-key="name"><button>Language</button></th>
+    <th data-key="iso639_3"><button>ISO 639-3</button></th>
+    <th data-key="family"><button>Family</button></th>
+    <th data-key="speakers"><button>Speakers</button></th>
+    <th data-key="papers" aria-sort="descending"><button>Papers</button></th>
+    <th data-key="per_m"><button>Per million speakers</button></th>
+    <th data-key="top_cat"><button>Main category</button></th>
+    <th data-key="n_countries"><button>On the map in</button></th>
+  </tr></thead><tbody></tbody></table>
+  <p class="muted" id="count"></p>
+</main>
+<script type="module" src="languages.js?v=202612301617"></script>
+</body></html>

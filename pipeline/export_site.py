@@ -8,12 +8,13 @@ site is a draft: most counts come from the dictionary and have no categories.
 Writes:
   site/data/countries.geojson  country shapes (Natural Earth 1:50m, public domain), props iso, name
   site/data/summary.json       per country: language, papers, categories, latest month, filter counts
-  site/data/language/xx.json   per map language: papers newest first, monthly counts
+  site/data/language/xx.json   per language with papers: papers newest first, monthly counts
                                (countries with the same state language share one file)
+  site/data/languages.json     the languages table: name, ISO 639-3, family, speakers, papers, categories
 
 Usage: python pipeline/export_site.py [path to ne_50m_admin_0_countries.geojson]
 """
-import json, sys, pathlib, collections, datetime
+import csv, json, sys, pathlib, collections, datetime
 import duckdb
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -124,16 +125,48 @@ def main(ne=None):
             "categorised": sum(1 for r in papers if r[9] == "claude"),
             "latest_month": max(months) if months else None,
             "filtered": {"gen": filt(True, False), "few": filt(False, True), "gen_few": filt(True, True)}}
-        if papers and not (OUT / "language" / f"{mlang}.json").exists():
-            (OUT / "language" / f"{mlang}.json").write_text(json.dumps({
-                "language_code": mlang, "language": lname,
-                "monthly": dict(sorted(months.items())),
-                "year_only": sum(1 for r in papers if r[3] == "year_only"),
-                "papers": [{"id": r[0], "title": r[1], "date": str(r[2]), "date_type": r[3], "url": r[4],
-                            "venue": (r[6] or r[5] or ("arXiv" if r[7] == "arxiv" else "")),
-                            "categories": r[8], "source": r[9], "n_languages": r[10],
-                            "generative": gen.get(r[0])} for r in papers]},
-                ensure_ascii=False, separators=(",", ":")))
+    # one paper list per language with papers (map languages and all others), and the languages table
+    fam = {}
+    gl = ROOT / "data/raw/glottolog/languages.csv"
+    if gl.exists():
+        fam = {r["ID"]: r["Name"] for r in csv.DictReader(gl.open()) if r["Level"] == "family"}
+    meta = {r[0]: r[1:] for r in con.execute(
+        "select code, iso639_3, family_glottocode, macroarea from dim_language").fetchall()}
+    member_fam = dict(con.execute("""select coalesce(map_language, code), first(family_glottocode order by speakers desc nulls last)
+                                     from dim_language where family_glottocode is not null group by 1""").fetchall())
+    own_name = dict(con.execute("select code, name from dim_language").fetchall())
+    on_map = collections.defaultdict(list)
+    for iso, cname, lang, lname, mlang in countries:
+        on_map[mlang].append(iso)
+    table = []
+    for mlang, papers in by_lang.items():
+        papers = sorted(papers, key=lambda r: (str(r[2]), r[0]), reverse=True)
+        name = own_name.get(mlang) or lang_name.get(mlang, mlang)
+        months = collections.Counter(str(r[2])[:7] for r in papers if r[3] != "year_only")
+        (OUT / "language" / f"{mlang}.json").write_text(json.dumps({
+            "language_code": mlang, "language": name,
+            "monthly": dict(sorted(months.items())),
+            "year_only": sum(1 for r in papers if r[3] == "year_only"),
+            "papers": [{"id": r[0], "title": r[1], "date": str(r[2]), "date_type": r[3], "url": r[4],
+                        "venue": (r[6] or r[5] or ("arXiv" if r[7] == "arxiv" else "")),
+                        "categories": r[8], "source": r[9], "n_languages": r[10],
+                        "generative": gen.get(r[0])} for r in papers]},
+            ensure_ascii=False, separators=(",", ":")))
+        iso3, famcode, area = meta.get(mlang, (None, None, None))
+        famcode = famcode or member_fam.get(mlang)
+        cats = collections.Counter(c for r in papers for c in r[8])
+        table.append({"code": mlang, "name": name, "iso639_3": iso3 or (mlang if len(mlang) == 3 else None),
+                      "family": fam.get(famcode) if famcode else None, "area": area,
+                      "speakers": speakers.get(mlang), "papers": len(papers),
+                      "tagged": sum(1 for r in papers if r[9] == "claude"),
+                      "generative": sum(1 for r in papers if gen.get(r[0])),
+                      "categories": {c: cats.get(c, 0) for c in CATS},
+                      "latest_month": max(months) if months else None,
+                      "countries": sorted(on_map.get(mlang, []))})
+    table.sort(key=lambda d: -d["papers"])
+    (OUT / "languages.json").write_text(json.dumps({"generated": datetime.date.today().isoformat(),
+                                                   "languages": table}, ensure_ascii=False, separators=(",", ":")))
+    print(f"{len(table)} languages with papers")
     (OUT / "summary.json").write_text(json.dumps(summary, ensure_ascii=False, indent=1))
     have = sum(1 for v in summary["countries"].values() if v["papers"])
     print(f"{n_shapes} shapes; {have} of {len(countries)} countries have papers")
