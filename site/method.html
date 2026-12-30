@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301722"></head>
+<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301829"></head>
 <body>
 <header id="hdr"></header>
 <main style="max-width:820px">
@@ -9,7 +9,7 @@
 <p>How a paper gets from a conference or arXiv onto the map. The figures below are computed from the data on <span data-k="generated">…</span>; they change as the work goes on.</p>
 
 <ol class="flow" aria-label="Pipeline steps">
-  <li><b>1. Collect</b><span>ACL Anthology, arXiv cs.CL, Interspeech, ICASSP; 2020 on</span><em data-k="collected.total">…</em></li>
+  <li><b>1. Collect</b><span>ACL Anthology, arXiv cs.CL / cs.LG / cs.AI, Interspeech, ICASSP; 2020 on</span><em data-k="collected.total">…</em></li>
   <li><b>2. Dictionary</b><span>LM keywords and language names</span><em data-k="dictionary.with_language">…</em></li>
   <li><b>3. Abstract pass</b><span>Claude reads title and abstract</span><em data-k="abstract_pass.tagged">…</em></li>
   <li><b>4. Full-text pass</b><span>multilingual papers, from the PDF</span><em data-k="second_pass.done">…</em></li>
@@ -18,7 +18,18 @@
 </ol>
 
 <h3>1. Collect</h3>
-<p>All papers from January 2020 on in the <a href="https://aclanthology.org/">ACL Anthology</a> (<span data-k="collected.acl">…</span>) and in arXiv's computation and language section, <code>cs.CL</code> (<span data-k="collected.arxiv_all">…</span>). An arXiv preprint that is also in the Anthology is merged into one paper by title (<span data-k="collected.merged">…</span> merged), Speech research comes from <a href="https://openalex.org/">OpenAlex</a>: Interspeech (<span data-k="collected.interspeech">…</span> papers added) and ICASSP (<span data-k="collected.icassp">…</span>); <span data-k="collected.speech_merged">…</span> of their papers were already in the collection as arXiv or Anthology papers and were not added twice. That leaves <span data-k="collected.total">…</span> papers. Interspeech and ICASSP papers on languages other than English are tagged; the rest wait for the English steps below.</p>
+<p>Which papers are in the collection, all from January 2020 on:</p>
+<table class="small">
+<thead><tr><th>Source</th><th>What is taken</th><th>Papers</th></tr></thead>
+<tbody>
+<tr><td><a href="https://aclanthology.org/">ACL Anthology</a></td><td>Every paper (conferences, workshops, TACL, Computational Linguistics)</td><td data-k="collected.acl">…</td></tr>
+<tr><td>arXiv <code>cs.CL</code></td><td>Every paper listed in Computation and Language, as main or cross-listed category; <span data-k="collected.merged">…</span> preprints of Anthology papers merged into them</td><td data-k="collected.arxiv_only_cscl">…</td></tr>
+<tr><td>arXiv <code>cs.LG</code>, <code>cs.AI</code></td><td>Papers not cross-listed in <code>cs.CL</code>, kept only if the title or abstract names language models or NLP (for example "language model", LLM, BERT, GPT, natural language, multilingual, speech recognition, machine translation), or names a language followed by language, text, speech, corpus or data: <span data-k="collected.lgai_kept">…</span> of <span data-k="collected.lgai_seen">…</span> passed, the rest are other machine learning</td><td data-k="collected.lgai_added">…</td></tr>
+<tr><td>Interspeech (via <a href="https://openalex.org/">OpenAlex</a>)</td><td>Every conference paper</td><td data-k="collected.interspeech">…</td></tr>
+<tr><td>ICASSP (via OpenAlex)</td><td>Every conference paper</td><td data-k="collected.icassp">…</td></tr>
+<tr><td><strong>Total</strong></td><td>After removing duplicates by title</td><td data-k="collected.total">…</td></tr>
+</tbody></table>
+<p>A paper found in several sources counts once: the Anthology record is kept first, then arXiv. Speech papers already in the collection as arXiv or Anthology papers (<span data-k="collected.speech_merged">…</span>) were not added twice. <strong>Not included:</strong> other arXiv categories (for example audio and speech <code>eess.AS</code>, information retrieval <code>cs.IR</code>, computer vision <code>cs.CV</code>), journals outside the Anthology, and regional or non-English conferences and journals.</p>
 <p><strong>Dates.</strong> Every paper has a month, and the site records where it came from (<code>date_type</code>): <span data-k="dates">…</span>. For papers in the journal TAL no source gives a month, so it is estimated from the issue number.</p>
 
 <h3>2. Dictionary pass</h3>
@@ -55,7 +66,7 @@
 <h3 id="limitations">Limitations</h3>
 <p>Read the counts as a draft measure of how much research each language gets, not as a census. The main gaps:</p>
 <ul>
-  <li><strong>Sources.</strong> Only the ACL Anthology, arXiv <code>cs.CL</code>, Interspeech and ICASSP. Journals, regional and non-English venues, and machine learning papers that are not cross-listed in <code>cs.CL</code> are missing, so languages studied mainly there are under-counted.</li>
+  <li><strong>Sources.</strong> Only the ACL Anthology, arXiv <code>cs.CL</code>, <code>cs.LG</code> and <code>cs.AI</code>, Interspeech and ICASSP. Other arXiv categories, journals outside the Anthology, and regional or local journals and conferences, often in the language they study, are missing, so languages studied mainly there are under-counted. <code>cs.LG</code> and <code>cs.AI</code> papers pass a keyword filter, which misses papers that use none of its words.</li>
   <li><strong>English is under-counted for now.</strong> Papers on languages other than English were tagged first. Most English-only papers are not tagged yet; until then they count only where the dictionary pass found a language name, and they have no categories.</li>
   <li><strong>Labels come from a model.</strong> Claude decides whether a paper counts, which languages it studies and its categories. The check set is small: <span data-k="eval.owner_check.checked">…</span> papers checked by the owner and 100 papers labelled from full text, with one annotator and no second opinion yet. Abstracts alone miss about half of the languages a paper studies (recall <span data-k="eval.abstract.lang_r">…</span>); the full-text pass, which fixes most of that, has covered only part of the multilingual papers so far.</li>
   <li><strong>Every studied language counts once.</strong> A paper testing 100 languages adds one paper to each of them, the same as a paper about one language. The "5 languages or fewer" filter shows the map without such papers.</li>
@@ -78,5 +89,5 @@
   </ol>
 <p>Code and the full write-up: <a href="https://github.com/ysapenov/ai-language-map/blob/main/docs/methodology.md">methodology</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/GUIDELINES.md">tagging guidelines</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/pilot_eval.md">evaluation</a>.</p>
 </main>
-<script type="module" src="method.js?v=202612301722"></script>
+<script type="module" src="method.js?v=202612301829"></script>
 </body></html>

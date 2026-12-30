@@ -52,6 +52,10 @@ def main():
     isp = q("select count(*) from dim_paper where source = 'interspeech'")
     ica = q("select count(*) from dim_paper where source = 'icassp'")
     oa_merged = q("select count(*) from openalex_match")
+    cache = ROOT / "data/raw/arxiv_extra_filtered.json"
+    lgai_seen = json.loads(cache.read_text())[0] if cache.exists() else None
+    lgai_kept = q("select count(*) from arxiv_extra")
+    lgai_added = q("select count(*) from arxiv_extra where duplicate_of is null")
     abstract_ids, abstract_scope = answers(lambda n: not n.startswith("pass2"))
     narrow, _ = answers(lambda n: n.startswith("pass2_") or n.startswith("pass2n_"))
     wide, _ = answers(lambda n: n.startswith("pass2w"))
@@ -59,8 +63,10 @@ def main():
     stats = {
         "generated": datetime.date.today().isoformat(),
         "collected": {"total": acl + arx_only + isp + ica, "acl": acl, "arxiv_only": arx_only,
-                      "arxiv_all": arx_all, "merged": arx_all - arx_only,
-                      "interspeech": isp, "icassp": ica, "speech_merged": oa_merged},
+                      "arxiv_all": arx_all, "merged": arx_all - (arx_only - lgai_added),
+                      "interspeech": isp, "icassp": ica, "speech_merged": oa_merged,
+                      "lgai_seen": lgai_seen, "lgai_kept": lgai_kept, "lgai_added": lgai_added,
+                      "arxiv_only_cscl": arx_only - lgai_added},
         "dates": dict(con.sql("select date_type, count(*) from dim_paper group by 1 order by 2 desc").fetchall()),
         "dictionary": {"lm_keyword": q("select count(*) from paper_scope where lm_or_data_keyword"),
                        "with_language": q("select count(distinct paper_id) from paper_language_candidate")},

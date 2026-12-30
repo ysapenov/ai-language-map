@@ -3,15 +3,15 @@
  "status": "draft",
  "note": "Draft: papers on languages other than English are tagged by Claude; papers only on English still come from a dictionary pass and are under-counted.",
  "corpus": {
-  "papers": 180528,
+  "papers": 234571,
   "from": "2020-01",
   "to": "2026-12"
  },
  "kpis": {
   "all": {
-   "papers_used": 22167,
-   "languages": 631,
-   "outside_top10_share": 0.388,
+   "papers_used": 23103,
+   "languages": 634,
+   "outside_top10_share": 0.383,
    "top10": [
     "English",
     "Mandarin Chinese",
@@ -26,9 +26,9 @@
    ]
   },
   "gen": {
-   "papers_used": 7816,
-   "languages": 395,
-   "outside_top10_share": 0.426,
+   "papers_used": 8298,
+   "languages": 397,
+   "outside_top10_share": 0.418,
    "top10": [
     "English",
     "Mandarin Chinese",
@@ -43,9 +43,9 @@
    ]
   },
   "few": {
-   "papers_used": 21274,
-   "languages": 389,
-   "outside_top10_share": 0.358,
+   "papers_used": 22196,
+   "languages": 393,
+   "outside_top10_share": 0.352,
    "top10": [
     "English",
     "Mandarin Chinese",
@@ -56,13 +56,13 @@
     "Japanese",
     "Italian",
     "Hindi",
-    "Portuguese"
+    "Korean"
    ]
   },
   "gen_few": {
-   "papers_used": 7300,
+   "papers_used": 7772,
    "languages": 249,
-   "outside_top10_share": 0.387,
+   "outside_top10_share": 0.38,
    "top10": [
     "English",
     "Mandarin Chinese",
@@ -134,21 +134,21 @@
    "name": "Ghana",
    "language": "Akan",
    "language_code": "ak",
-   "papers": 31,
+   "papers": 32,
    "speakers": 11000000,
    "categories": {
     "pretraining_adaptation": 4,
     "task_finetuning": 15,
     "evaluation": 16,
-    "dataset_benchmark": 19,
+    "dataset_benchmark": 20,
     "analysis": 7,
     "survey_other": 1
    },
-   "categorised": 31,
+   "categorised": 32,
    "latest_month": "2026-12",
    "filtered": {
     "gen": 11,
-    "few": 16,
+    "few": 17,
     "gen_few": 3
    }
   },
@@ -156,64 +156,64 @@
    "name": "Ethiopia",
    "language": "Amharic",
    "language_code": "am",
-   "papers": 161,
+   "papers": 163,
    "speakers": 36000000,
    "categories": {
     "pretraining_adaptation": 14,
     "task_finetuning": 75,
-    "evaluation": 65,
+    "evaluation": 66,
     "dataset_benchmark": 83,
     "analysis": 35,
-    "survey_other": 5
+    "survey_other": 6
    },
-   "categorised": 144,
+   "categorised": 146,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 64,
-    "few": 83,
-    "gen_few": 19
+    "gen": 66,
+    "few": 84,
+    "gen_few": 20
    }
   },
   "YE": {
    "name": "Yemen",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "AZ": {
    "name": "Azerbaijan",
    "language": "Azerbaijani",
    "language_code": "az",
-   "papers": 39,
+   "papers": 40,
    "speakers": 29230000,
    "categories": {
     "pretraining_adaptation": 5,
-    "task_finetuning": 12,
-    "evaluation": 21,
+    "task_finetuning": 13,
+    "evaluation": 22,
     "dataset_benchmark": 21,
     "analysis": 14,
-    "survey_other": 1
+    "survey_other": 2
    },
-   "categorised": 32,
+   "categorised": 33,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 21,
+    "gen": 22,
     "few": 19,
     "gen_few": 8
    }
@@ -244,22 +244,22 @@
    "name": "Belarus",
    "language": "Belarusian",
    "language_code": "be",
-   "papers": 30,
+   "papers": 31,
    "speakers": 9500000,
    "categories": {
-    "pretraining_adaptation": 2,
-    "task_finetuning": 14,
-    "evaluation": 15,
+    "pretraining_adaptation": 3,
+    "task_finetuning": 15,
+    "evaluation": 16,
     "dataset_benchmark": 16,
     "analysis": 9,
     "survey_other": 0
    },
-   "categorised": 30,
+   "categorised": 31,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 15,
+    "gen": 17,
     "few": 11,
-    "gen_few": 6
+    "gen_few": 7
    }
   },
   "ZM": {
@@ -288,20 +288,20 @@
    "name": "Bulgaria",
    "language": "Bulgarian",
    "language_code": "bg",
-   "papers": 168,
+   "papers": 170,
    "speakers": 7000000,
    "categories": {
-    "pretraining_adaptation": 19,
-    "task_finetuning": 76,
-    "evaluation": 57,
+    "pretraining_adaptation": 20,
+    "task_finetuning": 78,
+    "evaluation": 59,
     "dataset_benchmark": 73,
     "analysis": 28,
-    "survey_other": 4
+    "survey_other": 5
    },
-   "categorised": 148,
+   "categorised": 150,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 67,
+    "gen": 69,
     "few": 105,
     "gen_few": 35
    }
@@ -398,22 +398,22 @@
    "name": "Bangladesh",
    "language": "Bengali",
    "language_code": "bn",
-   "papers": 561,
+   "papers": 585,
    "speakers": 266000000,
    "categories": {
     "pretraining_adaptation": 44,
-    "task_finetuning": 249,
-    "evaluation": 240,
-    "dataset_benchmark": 302,
+    "task_finetuning": 259,
+    "evaluation": 246,
+    "dataset_benchmark": 308,
     "analysis": 110,
-    "survey_other": 18
+    "survey_other": 19
    },
-   "categorised": 529,
+   "categorised": 546,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 271,
-    "few": 387,
-    "gen_few": 176
+    "gen": 278,
+    "few": 411,
+    "gen_few": 183
    }
   },
   "BZ": {
@@ -442,22 +442,22 @@
    "name": "Andorra",
    "language": "Catalan",
    "language_code": "ca",
-   "papers": 131,
+   "papers": 133,
    "speakers": 8539000,
    "categories": {
     "pretraining_adaptation": 11,
-    "task_finetuning": 40,
-    "evaluation": 55,
-    "dataset_benchmark": 68,
+    "task_finetuning": 41,
+    "evaluation": 58,
+    "dataset_benchmark": 70,
     "analysis": 32,
     "survey_other": 6
    },
-   "categorised": 115,
+   "categorised": 117,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 58,
-    "few": 80,
-    "gen_few": 30
+    "gen": 60,
+    "few": 81,
+    "gen_few": 32
    }
   },
   "GU": {
@@ -530,66 +530,66 @@
    "name": "Czechia",
    "language": "Czech",
    "language_code": "cs",
-   "papers": 296,
+   "papers": 301,
    "speakers": 10000000,
    "categories": {
-    "pretraining_adaptation": 28,
-    "task_finetuning": 118,
-    "evaluation": 113,
-    "dataset_benchmark": 119,
-    "analysis": 65,
+    "pretraining_adaptation": 29,
+    "task_finetuning": 119,
+    "evaluation": 117,
+    "dataset_benchmark": 120,
+    "analysis": 67,
     "survey_other": 9
    },
-   "categorised": 246,
+   "categorised": 250,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 127,
-    "few": 179,
-    "gen_few": 60
+    "gen": 131,
+    "few": 183,
+    "gen_few": 63
    }
   },
   "DK": {
    "name": "Denmark",
    "language": "Danish",
    "language_code": "da",
-   "papers": 198,
+   "papers": 205,
    "speakers": 5510600,
    "categories": {
-    "pretraining_adaptation": 27,
-    "task_finetuning": 79,
-    "evaluation": 78,
+    "pretraining_adaptation": 29,
+    "task_finetuning": 83,
+    "evaluation": 82,
     "dataset_benchmark": 102,
     "analysis": 58,
-    "survey_other": 6
+    "survey_other": 7
    },
-   "categorised": 183,
+   "categorised": 187,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 74,
-    "few": 145,
-    "gen_few": 40
+    "gen": 80,
+    "few": 150,
+    "gen_few": 44
    }
   },
   "LI": {
    "name": "Liechtenstein",
    "language": "German",
    "language_code": "de",
-   "papers": 1907,
+   "papers": 1964,
    "speakers": 91739000,
    "categories": {
-    "pretraining_adaptation": 148,
-    "task_finetuning": 692,
-    "evaluation": 714,
-    "dataset_benchmark": 851,
-    "analysis": 396,
-    "survey_other": 53
+    "pretraining_adaptation": 153,
+    "task_finetuning": 707,
+    "evaluation": 732,
+    "dataset_benchmark": 861,
+    "analysis": 402,
+    "survey_other": 55
    },
-   "categorised": 1596,
+   "categorised": 1631,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 820,
-    "few": 1518,
-    "gen_few": 592
+    "gen": 849,
+    "few": 1569,
+    "gen_few": 616
    }
   },
   "MV": {
@@ -640,132 +640,132 @@
    "name": "Greece",
    "language": "Greek",
    "language_code": "el",
-   "papers": 326,
+   "papers": 341,
    "speakers": 12200000,
    "categories": {
-    "pretraining_adaptation": 31,
-    "task_finetuning": 96,
-    "evaluation": 130,
-    "dataset_benchmark": 124,
-    "analysis": 78,
-    "survey_other": 5
+    "pretraining_adaptation": 32,
+    "task_finetuning": 100,
+    "evaluation": 136,
+    "dataset_benchmark": 126,
+    "analysis": 80,
+    "survey_other": 8
    },
-   "categorised": 236,
+   "categorised": 246,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 149,
-    "few": 241,
-    "gen_few": 92
+    "gen": 160,
+    "few": 255,
+    "gen_few": 102
    }
   },
   "VI": {
    "name": "Virgin Islands, U.S.",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "VE": {
    "name": "Venezuela, Bolivarian Republic of",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "EE": {
    "name": "Estonia",
    "language": "Estonian",
    "language_code": "et",
-   "papers": 115,
+   "papers": 117,
    "speakers": 1200000,
    "categories": {
-    "pretraining_adaptation": 18,
-    "task_finetuning": 48,
-    "evaluation": 56,
+    "pretraining_adaptation": 19,
+    "task_finetuning": 49,
+    "evaluation": 58,
     "dataset_benchmark": 58,
     "analysis": 23,
-    "survey_other": 2
+    "survey_other": 3
    },
-   "categorised": 100,
+   "categorised": 102,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 54,
-    "few": 60,
-    "gen_few": 23
+    "gen": 56,
+    "few": 61,
+    "gen_few": 24
    }
   },
   "IR": {
    "name": "Iran, Islamic Republic of",
    "language": "Persian",
    "language_code": "fa",
-   "papers": 413,
+   "papers": 427,
    "speakers": 82000000,
    "categories": {
     "pretraining_adaptation": 34,
     "task_finetuning": 159,
-    "evaluation": 170,
-    "dataset_benchmark": 231,
-    "analysis": 64,
+    "evaluation": 175,
+    "dataset_benchmark": 236,
+    "analysis": 65,
     "survey_other": 10
    },
-   "categorised": 368,
+   "categorised": 375,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 167,
-    "few": 338,
-    "gen_few": 133
+    "gen": 172,
+    "few": 351,
+    "gen_few": 137
    }
   },
   "FI": {
    "name": "Finland",
    "language": "Finnish",
    "language_code": "fi",
-   "papers": 273,
+   "papers": 276,
    "speakers": 5200000,
    "categories": {
-    "pretraining_adaptation": 44,
-    "task_finetuning": 95,
-    "evaluation": 116,
+    "pretraining_adaptation": 45,
+    "task_finetuning": 96,
+    "evaluation": 119,
     "dataset_benchmark": 108,
     "analysis": 84,
     "survey_other": 2
    },
-   "categorised": 243,
+   "categorised": 246,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 114,
-    "few": 171,
-    "gen_few": 58
+    "gen": 117,
+    "few": 173,
+    "gen_few": 60
    }
   },
   "PH": {
@@ -838,29 +838,29 @@
    "name": "Mayotte",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "IE": {
    "name": "Ireland",
    "language": "Irish",
    "language_code": "ga",
-   "papers": 96,
+   "papers": 99,
    "speakers": 1100000,
    "categories": {
     "pretraining_adaptation": 12,
@@ -873,9 +873,9 @@
    "categorised": 81,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 38,
-    "few": 73,
-    "gen_few": 23
+    "gen": 40,
+    "few": 76,
+    "gen_few": 25
    }
   },
   "GP": {
@@ -948,1958 +948,1958 @@
    "name": "Tunisia",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "DE": {
    "name": "Germany",
    "language": "German",
    "language_code": "de",
-   "papers": 1907,
+   "papers": 1964,
    "speakers": 91739000,
    "categories": {
-    "pretraining_adaptation": 148,
-    "task_finetuning": 692,
-    "evaluation": 714,
-    "dataset_benchmark": 851,
-    "analysis": 396,
-    "survey_other": 53
+    "pretraining_adaptation": 153,
+    "task_finetuning": 707,
+    "evaluation": 732,
+    "dataset_benchmark": 861,
+    "analysis": 402,
+    "survey_other": 55
    },
-   "categorised": 1596,
+   "categorised": 1631,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 820,
-    "few": 1518,
-    "gen_few": 592
+    "gen": 849,
+    "few": 1569,
+    "gen_few": 616
    }
   },
   "CY": {
    "name": "Cyprus",
    "language": "Greek",
    "language_code": "el",
-   "papers": 326,
+   "papers": 341,
    "speakers": 12200000,
    "categories": {
-    "pretraining_adaptation": 31,
-    "task_finetuning": 96,
-    "evaluation": 130,
-    "dataset_benchmark": 124,
-    "analysis": 78,
-    "survey_other": 5
+    "pretraining_adaptation": 32,
+    "task_finetuning": 100,
+    "evaluation": 136,
+    "dataset_benchmark": 126,
+    "analysis": 80,
+    "survey_other": 8
    },
-   "categorised": 236,
+   "categorised": 246,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 149,
-    "few": 241,
-    "gen_few": 92
+    "gen": 160,
+    "few": 255,
+    "gen_few": 102
    }
   },
   "US": {
    "name": "United States of America",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "UY": {
    "name": "Uruguay",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "AF": {
    "name": "Afghanistan",
    "language": "Persian",
    "language_code": "fa",
-   "papers": 413,
+   "papers": 427,
    "speakers": 82000000,
    "categories": {
     "pretraining_adaptation": 34,
     "task_finetuning": 159,
-    "evaluation": 170,
-    "dataset_benchmark": 231,
-    "analysis": 64,
+    "evaluation": 175,
+    "dataset_benchmark": 236,
+    "analysis": 65,
     "survey_other": 10
    },
-   "categorised": 368,
+   "categorised": 375,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 167,
-    "few": 338,
-    "gen_few": 133
+    "gen": 172,
+    "few": 351,
+    "gen_few": 137
    }
   },
   "WF": {
    "name": "Wallis and Futuna",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "TD": {
    "name": "Chad",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "CH": {
    "name": "Switzerland",
    "language": "German",
    "language_code": "de",
-   "papers": 1907,
+   "papers": 1964,
    "speakers": 91739000,
    "categories": {
-    "pretraining_adaptation": 148,
-    "task_finetuning": 692,
-    "evaluation": 714,
-    "dataset_benchmark": 851,
-    "analysis": 396,
-    "survey_other": 53
+    "pretraining_adaptation": 153,
+    "task_finetuning": 707,
+    "evaluation": 732,
+    "dataset_benchmark": 861,
+    "analysis": 402,
+    "survey_other": 55
    },
-   "categorised": 1596,
+   "categorised": 1631,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 820,
-    "few": 1518,
-    "gen_few": 592
+    "gen": 849,
+    "few": 1569,
+    "gen_few": 616
    }
   },
   "UM": {
    "name": "United States Minor Outlying Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "SV": {
    "name": "El Salvador",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "TG": {
    "name": "Togo",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "SY": {
    "name": "Syrian Arab Republic",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "AT": {
    "name": "Austria",
    "language": "German",
    "language_code": "de",
-   "papers": 1907,
+   "papers": 1964,
    "speakers": 91739000,
    "categories": {
-    "pretraining_adaptation": 148,
-    "task_finetuning": 692,
-    "evaluation": 714,
-    "dataset_benchmark": 851,
-    "analysis": 396,
-    "survey_other": 53
+    "pretraining_adaptation": 153,
+    "task_finetuning": 707,
+    "evaluation": 732,
+    "dataset_benchmark": 861,
+    "analysis": 402,
+    "survey_other": 55
    },
-   "categorised": 1596,
+   "categorised": 1631,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 820,
-    "few": 1518,
-    "gen_few": 592
+    "gen": 849,
+    "few": 1569,
+    "gen_few": 616
    }
   },
   "TC": {
    "name": "Turks and Caicos Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "PR": {
    "name": "Puerto Rico",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "TF": {
    "name": "French Southern Territories",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "SD": {
    "name": "Sudan",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "SH": {
    "name": "Saint Helena, Ascension and Tristan da Cunha",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "PE": {
    "name": "Peru",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "RE": {
    "name": "Réunion",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "SA": {
    "name": "Saudi Arabia",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "SB": {
    "name": "Solomon Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "PA": {
    "name": "Panama",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "PM": {
    "name": "Saint Pierre and Miquelon",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "QA": {
    "name": "Qatar",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "PN": {
    "name": "Pitcairn",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "NI": {
    "name": "Nicaragua",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "NC": {
    "name": "New Caledonia",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "PS": {
    "name": "Palestine, State of",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "MS": {
    "name": "Montserrat",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "MX": {
    "name": "Mexico",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "MQ": {
    "name": "Martinique",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "OM": {
    "name": "Oman",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "MP": {
    "name": "Northern Mariana Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "HN": {
    "name": "Honduras",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "MF": {
    "name": "Saint Martin (French part)",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "MR": {
    "name": "Mauritania",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "LR": {
    "name": "Liberia",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "GT": {
    "name": "Guatemala",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "MC": {
    "name": "Monaco",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "MA": {
    "name": "Morocco",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "KY": {
    "name": "Cayman Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "GQ": {
    "name": "Equatorial Guinea",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "GN": {
    "name": "Guinea",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "LY": {
    "name": "Libya",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "KN": {
    "name": "Saint Kitts and Nevis",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "ES": {
    "name": "Spain",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "GF": {
    "name": "French Guiana",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "LB": {
    "name": "Lebanon",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "JE": {
    "name": "Jersey",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "EC": {
    "name": "Ecuador",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "GA": {
    "name": "Gabon",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "KW": {
    "name": "Kuwait",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "IO": {
    "name": "British Indian Ocean Territory",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "DO": {
    "name": "Dominican Republic",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "FR": {
    "name": "France",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "JO": {
    "name": "Jordan",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "HM": {
    "name": "Heard Island and McDonald Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "CU": {
    "name": "Cuba",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "CM": {
    "name": "Cameroon",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "IQ": {
    "name": "Iraq",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "GS": {
    "name": "South Georgia and the South Sandwich Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "CR": {
    "name": "Costa Rica",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "CI": {
    "name": "Côte d'Ivoire",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "EH": {
    "name": "Western Sahara",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "GI": {
    "name": "Gibraltar",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "CO": {
    "name": "Colombia",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "CG": {
    "name": "Congo",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "EG": {
    "name": "Egypt",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "GG": {
    "name": "Guernsey",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "CL": {
    "name": "Chile",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "CA": {
    "name": "Canada",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "DJ": {
    "name": "Djibouti",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "GB": {
    "name": "United Kingdom",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "AR": {
    "name": "Argentina",
    "language": "Spanish",
    "language_code": "es",
-   "papers": 1592,
+   "papers": 1630,
    "speakers": 468360000,
    "categories": {
-    "pretraining_adaptation": 121,
-    "task_finetuning": 641,
-    "evaluation": 692,
-    "dataset_benchmark": 686,
-    "analysis": 376,
+    "pretraining_adaptation": 124,
+    "task_finetuning": 651,
+    "evaluation": 712,
+    "dataset_benchmark": 704,
+    "analysis": 379,
     "survey_other": 57
    },
-   "categorised": 1426,
+   "categorised": 1456,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 754,
-    "few": 1140,
-    "gen_few": 493
+    "gen": 774,
+    "few": 1171,
+    "gen_few": 509
    }
   },
   "BL": {
    "name": "Saint Barthélemy",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "BH": {
    "name": "Bahrain",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "FM": {
    "name": "Micronesia, Federated States of",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "BJ": {
    "name": "Benin",
    "language": "French",
    "language_code": "fr",
-   "papers": 1606,
+   "papers": 1661,
    "speakers": 203194940,
    "categories": {
-    "pretraining_adaptation": 147,
-    "task_finetuning": 544,
-    "evaluation": 632,
-    "dataset_benchmark": 771,
-    "analysis": 365,
-    "survey_other": 43
+    "pretraining_adaptation": 151,
+    "task_finetuning": 556,
+    "evaluation": 656,
+    "dataset_benchmark": 789,
+    "analysis": 375,
+    "survey_other": 47
    },
-   "categorised": 1363,
+   "categorised": 1406,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 675,
-    "few": 1206,
-    "gen_few": 432
+    "gen": 710,
+    "few": 1252,
+    "gen_few": 461
    }
   },
   "AE": {
    "name": "United Arab Emirates",
    "language": "Arabic",
    "language_code": "ar",
-   "papers": 2099,
+   "papers": 2144,
    "speakers": 346277000,
    "categories": {
-    "pretraining_adaptation": 170,
-    "task_finetuning": 1006,
-    "evaluation": 817,
-    "dataset_benchmark": 886,
-    "analysis": 317,
-    "survey_other": 80
+    "pretraining_adaptation": 172,
+    "task_finetuning": 1020,
+    "evaluation": 832,
+    "dataset_benchmark": 903,
+    "analysis": 320,
+    "survey_other": 83
    },
-   "categorised": 1919,
+   "categorised": 1951,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 958,
-    "few": 1784,
-    "gen_few": 753
+    "gen": 978,
+    "few": 1827,
+    "gen_few": 773
    }
   },
   "FK": {
    "name": "Falkland Islands (Malvinas)",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "DM": {
    "name": "Dominica",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "CX": {
    "name": "Christmas Island",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "CC": {
    "name": "Cocos (Keeling) Islands",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "BM": {
    "name": "Bermuda",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "AU": {
    "name": "Australia",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "AS": {
    "name": "American Samoa",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "AI": {
    "name": "Anguilla",
    "language": "English",
    "language_code": "en",
-   "papers": 10459,
+   "papers": 10911,
    "speakers": 1267445366,
    "categories": {
-    "pretraining_adaptation": 528,
-    "task_finetuning": 2412,
-    "evaluation": 2693,
-    "dataset_benchmark": 2558,
-    "analysis": 1339,
-    "survey_other": 167
+    "pretraining_adaptation": 554,
+    "task_finetuning": 2491,
+    "evaluation": 2855,
+    "dataset_benchmark": 2665,
+    "analysis": 1378,
+    "survey_other": 177
    },
-   "categorised": 5380,
+   "categorised": 5620,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3339,
-    "few": 9719,
-    "gen_few": 2883
+    "gen": 3528,
+    "few": 10159,
+    "gen_few": 3063
    }
   },
   "PY": {
@@ -2911,7 +2911,7 @@
    "categories": {
     "pretraining_adaptation": 4,
     "task_finetuning": 17,
-    "evaluation": 14,
+    "evaluation": 15,
     "dataset_benchmark": 16,
     "analysis": 6,
     "survey_other": 1
@@ -2972,21 +2972,21 @@
    "name": "Nigeria",
    "language": "Hausa",
    "language_code": "ha",
-   "papers": 150,
+   "papers": 152,
    "speakers": 28250000,
    "categories": {
     "pretraining_adaptation": 10,
     "task_finetuning": 74,
-    "evaluation": 68,
+    "evaluation": 69,
     "dataset_benchmark": 76,
-    "analysis": 36,
-    "survey_other": 6
+    "analysis": 37,
+    "survey_other": 7
    },
-   "categorised": 143,
+   "categorised": 145,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 76,
-    "few": 86,
+    "gen": 77,
+    "few": 87,
     "gen_few": 42
    }
   },
@@ -2997,7 +2997,7 @@
    "papers": 203,
    "speakers": 8700000,
    "categories": {
-    "pretraining_adaptation": 39,
+    "pretraining_adaptation": 40,
     "task_finetuning": 74,
     "evaluation": 73,
     "dataset_benchmark": 97,
@@ -3016,22 +3016,22 @@
    "name": "India",
    "language": "Hindi",
    "language_code": "hi",
-   "papers": 1012,
+   "papers": 1035,
    "speakers": 544000000,
    "categories": {
-    "pretraining_adaptation": 84,
-    "task_finetuning": 425,
-    "evaluation": 421,
-    "dataset_benchmark": 469,
-    "analysis": 245,
-    "survey_other": 33
+    "pretraining_adaptation": 88,
+    "task_finetuning": 437,
+    "evaluation": 431,
+    "dataset_benchmark": 478,
+    "analysis": 249,
+    "survey_other": 35
    },
-   "categorised": 913,
+   "categorised": 931,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 496,
-    "few": 662,
-    "gen_few": 287
+    "gen": 508,
+    "few": 682,
+    "gen_few": 297
    }
   },
   "HT": {
@@ -3060,22 +3060,22 @@
    "name": "Hungary",
    "language": "Hungarian",
    "language_code": "hu",
-   "papers": 151,
+   "papers": 161,
    "speakers": 11800000,
    "categories": {
-    "pretraining_adaptation": 20,
-    "task_finetuning": 58,
-    "evaluation": 59,
+    "pretraining_adaptation": 21,
+    "task_finetuning": 59,
+    "evaluation": 64,
     "dataset_benchmark": 72,
-    "analysis": 36,
+    "analysis": 38,
     "survey_other": 3
    },
-   "categorised": 127,
+   "categorised": 131,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 65,
-    "few": 89,
-    "gen_few": 30
+    "gen": 71,
+    "few": 98,
+    "gen_few": 35
    }
   },
   "AM": {
@@ -3104,88 +3104,88 @@
    "name": "Indonesia",
    "language": "Indonesian",
    "language_code": "id",
-   "papers": 288,
+   "papers": 293,
    "speakers": 171000000,
    "categories": {
-    "pretraining_adaptation": 41,
-    "task_finetuning": 127,
-    "evaluation": 148,
-    "dataset_benchmark": 156,
-    "analysis": 64,
-    "survey_other": 13
+    "pretraining_adaptation": 42,
+    "task_finetuning": 129,
+    "evaluation": 149,
+    "dataset_benchmark": 158,
+    "analysis": 65,
+    "survey_other": 14
    },
-   "categorised": 267,
+   "categorised": 270,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 159,
-    "few": 168,
-    "gen_few": 82
+    "gen": 164,
+    "few": 171,
+    "gen_few": 85
    }
   },
   "IS": {
    "name": "Iceland",
    "language": "Icelandic",
    "language_code": "is",
-   "papers": 57,
+   "papers": 58,
    "speakers": 350000,
    "categories": {
     "pretraining_adaptation": 12,
-    "task_finetuning": 20,
+    "task_finetuning": 21,
     "evaluation": 19,
     "dataset_benchmark": 39,
     "analysis": 17,
     "survey_other": 2
    },
-   "categorised": 57,
+   "categorised": 58,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 24,
-    "few": 36,
-    "gen_few": 11
+    "gen": 25,
+    "few": 37,
+    "gen_few": 12
    }
   },
   "VA": {
    "name": "Vatican City",
    "language": "Italian",
    "language_code": "it",
-   "papers": 942,
+   "papers": 964,
    "speakers": 65250820,
    "categories": {
-    "pretraining_adaptation": 64,
-    "task_finetuning": 324,
-    "evaluation": 419,
-    "dataset_benchmark": 445,
-    "analysis": 188,
-    "survey_other": 21
+    "pretraining_adaptation": 65,
+    "task_finetuning": 329,
+    "evaluation": 432,
+    "dataset_benchmark": 453,
+    "analysis": 189,
+    "survey_other": 23
    },
-   "categorised": 792,
+   "categorised": 809,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 447,
-    "few": 697,
-    "gen_few": 312
+    "gen": 460,
+    "few": 712,
+    "gen_few": 321
    }
   },
   "JP": {
    "name": "Japan",
    "language": "Japanese",
    "language_code": "ja",
-   "papers": 1154,
+   "papers": 1204,
    "speakers": 119000000,
    "categories": {
-    "pretraining_adaptation": 135,
-    "task_finetuning": 372,
-    "evaluation": 512,
-    "dataset_benchmark": 499,
-    "analysis": 245,
-    "survey_other": 35
+    "pretraining_adaptation": 137,
+    "task_finetuning": 381,
+    "evaluation": 537,
+    "dataset_benchmark": 516,
+    "analysis": 249,
+    "survey_other": 36
    },
-   "categorised": 977,
+   "categorised": 1012,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 618,
-    "few": 936,
-    "gen_few": 462
+    "gen": 656,
+    "few": 984,
+    "gen_few": 499
    }
   },
   "JM": {
@@ -3236,21 +3236,21 @@
    "name": "Algeria",
    "language": "Kabyle",
    "language_code": "kab",
-   "papers": 4,
+   "papers": 5,
    "speakers": 3400000,
    "categories": {
-    "pretraining_adaptation": 0,
+    "pretraining_adaptation": 1,
     "task_finetuning": 2,
     "evaluation": 1,
-    "dataset_benchmark": 3,
+    "dataset_benchmark": 4,
     "analysis": 0,
     "survey_other": 0
    },
-   "categorised": 3,
+   "categorised": 4,
    "latest_month": "2026-09",
    "filtered": {
     "gen": 1,
-    "few": 2,
+    "few": 3,
     "gen_few": 0
    }
   },
@@ -3280,22 +3280,22 @@
    "name": "Kazakhstan",
    "language": "Kazakh",
    "language_code": "kk",
-   "papers": 103,
+   "papers": 105,
    "speakers": 13200000,
    "categories": {
     "pretraining_adaptation": 17,
-    "task_finetuning": 46,
+    "task_finetuning": 47,
     "evaluation": 62,
-    "dataset_benchmark": 59,
-    "analysis": 20,
+    "dataset_benchmark": 60,
+    "analysis": 21,
     "survey_other": 0
    },
-   "categorised": 94,
+   "categorised": 95,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 56,
-    "few": 56,
-    "gen_few": 26
+    "gen": 57,
+    "few": 58,
+    "gen_few": 27
    }
   },
   "GL": {
@@ -3346,22 +3346,22 @@
    "name": "Korea, Republic of",
    "language": "Korean",
    "language_code": "ko",
-   "papers": 763,
+   "papers": 788,
    "speakers": 75000000,
    "categories": {
-    "pretraining_adaptation": 102,
-    "task_finetuning": 263,
-    "evaluation": 380,
-    "dataset_benchmark": 396,
-    "analysis": 166,
-    "survey_other": 28
+    "pretraining_adaptation": 104,
+    "task_finetuning": 270,
+    "evaluation": 393,
+    "dataset_benchmark": 401,
+    "analysis": 170,
+    "survey_other": 32
    },
-   "categorised": 695,
+   "categorised": 716,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 474,
-    "few": 587,
-    "gen_few": 350
+    "gen": 492,
+    "few": 610,
+    "gen_few": 366
    }
   },
   "SL": {
@@ -3434,22 +3434,22 @@
    "name": "Uganda",
    "language": "Luganda",
    "language_code": "lg",
-   "papers": 23,
+   "papers": 24,
    "speakers": 5600000,
    "categories": {
     "pretraining_adaptation": 5,
     "task_finetuning": 11,
     "evaluation": 10,
-    "dataset_benchmark": 16,
+    "dataset_benchmark": 17,
     "analysis": 4,
     "survey_other": 1
    },
-   "categorised": 22,
+   "categorised": 23,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
-    "few": 9,
-    "gen_few": 3
+    "gen": 15,
+    "few": 10,
+    "gen_few": 4
    }
   },
   "LA": {
@@ -3478,42 +3478,42 @@
    "name": "Lithuania",
    "language": "Lithuanian",
    "language_code": "lt",
-   "papers": 66,
+   "papers": 68,
    "speakers": 2300000,
    "categories": {
-    "pretraining_adaptation": 10,
-    "task_finetuning": 26,
-    "evaluation": 36,
+    "pretraining_adaptation": 11,
+    "task_finetuning": 27,
+    "evaluation": 38,
     "dataset_benchmark": 30,
     "analysis": 14,
     "survey_other": 0
    },
-   "categorised": 60,
+   "categorised": 62,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 40,
-    "few": 24,
-    "gen_few": 14
+    "gen": 42,
+    "few": 25,
+    "gen_few": 15
    }
   },
   "LV": {
    "name": "Latvia",
    "language": "Latvian",
    "language_code": "lv",
-   "papers": 69,
+   "papers": 70,
    "speakers": 1100000,
    "categories": {
-    "pretraining_adaptation": 9,
-    "task_finetuning": 26,
-    "evaluation": 28,
+    "pretraining_adaptation": 10,
+    "task_finetuning": 27,
+    "evaluation": 29,
     "dataset_benchmark": 43,
     "analysis": 12,
     "survey_other": 2
    },
-   "categorised": 63,
+   "categorised": 64,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 32,
+    "gen": 33,
     "few": 34,
     "gen_few": 8
    }
@@ -3544,7 +3544,7 @@
    "name": "Madagascar",
    "language": "Malagasy",
    "language_code": "mg",
-   "papers": 8,
+   "papers": 9,
    "speakers": 24000000,
    "categories": {
     "pretraining_adaptation": 1,
@@ -3552,14 +3552,14 @@
     "evaluation": 5,
     "dataset_benchmark": 5,
     "analysis": 3,
-    "survey_other": 0
+    "survey_other": 1
    },
-   "categorised": 7,
+   "categorised": 8,
    "latest_month": "2026-07",
    "filtered": {
-    "gen": 6,
-    "few": 1,
-    "gen_few": 1
+    "gen": 7,
+    "few": 2,
+    "gen_few": 2
    }
   },
   "MH": {
@@ -3632,21 +3632,21 @@
    "name": "Mongolia",
    "language": "Mongolian",
    "language_code": "mn",
-   "papers": 40,
+   "papers": 41,
    "speakers": 6500000,
    "categories": {
     "pretraining_adaptation": 10,
     "task_finetuning": 12,
     "evaluation": 20,
-    "dataset_benchmark": 23,
+    "dataset_benchmark": 25,
     "analysis": 5,
     "survey_other": 0
    },
-   "categorised": 33,
+   "categorised": 34,
    "latest_month": "2026-12",
    "filtered": {
     "gen": 19,
-    "few": 24,
+    "few": 25,
     "gen_few": 11
    }
   },
@@ -3676,21 +3676,21 @@
    "name": "Niger",
    "language": "Hausa",
    "language_code": "ha",
-   "papers": 150,
+   "papers": 152,
    "speakers": 28250000,
    "categories": {
     "pretraining_adaptation": 10,
     "task_finetuning": 74,
-    "evaluation": 68,
+    "evaluation": 69,
     "dataset_benchmark": 76,
-    "analysis": 36,
-    "survey_other": 6
+    "analysis": 37,
+    "survey_other": 7
    },
-   "categorised": 143,
+   "categorised": 145,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 76,
-    "few": 86,
+    "gen": 77,
+    "few": 87,
     "gen_few": 42
    }
   },
@@ -3698,87 +3698,87 @@
    "name": "San Marino",
    "language": "Italian",
    "language_code": "it",
-   "papers": 942,
+   "papers": 964,
    "speakers": 65250820,
    "categories": {
-    "pretraining_adaptation": 64,
-    "task_finetuning": 324,
-    "evaluation": 419,
-    "dataset_benchmark": 445,
-    "analysis": 188,
-    "survey_other": 21
+    "pretraining_adaptation": 65,
+    "task_finetuning": 329,
+    "evaluation": 432,
+    "dataset_benchmark": 453,
+    "analysis": 189,
+    "survey_other": 23
    },
-   "categorised": 792,
+   "categorised": 809,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 447,
-    "few": 697,
-    "gen_few": 312
+    "gen": 460,
+    "few": 712,
+    "gen_few": 321
    }
   },
   "KP": {
    "name": "Korea, Democratic People's Republic of",
    "language": "Korean",
    "language_code": "ko",
-   "papers": 763,
+   "papers": 788,
    "speakers": 75000000,
    "categories": {
-    "pretraining_adaptation": 102,
-    "task_finetuning": 263,
-    "evaluation": 380,
-    "dataset_benchmark": 396,
-    "analysis": 166,
-    "survey_other": 28
+    "pretraining_adaptation": 104,
+    "task_finetuning": 270,
+    "evaluation": 393,
+    "dataset_benchmark": 401,
+    "analysis": 170,
+    "survey_other": 32
    },
-   "categorised": 695,
+   "categorised": 716,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 474,
-    "few": 587,
-    "gen_few": 350
+    "gen": 492,
+    "few": 610,
+    "gen_few": 366
    }
   },
   "IT": {
    "name": "Italy",
    "language": "Italian",
    "language_code": "it",
-   "papers": 942,
+   "papers": 964,
    "speakers": 65250820,
    "categories": {
-    "pretraining_adaptation": 64,
-    "task_finetuning": 324,
-    "evaluation": 419,
-    "dataset_benchmark": 445,
-    "analysis": 188,
-    "survey_other": 21
+    "pretraining_adaptation": 65,
+    "task_finetuning": 329,
+    "evaluation": 432,
+    "dataset_benchmark": 453,
+    "analysis": 189,
+    "survey_other": 23
    },
-   "categorised": 792,
+   "categorised": 809,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 447,
-    "few": 697,
-    "gen_few": 312
+    "gen": 460,
+    "few": 712,
+    "gen_few": 321
    }
   },
   "MY": {
    "name": "Malaysia",
    "language": "Malay",
    "language_code": "ms",
-   "papers": 102,
+   "papers": 106,
    "speakers": 34400000,
    "categories": {
     "pretraining_adaptation": 25,
-    "task_finetuning": 51,
-    "evaluation": 69,
-    "dataset_benchmark": 49,
+    "task_finetuning": 52,
+    "evaluation": 71,
+    "dataset_benchmark": 51,
     "analysis": 15,
     "survey_other": 3
    },
-   "categorised": 98,
+   "categorised": 101,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 71,
-    "few": 49,
+    "gen": 73,
+    "few": 51,
     "gen_few": 31
    }
   },
@@ -3852,21 +3852,21 @@
    "name": "Nepal",
    "language": "Nepali",
    "language_code": "ne",
-   "papers": 169,
+   "papers": 174,
    "speakers": 20400000,
    "categories": {
     "pretraining_adaptation": 23,
-    "task_finetuning": 80,
-    "evaluation": 63,
-    "dataset_benchmark": 76,
+    "task_finetuning": 83,
+    "evaluation": 64,
+    "dataset_benchmark": 80,
     "analysis": 33,
     "survey_other": 4
    },
-   "categorised": 154,
+   "categorised": 158,
    "latest_month": "2026-12",
    "filtered": {
     "gen": 70,
-    "few": 113,
+    "few": 117,
     "gen_few": 49
    }
   },
@@ -3896,66 +3896,66 @@
    "name": "Sint Maarten (Dutch part)",
    "language": "Dutch",
    "language_code": "nl",
-   "papers": 436,
+   "papers": 449,
    "speakers": 24085200,
    "categories": {
-    "pretraining_adaptation": 54,
-    "task_finetuning": 178,
-    "evaluation": 186,
-    "dataset_benchmark": 173,
-    "analysis": 112,
+    "pretraining_adaptation": 55,
+    "task_finetuning": 180,
+    "evaluation": 193,
+    "dataset_benchmark": 178,
+    "analysis": 114,
     "survey_other": 10
    },
-   "categorised": 387,
+   "categorised": 394,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 165,
-    "few": 323,
-    "gen_few": 109
+    "gen": 175,
+    "few": 334,
+    "gen_few": 117
    }
   },
   "SJ": {
    "name": "Svalbard and Jan Mayen",
    "language": "Norwegian",
    "language_code": "no",
-   "papers": 149,
+   "papers": 153,
    "speakers": 5500000,
    "categories": {
-    "pretraining_adaptation": 21,
-    "task_finetuning": 52,
-    "evaluation": 67,
-    "dataset_benchmark": 76,
-    "analysis": 37,
+    "pretraining_adaptation": 22,
+    "task_finetuning": 54,
+    "evaluation": 70,
+    "dataset_benchmark": 77,
+    "analysis": 38,
     "survey_other": 3
    },
-   "categorised": 141,
+   "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 55,
-    "few": 108,
-    "gen_few": 33
+    "gen": 59,
+    "few": 110,
+    "gen_few": 35
    }
   },
   "MW": {
    "name": "Malawi",
    "language": "Chichewa",
    "language_code": "ny",
-   "papers": 16,
+   "papers": 17,
    "speakers": 13000000,
    "categories": {
     "pretraining_adaptation": 3,
     "task_finetuning": 8,
     "evaluation": 7,
-    "dataset_benchmark": 13,
+    "dataset_benchmark": 14,
     "analysis": 2,
     "survey_other": 2
    },
-   "categorised": 16,
+   "categorised": 17,
    "latest_month": "2026-10",
    "filtered": {
-    "gen": 9,
-    "few": 5,
-    "gen_few": 2
+    "gen": 10,
+    "few": 6,
+    "gen_few": 3
    }
   },
   "CW": {
@@ -4028,51 +4028,51 @@
    "name": "Poland",
    "language": "Polish",
    "language_code": "pl",
-   "papers": 369,
+   "papers": 378,
    "speakers": 37000000,
    "categories": {
     "pretraining_adaptation": 39,
     "task_finetuning": 144,
-    "evaluation": 162,
-    "dataset_benchmark": 188,
-    "analysis": 72,
+    "evaluation": 170,
+    "dataset_benchmark": 190,
+    "analysis": 74,
     "survey_other": 5
    },
-   "categorised": 336,
+   "categorised": 341,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 172,
-    "few": 241,
-    "gen_few": 107
+    "gen": 180,
+    "few": 249,
+    "gen_few": 114
    }
   },
   "PT": {
    "name": "Portugal",
    "language": "Portuguese",
    "language_code": "pt",
-   "papers": 806,
+   "papers": 822,
    "speakers": 225751001,
    "categories": {
-    "pretraining_adaptation": 78,
-    "task_finetuning": 301,
-    "evaluation": 387,
-    "dataset_benchmark": 368,
-    "analysis": 135,
+    "pretraining_adaptation": 80,
+    "task_finetuning": 308,
+    "evaluation": 394,
+    "dataset_benchmark": 375,
+    "analysis": 136,
     "survey_other": 25
    },
-   "categorised": 711,
+   "categorised": 723,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 404,
-    "few": 594,
-    "gen_few": 281
+    "gen": 415,
+    "few": 606,
+    "gen_few": 289
    }
   },
   "BO": {
    "name": "Bolivia, Plurinational State of",
    "language": "Quechua",
    "language_code": "qu",
-   "papers": 53,
+   "papers": 54,
    "speakers": 8500000,
    "categories": {
     "pretraining_adaptation": 12,
@@ -4085,9 +4085,9 @@
    "categorised": 51,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
-    "few": 34,
-    "gen_few": 10
+    "gen": 26,
+    "few": 35,
+    "gen_few": 11
    }
   },
   "CK": {
@@ -4138,66 +4138,66 @@
    "name": "Romania",
    "language": "Romanian",
    "language_code": "ro",
-   "papers": 254,
+   "papers": 264,
    "speakers": 21100000,
    "categories": {
-    "pretraining_adaptation": 28,
-    "task_finetuning": 100,
-    "evaluation": 100,
-    "dataset_benchmark": 139,
+    "pretraining_adaptation": 29,
+    "task_finetuning": 103,
+    "evaluation": 103,
+    "dataset_benchmark": 142,
     "analysis": 40,
     "survey_other": 6
    },
-   "categorised": 221,
+   "categorised": 227,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 104,
-    "few": 176,
-    "gen_few": 65
+    "gen": 110,
+    "few": 184,
+    "gen_few": 70
    }
   },
   "RU": {
    "name": "Russian Federation",
    "language": "Russian",
    "language_code": "ru",
-   "papers": 876,
+   "papers": 900,
    "speakers": 170200000,
    "categories": {
-    "pretraining_adaptation": 75,
-    "task_finetuning": 325,
-    "evaluation": 404,
-    "dataset_benchmark": 409,
-    "analysis": 221,
-    "survey_other": 30
+    "pretraining_adaptation": 76,
+    "task_finetuning": 329,
+    "evaluation": 416,
+    "dataset_benchmark": 418,
+    "analysis": 223,
+    "survey_other": 32
    },
-   "categorised": 771,
+   "categorised": 787,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 422,
-    "few": 568,
-    "gen_few": 238
+    "gen": 438,
+    "few": 591,
+    "gen_few": 253
    }
   },
   "RW": {
    "name": "Rwanda",
    "language": "Kinyarwanda",
    "language_code": "rw",
-   "papers": 53,
+   "papers": 57,
    "speakers": 9800000,
    "categories": {
-    "pretraining_adaptation": 12,
-    "task_finetuning": 34,
-    "evaluation": 22,
-    "dataset_benchmark": 27,
-    "analysis": 12,
+    "pretraining_adaptation": 13,
+    "task_finetuning": 35,
+    "evaluation": 24,
+    "dataset_benchmark": 29,
+    "analysis": 13,
     "survey_other": 2
    },
-   "categorised": 53,
+   "categorised": 57,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
-    "few": 19,
-    "gen_few": 5
+    "gen": 23,
+    "few": 23,
+    "gen_few": 6
    }
   },
   "CF": {
@@ -4226,20 +4226,20 @@
    "name": "Serbia",
    "language": "Serbo-Croatian",
    "language_code": "sh",
-   "papers": 169,
+   "papers": 171,
    "speakers": 19000000,
    "categories": {
-    "pretraining_adaptation": 15,
-    "task_finetuning": 57,
-    "evaluation": 68,
+    "pretraining_adaptation": 16,
+    "task_finetuning": 59,
+    "evaluation": 69,
     "dataset_benchmark": 89,
     "analysis": 31,
     "survey_other": 2
    },
-   "categorised": 149,
+   "categorised": 151,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 64,
+    "gen": 65,
     "few": 108,
     "gen_few": 31
    }
@@ -4256,34 +4256,34 @@
     "evaluation": 42,
     "dataset_benchmark": 49,
     "analysis": 18,
-    "survey_other": 3
+    "survey_other": 4
    },
    "categorised": 89,
    "latest_month": "2026-12",
    "filtered": {
     "gen": 46,
-    "few": 79,
-    "gen_few": 36
+    "few": 78,
+    "gen_few": 35
    }
   },
   "SK": {
    "name": "Slovakia",
    "language": "Slovak",
    "language_code": "sk",
-   "papers": 77,
+   "papers": 78,
    "speakers": 4900000,
    "categories": {
-    "pretraining_adaptation": 7,
-    "task_finetuning": 27,
-    "evaluation": 39,
+    "pretraining_adaptation": 8,
+    "task_finetuning": 29,
+    "evaluation": 40,
     "dataset_benchmark": 47,
     "analysis": 18,
     "survey_other": 1
    },
-   "categorised": 72,
+   "categorised": 73,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 40,
+    "gen": 41,
     "few": 38,
     "gen_few": 19
    }
@@ -4292,20 +4292,20 @@
    "name": "Slovenia",
    "language": "Slovenian",
    "language_code": "sl",
-   "papers": 128,
+   "papers": 129,
    "speakers": 1800000,
    "categories": {
-    "pretraining_adaptation": 11,
-    "task_finetuning": 51,
-    "evaluation": 57,
+    "pretraining_adaptation": 12,
+    "task_finetuning": 52,
+    "evaluation": 58,
     "dataset_benchmark": 62,
     "analysis": 24,
     "survey_other": 4
    },
-   "categorised": 116,
+   "categorised": 117,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 54,
+    "gen": 55,
     "few": 85,
     "gen_few": 29
    }
@@ -4380,22 +4380,22 @@
    "name": "Albania",
    "language": "Albanian",
    "language_code": "sq",
-   "papers": 31,
+   "papers": 33,
    "speakers": 7500000,
    "categories": {
-    "pretraining_adaptation": 5,
-    "task_finetuning": 10,
-    "evaluation": 12,
-    "dataset_benchmark": 17,
+    "pretraining_adaptation": 6,
+    "task_finetuning": 11,
+    "evaluation": 14,
+    "dataset_benchmark": 18,
     "analysis": 8,
     "survey_other": 0
    },
-   "categorised": 28,
+   "categorised": 30,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 13,
-    "few": 14,
-    "gen_few": 3
+    "gen": 15,
+    "few": 15,
+    "gen_few": 4
    }
   },
   "SZ": {
@@ -4424,21 +4424,21 @@
    "name": "Lesotho",
    "language": "Sesotho",
    "language_code": "st",
-   "papers": 21,
+   "papers": 22,
    "speakers": 6400000,
    "categories": {
     "pretraining_adaptation": 2,
-    "task_finetuning": 7,
+    "task_finetuning": 8,
     "evaluation": 13,
     "dataset_benchmark": 12,
     "analysis": 4,
     "survey_other": 1
    },
-   "categorised": 16,
+   "categorised": 17,
    "latest_month": "2026-07",
    "filtered": {
     "gen": 12,
-    "few": 8,
+    "few": 9,
     "gen_few": 2
    }
   },
@@ -4446,22 +4446,22 @@
    "name": "Sweden",
    "language": "Swedish",
    "language_code": "sv",
-   "papers": 278,
+   "papers": 287,
    "speakers": 12226000,
    "categories": {
-    "pretraining_adaptation": 30,
-    "task_finetuning": 100,
-    "evaluation": 108,
+    "pretraining_adaptation": 32,
+    "task_finetuning": 102,
+    "evaluation": 111,
     "dataset_benchmark": 111,
-    "analysis": 71,
+    "analysis": 72,
     "survey_other": 4
    },
-   "categorised": 243,
+   "categorised": 246,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 103,
-    "few": 186,
-    "gen_few": 55
+    "gen": 109,
+    "few": 192,
+    "gen_few": 59
    }
   },
   "VC": {
@@ -4490,22 +4490,22 @@
    "name": "Tanzania, United Republic of",
    "language": "Swahili",
    "language_code": "sw",
-   "papers": 209,
+   "papers": 217,
    "speakers": 171000000,
    "categories": {
-    "pretraining_adaptation": 28,
-    "task_finetuning": 91,
-    "evaluation": 111,
-    "dataset_benchmark": 101,
-    "analysis": 71,
-    "survey_other": 4
+    "pretraining_adaptation": 29,
+    "task_finetuning": 93,
+    "evaluation": 114,
+    "dataset_benchmark": 103,
+    "analysis": 74,
+    "survey_other": 6
    },
-   "categorised": 202,
+   "categorised": 210,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 119,
-    "few": 90,
-    "gen_few": 44
+    "gen": 124,
+    "few": 97,
+    "gen_few": 48
    }
   },
   "TL": {
@@ -4534,51 +4534,51 @@
    "name": "Tajikistan",
    "language": "Tajik",
    "language_code": "tg",
-   "papers": 27,
+   "papers": 28,
    "speakers": 8900000,
    "categories": {
     "pretraining_adaptation": 4,
     "task_finetuning": 13,
-    "evaluation": 14,
-    "dataset_benchmark": 15,
+    "evaluation": 15,
+    "dataset_benchmark": 16,
     "analysis": 1,
     "survey_other": 2
    },
-   "categorised": 26,
+   "categorised": 27,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 12,
-    "few": 18,
-    "gen_few": 9
+    "gen": 13,
+    "few": 19,
+    "gen_few": 10
    }
   },
   "TH": {
    "name": "Thailand",
    "language": "Thai",
    "language_code": "th",
-   "papers": 234,
+   "papers": 239,
    "speakers": 55000000,
    "categories": {
     "pretraining_adaptation": 44,
-    "task_finetuning": 99,
-    "evaluation": 135,
-    "dataset_benchmark": 113,
+    "task_finetuning": 103,
+    "evaluation": 137,
+    "dataset_benchmark": 116,
     "analysis": 62,
     "survey_other": 10
    },
-   "categorised": 222,
+   "categorised": 227,
    "latest_month": "2026-12",
    "filtered": {
     "gen": 166,
-    "few": 129,
-    "gen_few": 83
+    "few": 133,
+    "gen_few": 82
    }
   },
   "ER": {
    "name": "Eritrea",
    "language": "Tigrinya",
    "language_code": "ti",
-   "papers": 47,
+   "papers": 48,
    "speakers": 10100000,
    "categories": {
     "pretraining_adaptation": 8,
@@ -4592,7 +4592,7 @@
    "latest_month": "2026-10",
    "filtered": {
     "gen": 12,
-    "few": 32,
+    "few": 33,
     "gen_few": 6
    }
   },
@@ -4644,21 +4644,21 @@
    "name": "Brunei Darussalam",
    "language": "Malay",
    "language_code": "ms",
-   "papers": 102,
+   "papers": 106,
    "speakers": 34400000,
    "categories": {
     "pretraining_adaptation": 25,
-    "task_finetuning": 51,
-    "evaluation": 69,
-    "dataset_benchmark": 49,
+    "task_finetuning": 52,
+    "evaluation": 71,
+    "dataset_benchmark": 51,
     "analysis": 15,
     "survey_other": 3
    },
-   "categorised": 98,
+   "categorised": 101,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 71,
-    "few": 49,
+    "gen": 73,
+    "few": 51,
     "gen_few": 31
    }
   },
@@ -4666,44 +4666,44 @@
    "name": "Suriname",
    "language": "Dutch",
    "language_code": "nl",
-   "papers": 436,
+   "papers": 449,
    "speakers": 24085200,
    "categories": {
-    "pretraining_adaptation": 54,
-    "task_finetuning": 178,
-    "evaluation": 186,
-    "dataset_benchmark": 173,
-    "analysis": 112,
+    "pretraining_adaptation": 55,
+    "task_finetuning": 180,
+    "evaluation": 193,
+    "dataset_benchmark": 178,
+    "analysis": 114,
     "survey_other": 10
    },
-   "categorised": 387,
+   "categorised": 394,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 165,
-    "few": 323,
-    "gen_few": 109
+    "gen": 175,
+    "few": 334,
+    "gen_few": 117
    }
   },
   "NO": {
    "name": "Norway",
    "language": "Norwegian",
    "language_code": "no",
-   "papers": 149,
+   "papers": 153,
    "speakers": 5500000,
    "categories": {
-    "pretraining_adaptation": 21,
-    "task_finetuning": 52,
-    "evaluation": 67,
-    "dataset_benchmark": 76,
-    "analysis": 37,
+    "pretraining_adaptation": 22,
+    "task_finetuning": 54,
+    "evaluation": 70,
+    "dataset_benchmark": 77,
+    "analysis": 38,
     "survey_other": 3
    },
-   "categorised": 141,
+   "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 55,
-    "few": 108,
-    "gen_few": 33
+    "gen": 59,
+    "few": 110,
+    "gen_few": 35
    }
   },
   "BQ": {
@@ -4732,64 +4732,64 @@
    "name": "Brazil",
    "language": "Portuguese",
    "language_code": "pt",
-   "papers": 806,
+   "papers": 822,
    "speakers": 225751001,
    "categories": {
-    "pretraining_adaptation": 78,
-    "task_finetuning": 301,
-    "evaluation": 387,
-    "dataset_benchmark": 368,
-    "analysis": 135,
+    "pretraining_adaptation": 80,
+    "task_finetuning": 308,
+    "evaluation": 394,
+    "dataset_benchmark": 375,
+    "analysis": 136,
     "survey_other": 25
    },
-   "categorised": 711,
+   "categorised": 723,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 404,
-    "few": 594,
-    "gen_few": 281
+    "gen": 415,
+    "few": 606,
+    "gen_few": 289
    }
   },
   "MD": {
    "name": "Moldova, Republic of",
    "language": "Romanian",
    "language_code": "ro",
-   "papers": 254,
+   "papers": 264,
    "speakers": 21100000,
    "categories": {
-    "pretraining_adaptation": 28,
-    "task_finetuning": 100,
-    "evaluation": 100,
-    "dataset_benchmark": 139,
+    "pretraining_adaptation": 29,
+    "task_finetuning": 103,
+    "evaluation": 103,
+    "dataset_benchmark": 142,
     "analysis": 40,
     "survey_other": 6
    },
-   "categorised": 221,
+   "categorised": 227,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 104,
-    "few": 176,
-    "gen_few": 65
+    "gen": 110,
+    "few": 184,
+    "gen_few": 70
    }
   },
   "ME": {
    "name": "Montenegro",
    "language": "Serbo-Croatian",
    "language_code": "sh",
-   "papers": 169,
+   "papers": 171,
    "speakers": 19000000,
    "categories": {
-    "pretraining_adaptation": 15,
-    "task_finetuning": 57,
-    "evaluation": 68,
+    "pretraining_adaptation": 16,
+    "task_finetuning": 59,
+    "evaluation": 69,
     "dataset_benchmark": 89,
     "analysis": 31,
     "survey_other": 2
    },
-   "categorised": 149,
+   "categorised": 151,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 64,
+    "gen": 65,
     "few": 108,
     "gen_few": 31
    }
@@ -4798,88 +4798,88 @@
    "name": "Åland Islands",
    "language": "Swedish",
    "language_code": "sv",
-   "papers": 278,
+   "papers": 287,
    "speakers": 12226000,
    "categories": {
-    "pretraining_adaptation": 30,
-    "task_finetuning": 100,
-    "evaluation": 108,
+    "pretraining_adaptation": 32,
+    "task_finetuning": 102,
+    "evaluation": 111,
     "dataset_benchmark": 111,
-    "analysis": 71,
+    "analysis": 72,
     "survey_other": 4
    },
-   "categorised": 243,
+   "categorised": 246,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 103,
-    "few": 186,
-    "gen_few": 55
+    "gen": 109,
+    "few": 192,
+    "gen_few": 59
    }
   },
   "KE": {
    "name": "Kenya",
    "language": "Swahili",
    "language_code": "sw",
-   "papers": 209,
+   "papers": 217,
    "speakers": 171000000,
    "categories": {
-    "pretraining_adaptation": 28,
-    "task_finetuning": 91,
-    "evaluation": 111,
-    "dataset_benchmark": 101,
-    "analysis": 71,
-    "survey_other": 4
+    "pretraining_adaptation": 29,
+    "task_finetuning": 93,
+    "evaluation": 114,
+    "dataset_benchmark": 103,
+    "analysis": 74,
+    "survey_other": 6
    },
-   "categorised": 202,
+   "categorised": 210,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 119,
-    "few": 90,
-    "gen_few": 44
+    "gen": 124,
+    "few": 97,
+    "gen_few": 48
    }
   },
   "NL": {
    "name": "Netherlands",
    "language": "Dutch",
    "language_code": "nl",
-   "papers": 436,
+   "papers": 449,
    "speakers": 24085200,
    "categories": {
-    "pretraining_adaptation": 54,
-    "task_finetuning": 178,
-    "evaluation": 186,
-    "dataset_benchmark": 173,
-    "analysis": 112,
+    "pretraining_adaptation": 55,
+    "task_finetuning": 180,
+    "evaluation": 193,
+    "dataset_benchmark": 178,
+    "analysis": 114,
     "survey_other": 10
    },
-   "categorised": 387,
+   "categorised": 394,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 165,
-    "few": 323,
-    "gen_few": 109
+    "gen": 175,
+    "few": 334,
+    "gen_few": 117
    }
   },
   "BV": {
    "name": "Bouvet Island",
    "language": "Norwegian",
    "language_code": "no",
-   "papers": 149,
+   "papers": 153,
    "speakers": 5500000,
    "categories": {
-    "pretraining_adaptation": 21,
-    "task_finetuning": 52,
-    "evaluation": 67,
-    "dataset_benchmark": 76,
-    "analysis": 37,
+    "pretraining_adaptation": 22,
+    "task_finetuning": 54,
+    "evaluation": 70,
+    "dataset_benchmark": 77,
+    "analysis": 38,
     "survey_other": 3
    },
-   "categorised": 141,
+   "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 55,
-    "few": 108,
-    "gen_few": 33
+    "gen": 59,
+    "few": 110,
+    "gen_few": 35
    }
   },
   "AW": {
@@ -4908,42 +4908,42 @@
    "name": "Angola",
    "language": "Portuguese",
    "language_code": "pt",
-   "papers": 806,
+   "papers": 822,
    "speakers": 225751001,
    "categories": {
-    "pretraining_adaptation": 78,
-    "task_finetuning": 301,
-    "evaluation": 387,
-    "dataset_benchmark": 368,
-    "analysis": 135,
+    "pretraining_adaptation": 80,
+    "task_finetuning": 308,
+    "evaluation": 394,
+    "dataset_benchmark": 375,
+    "analysis": 136,
     "survey_other": 25
    },
-   "categorised": 711,
+   "categorised": 723,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 404,
-    "few": 594,
-    "gen_few": 281
+    "gen": 415,
+    "few": 606,
+    "gen_few": 289
    }
   },
   "HR": {
    "name": "Croatia",
    "language": "Serbo-Croatian",
    "language_code": "sh",
-   "papers": 169,
+   "papers": 171,
    "speakers": 19000000,
    "categories": {
-    "pretraining_adaptation": 15,
-    "task_finetuning": 57,
-    "evaluation": 68,
+    "pretraining_adaptation": 16,
+    "task_finetuning": 59,
+    "evaluation": 69,
     "dataset_benchmark": 89,
     "analysis": 31,
     "survey_other": 2
    },
-   "categorised": 149,
+   "categorised": 151,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 64,
+    "gen": 65,
     "few": 108,
     "gen_few": 31
    }
@@ -4952,44 +4952,44 @@
    "name": "Congo, the Democratic Republic of the",
    "language": "Swahili",
    "language_code": "sw",
-   "papers": 209,
+   "papers": 217,
    "speakers": 171000000,
    "categories": {
-    "pretraining_adaptation": 28,
-    "task_finetuning": 91,
-    "evaluation": 111,
-    "dataset_benchmark": 101,
-    "analysis": 71,
-    "survey_other": 4
+    "pretraining_adaptation": 29,
+    "task_finetuning": 93,
+    "evaluation": 114,
+    "dataset_benchmark": 103,
+    "analysis": 74,
+    "survey_other": 6
    },
-   "categorised": 202,
+   "categorised": 210,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 119,
-    "few": 90,
-    "gen_few": 44
+    "gen": 124,
+    "few": 97,
+    "gen_few": 48
    }
   },
   "BE": {
    "name": "Belgium",
    "language": "Dutch",
    "language_code": "nl",
-   "papers": 436,
+   "papers": 449,
    "speakers": 24085200,
    "categories": {
-    "pretraining_adaptation": 54,
-    "task_finetuning": 178,
-    "evaluation": 186,
-    "dataset_benchmark": 173,
-    "analysis": 112,
+    "pretraining_adaptation": 55,
+    "task_finetuning": 180,
+    "evaluation": 193,
+    "dataset_benchmark": 178,
+    "analysis": 114,
     "survey_other": 10
    },
-   "categorised": 387,
+   "categorised": 394,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 165,
-    "few": 323,
-    "gen_few": 109
+    "gen": 175,
+    "few": 334,
+    "gen_few": 117
    }
   },
   "AN": {
@@ -5018,20 +5018,20 @@
    "name": "Bosnia and Herzegovina",
    "language": "Serbo-Croatian",
    "language_code": "sh",
-   "papers": 169,
+   "papers": 171,
    "speakers": 19000000,
    "categories": {
-    "pretraining_adaptation": 15,
-    "task_finetuning": 57,
-    "evaluation": 68,
+    "pretraining_adaptation": 16,
+    "task_finetuning": 59,
+    "evaluation": 69,
     "dataset_benchmark": 89,
     "analysis": 31,
     "survey_other": 2
    },
-   "categorised": 149,
+   "categorised": 151,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 64,
+    "gen": 65,
     "few": 108,
     "gen_few": 31
    }
@@ -5040,21 +5040,21 @@
    "name": "Botswana",
    "language": "Tswana",
    "language_code": "tn",
-   "papers": 28,
+   "papers": 29,
    "speakers": 6000000,
    "categories": {
     "pretraining_adaptation": 5,
-    "task_finetuning": 11,
+    "task_finetuning": 12,
     "evaluation": 11,
     "dataset_benchmark": 19,
     "analysis": 5,
     "survey_other": 1
    },
-   "categorised": 24,
+   "categorised": 25,
    "latest_month": "2026-12",
    "filtered": {
     "gen": 13,
-    "few": 16,
+    "few": 17,
     "gen_few": 4
    }
   },
@@ -5106,22 +5106,22 @@
    "name": "Turkey",
    "language": "Turkish",
    "language_code": "tr",
-   "papers": 501,
+   "papers": 514,
    "speakers": 76290000,
    "categories": {
-    "pretraining_adaptation": 67,
-    "task_finetuning": 192,
-    "evaluation": 211,
-    "dataset_benchmark": 231,
-    "analysis": 140,
-    "survey_other": 10
+    "pretraining_adaptation": 68,
+    "task_finetuning": 199,
+    "evaluation": 224,
+    "dataset_benchmark": 232,
+    "analysis": 141,
+    "survey_other": 12
    },
-   "categorised": 435,
+   "categorised": 447,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 230,
-    "few": 360,
-    "gen_few": 155
+    "gen": 240,
+    "few": 371,
+    "gen_few": 163
    }
   },
   "TT": {
@@ -5194,44 +5194,44 @@
    "name": "Ukraine",
    "language": "Ukrainian",
    "language_code": "uk",
-   "papers": 252,
+   "papers": 255,
    "speakers": 29000000,
    "categories": {
-    "pretraining_adaptation": 17,
-    "task_finetuning": 89,
-    "evaluation": 130,
-    "dataset_benchmark": 132,
+    "pretraining_adaptation": 18,
+    "task_finetuning": 91,
+    "evaluation": 131,
+    "dataset_benchmark": 133,
     "analysis": 55,
-    "survey_other": 10
+    "survey_other": 11
    },
-   "categorised": 231,
+   "categorised": 234,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 157,
-    "few": 157,
-    "gen_few": 94
+    "gen": 159,
+    "few": 159,
+    "gen_few": 95
    }
   },
   "PK": {
    "name": "Pakistan",
    "language": "Urdu",
    "language_code": "ur",
-   "papers": 291,
+   "papers": 309,
    "speakers": 288000000,
    "categories": {
     "pretraining_adaptation": 26,
-    "task_finetuning": 126,
-    "evaluation": 124,
-    "dataset_benchmark": 164,
+    "task_finetuning": 130,
+    "evaluation": 131,
+    "dataset_benchmark": 167,
     "analysis": 66,
     "survey_other": 7
    },
-   "categorised": 272,
+   "categorised": 280,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 131,
-    "few": 194,
-    "gen_few": 80
+    "gen": 137,
+    "few": 211,
+    "gen_few": 86
    }
   },
   "UZ": {
@@ -5260,22 +5260,22 @@
    "name": "Viet Nam",
    "language": "Vietnamese",
    "language_code": "vi",
-   "papers": 460,
+   "papers": 481,
    "speakers": 85000000,
    "categories": {
-    "pretraining_adaptation": 60,
-    "task_finetuning": 214,
-    "evaluation": 194,
-    "dataset_benchmark": 240,
-    "analysis": 60,
-    "survey_other": 12
+    "pretraining_adaptation": 61,
+    "task_finetuning": 221,
+    "evaluation": 207,
+    "dataset_benchmark": 252,
+    "analysis": 63,
+    "survey_other": 16
    },
-   "categorised": 402,
+   "categorised": 421,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 214,
-    "few": 350,
-    "gen_few": 135
+    "gen": 228,
+    "few": 369,
+    "gen_few": 147
    }
   },
   "VG": {
@@ -5348,43 +5348,43 @@
    "name": "Taiwan",
    "language": "Chinese",
    "language_code": "zh",
-   "papers": 3793,
+   "papers": 4098,
    "speakers": 1288700000,
    "categories": {
-    "pretraining_adaptation": 365,
-    "task_finetuning": 1405,
-    "evaluation": 1658,
-    "dataset_benchmark": 1845,
-    "analysis": 549,
-    "survey_other": 90
+    "pretraining_adaptation": 387,
+    "task_finetuning": 1466,
+    "evaluation": 1803,
+    "dataset_benchmark": 1962,
+    "analysis": 569,
+    "survey_other": 99
    },
-   "categorised": 3301,
+   "categorised": 3517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2271,
-    "few": 3408,
-    "gen_few": 2012
+    "gen": 2498,
+    "few": 3709,
+    "gen_few": 2236
    }
   },
   "ZA": {
    "name": "South Africa",
    "language": "Zulu",
    "language_code": "zu",
-   "papers": 44,
+   "papers": 45,
    "speakers": 14000000,
    "categories": {
     "pretraining_adaptation": 6,
-    "task_finetuning": 17,
+    "task_finetuning": 18,
     "evaluation": 25,
     "dataset_benchmark": 30,
     "analysis": 9,
     "survey_other": 3
    },
-   "categorised": 41,
+   "categorised": 42,
    "latest_month": "2026-11",
    "filtered": {
     "gen": 27,
-    "few": 11,
+    "few": 12,
     "gen_few": 6
    }
   },
@@ -5392,88 +5392,88 @@
    "name": "Singapore",
    "language": "Chinese",
    "language_code": "zh",
-   "papers": 3793,
+   "papers": 4098,
    "speakers": 1288700000,
    "categories": {
-    "pretraining_adaptation": 365,
-    "task_finetuning": 1405,
-    "evaluation": 1658,
-    "dataset_benchmark": 1845,
-    "analysis": 549,
-    "survey_other": 90
+    "pretraining_adaptation": 387,
+    "task_finetuning": 1466,
+    "evaluation": 1803,
+    "dataset_benchmark": 1962,
+    "analysis": 569,
+    "survey_other": 99
    },
-   "categorised": 3301,
+   "categorised": 3517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2271,
-    "few": 3408,
-    "gen_few": 2012
+    "gen": 2498,
+    "few": 3709,
+    "gen_few": 2236
    }
   },
   "MO": {
    "name": "Macao",
    "language": "Chinese",
    "language_code": "zh",
-   "papers": 3793,
+   "papers": 4098,
    "speakers": 1288700000,
    "categories": {
-    "pretraining_adaptation": 365,
-    "task_finetuning": 1405,
-    "evaluation": 1658,
-    "dataset_benchmark": 1845,
-    "analysis": 549,
-    "survey_other": 90
+    "pretraining_adaptation": 387,
+    "task_finetuning": 1466,
+    "evaluation": 1803,
+    "dataset_benchmark": 1962,
+    "analysis": 569,
+    "survey_other": 99
    },
-   "categorised": 3301,
+   "categorised": 3517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2271,
-    "few": 3408,
-    "gen_few": 2012
+    "gen": 2498,
+    "few": 3709,
+    "gen_few": 2236
    }
   },
   "HK": {
    "name": "Hong Kong",
    "language": "Chinese",
    "language_code": "zh",
-   "papers": 3793,
+   "papers": 4098,
    "speakers": 1288700000,
    "categories": {
-    "pretraining_adaptation": 365,
-    "task_finetuning": 1405,
-    "evaluation": 1658,
-    "dataset_benchmark": 1845,
-    "analysis": 549,
-    "survey_other": 90
+    "pretraining_adaptation": 387,
+    "task_finetuning": 1466,
+    "evaluation": 1803,
+    "dataset_benchmark": 1962,
+    "analysis": 569,
+    "survey_other": 99
    },
-   "categorised": 3301,
+   "categorised": 3517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2271,
-    "few": 3408,
-    "gen_few": 2012
+    "gen": 2498,
+    "few": 3709,
+    "gen_few": 2236
    }
   },
   "CN": {
    "name": "China",
    "language": "Chinese",
    "language_code": "zh",
-   "papers": 3793,
+   "papers": 4098,
    "speakers": 1288700000,
    "categories": {
-    "pretraining_adaptation": 365,
-    "task_finetuning": 1405,
-    "evaluation": 1658,
-    "dataset_benchmark": 1845,
-    "analysis": 549,
-    "survey_other": 90
+    "pretraining_adaptation": 387,
+    "task_finetuning": 1466,
+    "evaluation": 1803,
+    "dataset_benchmark": 1962,
+    "analysis": 569,
+    "survey_other": 99
    },
-   "categorised": 3301,
+   "categorised": 3517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2271,
-    "few": 3408,
-    "gen_few": 2012
+    "gen": 2498,
+    "few": 3709,
+    "gen_few": 2236
    }
   },
   "AQ": {

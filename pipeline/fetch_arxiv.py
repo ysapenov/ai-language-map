@@ -1,6 +1,10 @@
 """Download arXiv cs.CL metadata month by month through the arXiv query API.
 
-Usage: python pipeline/fetch_arxiv.py <out dir> <first year> <last year>
+Usage: python pipeline/fetch_arxiv.py <out dir> <first year> <last year> [category query]
+
+The category query defaults to cs.CL. For the extra categories the collection uses
+  cat:cs.LG+ANDNOT+cat:cs.CL   and   cat:cs.AI+ANDNOT+cat:cs.CL
+(one ANDNOT only: the API gives inconsistent counts with two, or with grouped OR terms).
 
 Pages of up to 1000 entries are saved as XML under <out dir>/YYYY-MM/page-NNNNN.xml, so a run can be
 resumed. arXiv asks for at most one request every three seconds; this script waits 3.5 s.
@@ -28,7 +32,7 @@ def fetch(url):
     raise RuntimeError(f"failed: {url}")
 
 
-def main(out, y0, y1):
+def main(out, y0, y1, cats=None):
     out = Path(out)
     for y in range(int(y0), int(y1) + 1):
         for m in range(1, 13):
@@ -37,7 +41,9 @@ def main(out, y0, y1):
                 continue
             d.mkdir(parents=True, exist_ok=True)
             last = monthrange(y, m)[1]
-            q = f"cat:cs.CL+AND+submittedDate:%5B{y}{m:02d}010000+TO+{y}{m:02d}{last}2359%5D"
+            date = f"submittedDate:%5B{y}{m:02d}010000+TO+{y}{m:02d}{last}2359%5D"
+            # cs.CL keeps its original query; other categories put the date first, the order the API handles reliably
+            q = f"cat:cs.CL+AND+{date}" if not cats else f"{date}+AND+{cats}"
             start, total = 0, None
             while total is None or start < total:
                 f = d / f"page-{start:05d}.xml"
@@ -62,4 +68,4 @@ def main(out, y0, y1):
 
 
 if __name__ == "__main__":
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])

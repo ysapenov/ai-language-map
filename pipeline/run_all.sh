@@ -8,6 +8,9 @@ DB=data/raw/ai_language_map.duckdb
 python pipeline/fetch_arxiv.py data/raw/arxiv 2020 "$(date +%Y)"  # arXiv cs.CL, resumable
 python pipeline/load_acl.py data/raw/acl-anthology "$DB"
 python pipeline/load_arxiv.py data/raw/arxiv "$DB"
+python pipeline/fetch_arxiv.py data/raw/arxiv_lg 2020 "$(date +%Y)" 'cat:cs.LG+ANDNOT+cat:cs.CL'
+python pipeline/fetch_arxiv.py data/raw/arxiv_ai 2020 "$(date +%Y)" 'cat:cs.AI+ANDNOT+cat:cs.CL'
+python pipeline/load_arxiv_extra.py "$DB" data/raw/arxiv_lg data/raw/arxiv_ai   # pre-filtered cs.LG / cs.AI
 python pipeline/fetch_openalex.py data/raw/openalex             # Interspeech + ICASSP from OpenAlex
 python pipeline/load_openalex.py data/raw/openalex "$DB"
 python pipeline/fill_paper_text_dates.py "$DB" data/raw/pdf_text

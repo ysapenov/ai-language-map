@@ -52,3 +52,4 @@ Updated: 2026-12-30 (stage 5, second pass on the pilot)
 ## Waiting on the owner
 - Edge cases (see methodology, Validation): speech-only models, dataset papers without an LM, languages in a pre-training mix.
 - Full-run scope (see Next).
+- Dec 30, 2026: arXiv cs.LG and cs.AI added (`pipeline/fetch_arxiv.py` with a category query, `pipeline/load_arxiv_extra.py`): 320,993 papers 2020–2026 not cross-listed in cs.CL; 57,526 pass the owner's pre-filter (language models / NLP terms, or a language name with language/text/speech/corpus/data); 54,043 added, the rest were already in the collection. The 843 whose dictionary hit names a non-English language were tagged from abstracts (`batches/answers/lgai_*.jsonl`), 581 in scope. Collection: 234,571 papers. Method page lists every source and what is taken from it; Limitations section added.
