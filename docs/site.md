@@ -7,7 +7,7 @@ Run locally: `python -m http.server -d site 8000`, then open http://localhost:80
 Status (Dec 30, 2026): skeleton built on draft data (dictionary pass plus the 500 pilot papers): map with tooltip and filters, a table view of the same numbers, country page with monthly chart, category breakdown and paper list (newest 200), Method and About pages. Countries that share a state language share one data file (`site/data/language/<code>.json`).
 
 ## World map
-- Heatmap of countries, red → yellow → green (owner's choice: red = fewest papers, green = most), 7 quantile bins with about the same number of countries per colour, recomputed in the browser from the current data and filters; countries with no papers are grey. Colour = number of papers about the country's state language (`dim_country.state_language`, matched through `dim_language.map_language`).
+- Heatmap of countries, red → yellow → green (owner's choice: red = fewest papers, green = most), 12 quantile steps (4 shades each of red, yellow and green) with about the same number of countries per step, recomputed in the browser from the current data and filters; countries with no papers are grey. Colour = number of papers about the country's state language (`dim_country.state_language`, matched through `dim_language.map_language`).
 - Hover tooltip for a country:
   - country name
   - state language

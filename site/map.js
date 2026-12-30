@@ -14,8 +14,12 @@ const count = c => !c ? 0 : gen.checked && few.checked ? c.filtered.gen_few
   : gen.checked ? c.filtered.gen : few.checked ? c.filtered.few : c.papers;
 
 // red -> yellow -> green (owner's choice): red = fewest papers, green = most.
-// Quantile bins: about the same number of countries per colour (owner's choice).
-const RAMP = ["#d73027", "#fc8d59", "#fee08b", "#ffffbf", "#d9ef8b", "#91cf60", "#1a9850"];
+// 12 quantile steps, 4 shades of each colour; about the same number of countries per step.
+const RAMP = [
+  "#7f0000", "#b30000", "#e34a33", "#fc8d59",   // reds, darkest = fewest
+  "#f9a825", "#fbc02d", "#fdd835", "#fff176",   // yellows
+  "#c5e1a5", "#8bc34a", "#43a047", "#1b5e20",   // greens, darkest = most
+];
 const width = 960, height = 500;
 const proj = d3.geoNaturalEarth1().fitSize([width, height], world);
 const path = d3.geoPath(proj);
@@ -41,7 +45,24 @@ function draw() {
   const vals = Object.values(summary.countries).map(count).filter(v => v > 0);
   // quantile bins over countries with papers: about the same number of countries per colour.
   // Recomputed from the data on every load and filter change.
-  const color = d3.scaleQuantile().domain(vals.length ? vals : [1]).range(RAMP);
+  // Split countries into RAMP.length groups of about equal size. Countries with the same count
+  // (all English-speaking countries, for example) stay in one group, and the remaining
+  // countries are re-split over the remaining colours, so every colour is used.
+  const groups = (() => {
+    const tally = d3.rollups(vals, v => v.length, v => v).sort((a, b) => a[0] - b[0]);
+    const out = []; let left = vals.length, cur = [], size = 0;
+    tally.forEach(([v, n], i) => {
+      cur.push(v); size += n;
+      const colorsLeft = RAMP.length - out.length;
+      const distinctLeft = tally.length - i - 1;
+      if (colorsLeft > 1 && (size >= left / colorsLeft || distinctLeft < colorsLeft)) {
+        out.push([cur[0], cur[cur.length - 1]]); left -= size; cur = []; size = 0;
+      }
+    });
+    if (cur.length) out.push([cur[0], cur[cur.length - 1]]);
+    return out;
+  })();
+  const color = v => RAMP[Math.max(0, groups.findIndex(([lo, hi]) => v >= lo && v <= hi))];
   const fill = iso => { const v = count(summary.countries[iso]); return v > 0 ? color(v) : "var(--nodata)"; };
   svg.selectAll("path.country").data(world.features, d => d.properties.iso).join(
     enter => enter.append("path").attr("class", "country").attr("d", path).attr("tabindex", 0)
@@ -57,13 +78,11 @@ function draw() {
       .on("keydown", (ev, d) => { if (ev.key === "Enter") location.href = `country.html?c=${d.properties.iso}`; })
       .call(p => p.append("title").text(d => d.properties.name))
   ).attr("fill", d => fill(d.properties.iso));
-  // legend: one swatch per bin with its range of paper counts
-  const cuts = color.quantiles();
+  // legend: one swatch per group with its range of paper counts
   const fmt = v => Math.round(v).toLocaleString("en");
-  const bins = RAMP.map((c, k) => {
-    const lo = k === 0 ? d3.min(vals) || 1 : Math.ceil(cuts[k - 1]);
-    const hi = k === RAMP.length - 1 ? d3.max(vals) || 1 : Math.ceil(cuts[k]) - 1;
-    return `<span class="sw" style="background:${c}"></span><span>${lo >= hi ? fmt(lo) : fmt(lo) + "–" + fmt(hi)}</span>`;
+  const bins = groups.map(([lo, hi], k) => {
+    const top = k < groups.length - 1 ? groups[k + 1][0] - 1 : hi;  // ranges meet, no gaps
+    return `<span class="sw" style="background:${RAMP[k]}"></span><span>${lo === top ? fmt(lo) : fmt(lo) + "–" + fmt(top)}</span>`;
   }).join("");
   document.getElementById("legend").innerHTML = `<span>Papers:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>none</span>`;
   const rows = Object.entries(summary.countries).map(([iso, c]) => ({ iso, ...c, n: count(c) }))
