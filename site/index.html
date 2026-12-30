@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Language Map: LLM research by language</title>
-<link rel="stylesheet" href="style.css?v=202612301606">
+<link rel="stylesheet" href="style.css?v=202612301610">
 </head>
 <body>
 <header id="hdr"></header>
@@ -15,6 +15,12 @@
   <div class="kpis" id="kpis"></div>
   <p class="draft" id="draft"></p>
   <p class="muted">The map shows research <em>on</em> a language, not research done <em>in</em> the country: a language spoken in several countries gives each of them the same count. Hover for details; click a country to see its papers.</p>
+  <div class="filters" role="radiogroup" aria-label="What the colour shows">
+    <span class="muted">Colour shows:</span>
+    <label><input type="radio" name="mode" id="m-raw" value="raw" checked> Number of papers</label>
+    <label><input type="radio" name="mode" id="m-norm" value="norm"> Papers per million speakers</label>
+  </div>
+  <p class="muted small" id="norm-note" hidden>Papers on the language divided by its estimated number of speakers worldwide (LinguaMeta), in millions. Small languages with a few papers can rank high.</p>
   <div class="filters">
     <label><input type="checkbox" id="f-gen"> Generative LLMs only</label>
     <label><input type="checkbox" id="f-few"> Papers with 5 languages or fewer</label>
@@ -23,9 +29,9 @@
   <div class="legend" id="legend"></div>
   <h2>Table</h2>
   <p class="muted">The same numbers as the map. Click a column header to sort.</p>
-  <table id="tbl"><thead><tr><th data-key="name" aria-sort="ascending"><button>Country</button></th><th data-key="language"><button>State language</button></th><th data-key="n"><button>Papers</button></th><th data-key="latest_month"><button>Latest month</button></th></tr></thead><tbody></tbody></table>
+  <table id="tbl"><thead><tr><th data-key="name" aria-sort="ascending"><button>Country</button></th><th data-key="language"><button>State language</button></th><th data-key="n"><button>Papers</button></th><th data-key="per_m"><button>Per million speakers</button></th><th data-key="latest_month"><button>Latest month</button></th></tr></thead><tbody></tbody></table>
 </main>
 <div class="tooltip" id="tip" role="tooltip"></div>
-<script type="module" src="map.js?v=202612301606"></script>
+<script type="module" src="map.js?v=202612301610"></script>
 </body>
 </html>

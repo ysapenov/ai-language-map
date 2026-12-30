@@ -1,5 +1,5 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301606";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301610";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world] = await Promise.all([
@@ -13,6 +13,14 @@ document.getElementById("period").textContent = `${summary.corpus.from.slice(0, 
 const gen = document.getElementById("f-gen"), few = document.getElementById("f-few");
 const count = c => !c ? 0 : gen.checked && few.checked ? c.filtered.gen_few
   : gen.checked ? c.filtered.gen : few.checked ? c.filtered.few : c.papers;
+
+const mRaw = document.getElementById("m-raw"), mNorm = document.getElementById("m-norm");
+const norm = () => mNorm.checked;
+// papers per million speakers of the state language; null when LinguaMeta has no speaker estimate
+const perM = c => c && c.speakers && count(c) > 0 ? count(c) / (c.speakers / 1e6) : null;
+const value = c => norm() ? (perM(c) ?? 0) : count(c);
+const fmtPerM = v => v == null ? "–" : v >= 100 ? Math.round(v).toLocaleString("en") : v >= 10 ? v.toFixed(0) : v >= 1 ? v.toFixed(1) : v.toPrecision(2);
+const fmtSpk = s => s >= 1e6 ? (s / 1e6).toLocaleString("en", { maximumFractionDigits: 1 }) + " million" : Math.round(s / 1e3).toLocaleString("en") + " thousand";
 
 // red -> yellow -> green (owner's choice): red = fewest papers, green = most.
 // 12 quantile steps, 4 shades of each colour; about the same number of countries per step.
@@ -37,13 +45,14 @@ function tooltipHtml(iso, name) {
   return `<h3>${escapeHtml(c.name)}</h3>
     <div class="muted">State language: ${escapeHtml(c.language)}</div>
     <div class="big">${n.toLocaleString("en")} papers</div>
+    <div class="muted">${c.speakers ? `${fmtPerM(perM(c))} per million speakers (${fmtSpk(c.speakers)} speakers)` : "No speaker estimate"}</div>
     <div class="muted" style="margin-bottom:6px">Latest month: ${monthLabel(c.latest_month)}</div>
     ${cats}
     <div class="muted" style="margin-top:4px;font-size:11px">Categories for ${c.categorised} tagged papers so far</div>`;
 }
 
 function draw() {
-  const vals = Object.values(summary.countries).map(count).filter(v => v > 0);
+  const vals = Object.values(summary.countries).map(value).filter(v => v > 0);
   // quantile bins over countries with papers: about the same number of countries per colour.
   // Recomputed from the data on every load and filter change.
   // Split countries into RAMP.length groups of about equal size. Countries with the same count
@@ -64,7 +73,7 @@ function draw() {
     return out;
   })();
   const color = v => RAMP[Math.max(0, groups.findIndex(([lo, hi]) => v >= lo && v <= hi))];
-  const fill = iso => { const v = count(summary.countries[iso]); return v > 0 ? color(v) : "var(--nodata)"; };
+  const fill = iso => { const v = value(summary.countries[iso]); return v > 0 ? color(v) : "var(--nodata)"; };
   svg.selectAll("path.country").data(world.features, d => d.properties.iso).join(
     enter => enter.append("path").attr("class", "country").attr("d", path).attr("tabindex", 0)
       .on("mousemove", (ev, d) => {
@@ -80,12 +89,14 @@ function draw() {
       .call(p => p.append("title").text(d => d.properties.name))
   ).attr("fill", d => fill(d.properties.iso));
   // legend: one swatch per group with its range of paper counts
-  const fmt = v => Math.round(v).toLocaleString("en");
+  const fmt = norm() ? fmtPerM : v => Math.round(v).toLocaleString("en");
   const bins = groups.map(([lo, hi], k) => {
-    const top = k < groups.length - 1 ? groups[k + 1][0] - 1 : hi;  // ranges meet, no gaps
-    return `<span class="sw" style="background:${RAMP[k]}"></span><span>${lo === top ? fmt(lo) : fmt(lo) + "–" + fmt(top)}</span>`;
+    // ranges meet, no gaps: whole numbers end one below the next group, rates end where it starts
+    const top = k < groups.length - 1 ? (norm() ? groups[k + 1][0] : groups[k + 1][0] - 1) : hi;
+    return `<span class="sw" style="background:${RAMP[k]}"></span><span>${fmt(lo) === fmt(top) ? fmt(lo) : fmt(lo) + "–" + fmt(top)}</span>`;
   }).join("");
-  document.getElementById("legend").innerHTML = `<span>Number of papers:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>none</span>`;
+  document.getElementById("legend").innerHTML = `<span>${norm() ? "Papers per million speakers" : "Number of papers"}:</span>${bins}<span class="sw" style="background:var(--nodata)"></span><span>${norm() ? "none or no speaker estimate" : "none"}</span>`;
+  document.getElementById("norm-note").hidden = !norm();
   drawTable();
   drawKpis();
 }
@@ -115,10 +126,12 @@ function drawKpis() {
 // country table: alphabetical by default, every column sortable (click again to reverse)
 let sortKey = "name", sortDir = 1;
 function drawTable() {
-  const rows = Object.entries(summary.countries).map(([iso, c]) => ({ iso, ...c, n: count(c) }))
+  const rows = Object.entries(summary.countries).map(([iso, c]) => ({ iso, ...c, n: count(c), per_m: perM(c) }))
     .filter(r => r.n > 0);
   const cmp = (a, b) => {
     const x = a[sortKey] ?? "", y = b[sortKey] ?? "";
+    if (x === "" && y !== "") return 1;   // missing values last, whichever direction
+    if (y === "" && x !== "") return -1;
     const d = typeof x === "number" && typeof y === "number" ? x - y : String(x).localeCompare(String(y));
     return d * sortDir || a.name.localeCompare(b.name);
   };
@@ -129,13 +142,15 @@ function drawTable() {
     th.querySelector("button").dataset.arrow = on ? (sortDir > 0 ? " ▲" : " ▼") : "";
   });
   document.querySelector("#tbl tbody").innerHTML = rows.map(r =>
-    `<tr><td><a href="country.html?c=${r.iso}">${escapeHtml(r.name)}</a></td><td>${escapeHtml(r.language)}</td><td>${r.n.toLocaleString("en")}</td><td>${monthLabel(r.latest_month)}</td></tr>`).join("");
+    `<tr><td><a href="country.html?c=${r.iso}">${escapeHtml(r.name)}</a></td><td>${escapeHtml(r.language)}</td><td>${r.n.toLocaleString("en")}</td><td>${fmtPerM(r.per_m)}</td><td>${monthLabel(r.latest_month)}</td></tr>`).join("");
 }
 document.querySelectorAll("#tbl th").forEach(th => th.querySelector("button").addEventListener("click", () => {
   const k = th.dataset.key;
-  if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = k === "n" || k === "latest_month" ? -1 : 1; }
+  if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = k === "n" || k === "per_m" || k === "latest_month" ? -1 : 1; }
   drawTable();
 }));
 gen.addEventListener("change", draw);
 few.addEventListener("change", draw);
+mRaw.addEventListener("change", draw);
+mNorm.addEventListener("change", draw);
 draw();

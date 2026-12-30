@@ -91,6 +91,7 @@
    "language": "Amharic",
    "language_code": "am",
    "papers": 154,
+   "speakers": 36000000,
    "categories": {
     "pretraining_adaptation": 14,
     "task_finetuning": 74,
@@ -112,6 +113,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -133,6 +135,7 @@
    "language": "Azerbaijani",
    "language_code": "az",
    "papers": 38,
+   "speakers": 29230000,
    "categories": {
     "pretraining_adaptation": 5,
     "task_finetuning": 11,
@@ -154,6 +157,7 @@
    "language": "Belarusian",
    "language_code": "be",
    "papers": 29,
+   "speakers": 9500000,
    "categories": {
     "pretraining_adaptation": 2,
     "task_finetuning": 14,
@@ -175,6 +179,7 @@
    "language": "Bulgarian",
    "language_code": "bg",
    "papers": 166,
+   "speakers": 7000000,
    "categories": {
     "pretraining_adaptation": 19,
     "task_finetuning": 76,
@@ -196,6 +201,7 @@
    "language": "Bislama",
    "language_code": "bi",
    "papers": 1,
+   "speakers": 270000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -217,6 +223,7 @@
    "language": "Balanta-Kentohe",
    "language_code": "ble",
    "papers": 0,
+   "speakers": 450000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -238,6 +245,7 @@
    "language": "Bambara",
    "language_code": "bm",
    "papers": 28,
+   "speakers": 9000000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 16,
@@ -259,6 +267,7 @@
    "language": "Bengali",
    "language_code": "bn",
    "papers": 556,
+   "speakers": 266000000,
    "categories": {
     "pretraining_adaptation": 44,
     "task_finetuning": 247,
@@ -280,6 +289,7 @@
    "language": "Catalan",
    "language_code": "ca",
    "papers": 130,
+   "speakers": 8539000,
    "categories": {
     "pretraining_adaptation": 11,
     "task_finetuning": 40,
@@ -301,6 +311,7 @@
    "language": "Chamorro",
    "language_code": "ch",
    "papers": 0,
+   "speakers": 37000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -322,6 +333,7 @@
    "language": "Sãotomense",
    "language_code": "cri",
    "papers": 1,
+   "speakers": 70000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -343,6 +355,7 @@
    "language": "Seselwa Creole French",
    "language_code": "crs",
    "papers": 0,
+   "speakers": 94000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -364,6 +377,7 @@
    "language": "Czech",
    "language_code": "cs",
    "papers": 290,
+   "speakers": 10000000,
    "categories": {
     "pretraining_adaptation": 28,
     "task_finetuning": 116,
@@ -385,6 +399,7 @@
    "language": "Danish",
    "language_code": "da",
    "papers": 198,
+   "speakers": 5510600,
    "categories": {
     "pretraining_adaptation": 27,
     "task_finetuning": 79,
@@ -406,6 +421,7 @@
    "language": "German",
    "language_code": "de",
    "papers": 1842,
+   "speakers": 91739000,
    "categories": {
     "pretraining_adaptation": 142,
     "task_finetuning": 672,
@@ -427,6 +443,7 @@
    "language": "Dhivehi",
    "language_code": "dv",
    "papers": 4,
+   "speakers": 380000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -448,6 +465,7 @@
    "language": "Dzongkha",
    "language_code": "dz",
    "papers": 4,
+   "speakers": 370000,
    "categories": {
     "pretraining_adaptation": 2,
     "task_finetuning": 2,
@@ -469,6 +487,7 @@
    "language": "Greek",
    "language_code": "el",
    "papers": 321,
+   "speakers": 12200000,
    "categories": {
     "pretraining_adaptation": 31,
     "task_finetuning": 95,
@@ -490,6 +509,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -511,6 +531,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -532,6 +553,7 @@
    "language": "Estonian",
    "language_code": "et",
    "papers": 114,
+   "speakers": 1200000,
    "categories": {
     "pretraining_adaptation": 18,
     "task_finetuning": 48,
@@ -553,6 +575,7 @@
    "language": "Persian",
    "language_code": "fa",
    "papers": 407,
+   "speakers": 82000000,
    "categories": {
     "pretraining_adaptation": 34,
     "task_finetuning": 156,
@@ -574,6 +597,7 @@
    "language": "Finnish",
    "language_code": "fi",
    "papers": 259,
+   "speakers": 5200000,
    "categories": {
     "pretraining_adaptation": 40,
     "task_finetuning": 89,
@@ -595,6 +619,7 @@
    "language": "Filipino",
    "language_code": "fil",
    "papers": 40,
+   "speakers": 66000000,
    "categories": {
     "pretraining_adaptation": 8,
     "task_finetuning": 16,
@@ -616,6 +641,7 @@
    "language": "Fijian",
    "language_code": "fj",
    "papers": 1,
+   "speakers": 370000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -637,6 +663,7 @@
    "language": "Faroese",
    "language_code": "fo",
    "papers": 15,
+   "speakers": 49000,
    "categories": {
     "pretraining_adaptation": 2,
     "task_finetuning": 2,
@@ -658,6 +685,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -679,6 +707,7 @@
    "language": "Irish",
    "language_code": "ga",
    "papers": 96,
+   "speakers": 1100000,
    "categories": {
     "pretraining_adaptation": 12,
     "task_finetuning": 29,
@@ -700,6 +729,7 @@
    "language": "Gilbertese",
    "language_code": "gil",
    "papers": 0,
+   "speakers": 67000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -721,6 +751,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -742,6 +773,7 @@
    "language": "German",
    "language_code": "de",
    "papers": 1842,
+   "speakers": 91739000,
    "categories": {
     "pretraining_adaptation": 142,
     "task_finetuning": 672,
@@ -763,6 +795,7 @@
    "language": "Greek",
    "language_code": "el",
    "papers": 321,
+   "speakers": 12200000,
    "categories": {
     "pretraining_adaptation": 31,
     "task_finetuning": 95,
@@ -784,6 +817,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -805,6 +839,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -826,6 +861,7 @@
    "language": "Persian",
    "language_code": "fa",
    "papers": 407,
+   "speakers": 82000000,
    "categories": {
     "pretraining_adaptation": 34,
     "task_finetuning": 156,
@@ -847,6 +883,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -868,6 +905,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -889,6 +927,7 @@
    "language": "German",
    "language_code": "de",
    "papers": 1842,
+   "speakers": 91739000,
    "categories": {
     "pretraining_adaptation": 142,
     "task_finetuning": 672,
@@ -910,6 +949,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -931,6 +971,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -952,6 +993,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -973,6 +1015,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -994,6 +1037,7 @@
    "language": "German",
    "language_code": "de",
    "papers": 1842,
+   "speakers": 91739000,
    "categories": {
     "pretraining_adaptation": 142,
     "task_finetuning": 672,
@@ -1015,6 +1059,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1036,6 +1081,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1057,6 +1103,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1078,6 +1125,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1099,6 +1147,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1120,6 +1169,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1141,6 +1191,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1162,6 +1213,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1183,6 +1235,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1204,6 +1257,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1225,6 +1279,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1246,6 +1301,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1267,6 +1323,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1288,6 +1345,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1309,6 +1367,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1330,6 +1389,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1351,6 +1411,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1372,6 +1433,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1393,6 +1455,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1414,6 +1477,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1435,6 +1499,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1456,6 +1521,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1477,6 +1543,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1498,6 +1565,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1519,6 +1587,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1540,6 +1609,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1561,6 +1631,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1582,6 +1653,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1603,6 +1675,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1624,6 +1697,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1645,6 +1719,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1666,6 +1741,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1687,6 +1763,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1708,6 +1785,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1729,6 +1807,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1750,6 +1829,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1771,6 +1851,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1792,6 +1873,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1813,6 +1895,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1834,6 +1917,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1855,6 +1939,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1876,6 +1961,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1897,6 +1983,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -1918,6 +2005,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -1939,6 +2027,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -1960,6 +2049,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -1981,6 +2071,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2002,6 +2093,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -2023,6 +2115,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2044,6 +2137,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -2065,6 +2159,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2086,6 +2181,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -2107,6 +2203,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2128,6 +2225,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -2149,6 +2247,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2170,6 +2269,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -2191,6 +2291,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2212,6 +2313,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -2233,6 +2335,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2254,6 +2357,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -2275,6 +2379,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2296,6 +2401,7 @@
    "language": "Spanish",
    "language_code": "es",
    "papers": 1556,
+   "speakers": 468360000,
    "categories": {
     "pretraining_adaptation": 118,
     "task_finetuning": 628,
@@ -2317,6 +2423,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2338,6 +2445,7 @@
    "language": "Arabic",
    "language_code": "ar",
    "papers": 2083,
+   "speakers": 346277000,
    "categories": {
     "pretraining_adaptation": 170,
     "task_finetuning": 1000,
@@ -2359,6 +2467,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2380,6 +2489,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2401,6 +2511,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2422,6 +2533,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2443,6 +2555,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2464,6 +2577,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2485,6 +2599,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2506,6 +2621,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2527,6 +2643,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2548,6 +2665,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2569,6 +2687,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2590,6 +2709,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2611,6 +2731,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2632,6 +2753,7 @@
    "language": "French",
    "language_code": "fr",
    "papers": 1555,
+   "speakers": 203194940,
    "categories": {
     "pretraining_adaptation": 143,
     "task_finetuning": 528,
@@ -2653,6 +2775,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2674,6 +2797,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2695,6 +2819,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2716,6 +2841,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2737,6 +2863,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2758,6 +2885,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2779,6 +2907,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2800,6 +2929,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2821,6 +2951,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2842,6 +2973,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2863,6 +2995,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2884,6 +3017,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2905,6 +3039,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2926,6 +3061,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2947,6 +3083,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2968,6 +3105,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -2989,6 +3127,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -3010,6 +3149,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -3031,6 +3171,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -3052,6 +3193,7 @@
    "language": "English",
    "language_code": "en",
    "papers": 10106,
+   "speakers": 1267445366,
    "categories": {
     "pretraining_adaptation": 519,
     "task_finetuning": 2342,
@@ -3073,6 +3215,7 @@
    "language": "Guarani",
    "language_code": "gn",
    "papers": 34,
+   "speakers": 5852000,
    "categories": {
     "pretraining_adaptation": 4,
     "task_finetuning": 17,
@@ -3094,6 +3237,7 @@
    "language": "Manx",
    "language_code": "gv",
    "papers": 2,
+   "speakers": 1700,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -3115,6 +3259,7 @@
    "language": "Hebrew",
    "language_code": "he",
    "papers": 199,
+   "speakers": 8700000,
    "categories": {
     "pretraining_adaptation": 39,
     "task_finetuning": 72,
@@ -3136,6 +3281,7 @@
    "language": "Hindi",
    "language_code": "hi",
    "papers": 988,
+   "speakers": 544000000,
    "categories": {
     "pretraining_adaptation": 83,
     "task_finetuning": 416,
@@ -3157,6 +3303,7 @@
    "language": "Haitian Creole",
    "language_code": "ht",
    "papers": 19,
+   "speakers": 9000000,
    "categories": {
     "pretraining_adaptation": 3,
     "task_finetuning": 5,
@@ -3178,6 +3325,7 @@
    "language": "Hungarian",
    "language_code": "hu",
    "papers": 145,
+   "speakers": 11800000,
    "categories": {
     "pretraining_adaptation": 20,
     "task_finetuning": 57,
@@ -3199,6 +3347,7 @@
    "language": "Armenian",
    "language_code": "hy",
    "papers": 36,
+   "speakers": 3000000,
    "categories": {
     "pretraining_adaptation": 5,
     "task_finetuning": 14,
@@ -3220,6 +3369,7 @@
    "language": "Indonesian",
    "language_code": "id",
    "papers": 287,
+   "speakers": 171000000,
    "categories": {
     "pretraining_adaptation": 41,
     "task_finetuning": 126,
@@ -3241,6 +3391,7 @@
    "language": "Icelandic",
    "language_code": "is",
    "papers": 57,
+   "speakers": 350000,
    "categories": {
     "pretraining_adaptation": 12,
     "task_finetuning": 20,
@@ -3262,6 +3413,7 @@
    "language": "Italian",
    "language_code": "it",
    "papers": 922,
+   "speakers": 65250820,
    "categories": {
     "pretraining_adaptation": 64,
     "task_finetuning": 318,
@@ -3283,6 +3435,7 @@
    "language": "Japanese",
    "language_code": "ja",
    "papers": 1077,
+   "speakers": 119000000,
    "categories": {
     "pretraining_adaptation": 130,
     "task_finetuning": 351,
@@ -3304,6 +3457,7 @@
    "language": "Georgian",
    "language_code": "ka",
    "papers": 41,
+   "speakers": 3400000,
    "categories": {
     "pretraining_adaptation": 8,
     "task_finetuning": 18,
@@ -3325,6 +3479,7 @@
    "language": "Kabyle",
    "language_code": "kab",
    "papers": 4,
+   "speakers": 3400000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 2,
@@ -3346,6 +3501,7 @@
    "language": "Kabuverdianu",
    "language_code": "kea",
    "papers": 1,
+   "speakers": 530000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -3367,6 +3523,7 @@
    "language": "Kazakh",
    "language_code": "kk",
    "papers": 99,
+   "speakers": 13200000,
    "categories": {
     "pretraining_adaptation": 17,
     "task_finetuning": 45,
@@ -3388,6 +3545,7 @@
    "language": "Kalaallisut",
    "language_code": "kl",
    "papers": 3,
+   "speakers": 48000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -3409,6 +3567,7 @@
    "language": "Khmer",
    "language_code": "km",
    "papers": 71,
+   "speakers": 15000000,
    "categories": {
     "pretraining_adaptation": 15,
     "task_finetuning": 28,
@@ -3430,6 +3589,7 @@
    "language": "Korean",
    "language_code": "ko",
    "papers": 738,
+   "speakers": 75000000,
    "categories": {
     "pretraining_adaptation": 101,
     "task_finetuning": 256,
@@ -3451,6 +3611,7 @@
    "language": "Kyrgyz",
    "language_code": "ky",
    "papers": 36,
+   "speakers": 2900000,
    "categories": {
     "pretraining_adaptation": 6,
     "task_finetuning": 21,
@@ -3472,6 +3633,7 @@
    "language": "Luxembourgish",
    "language_code": "lb",
    "papers": 23,
+   "speakers": 420000,
    "categories": {
     "pretraining_adaptation": 3,
     "task_finetuning": 10,
@@ -3493,6 +3655,7 @@
    "language": "Lao",
    "language_code": "lo",
    "papers": 35,
+   "speakers": 5100000,
    "categories": {
     "pretraining_adaptation": 9,
     "task_finetuning": 13,
@@ -3514,6 +3677,7 @@
    "language": "Lithuanian",
    "language_code": "lt",
    "papers": 65,
+   "speakers": 2300000,
    "categories": {
     "pretraining_adaptation": 10,
     "task_finetuning": 25,
@@ -3535,6 +3699,7 @@
    "language": "Latvian",
    "language_code": "lv",
    "papers": 68,
+   "speakers": 1100000,
    "categories": {
     "pretraining_adaptation": 9,
     "task_finetuning": 25,
@@ -3556,6 +3721,7 @@
    "language": "Morisyen",
    "language_code": "mfe",
    "papers": 3,
+   "speakers": 1200000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 2,
@@ -3577,6 +3743,7 @@
    "language": "Malagasy",
    "language_code": "mg",
    "papers": 8,
+   "speakers": 24000000,
    "categories": {
     "pretraining_adaptation": 1,
     "task_finetuning": 3,
@@ -3598,6 +3765,7 @@
    "language": "Marshallese",
    "language_code": "mh",
    "papers": 0,
+   "speakers": 57000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -3619,6 +3787,7 @@
    "language": "Maori",
    "language_code": "mi",
    "papers": 3,
+   "speakers": 140000,
    "categories": {
     "pretraining_adaptation": 1,
     "task_finetuning": 2,
@@ -3640,6 +3809,7 @@
    "language": "Macedonian",
    "language_code": "mk",
    "papers": 29,
+   "speakers": 1400000,
    "categories": {
     "pretraining_adaptation": 3,
     "task_finetuning": 12,
@@ -3661,6 +3831,7 @@
    "language": "Mongolian",
    "language_code": "mn",
    "papers": 37,
+   "speakers": 6500000,
    "categories": {
     "pretraining_adaptation": 10,
     "task_finetuning": 12,
@@ -3682,6 +3853,7 @@
    "language": "Italian",
    "language_code": "it",
    "papers": 922,
+   "speakers": 65250820,
    "categories": {
     "pretraining_adaptation": 64,
     "task_finetuning": 318,
@@ -3703,6 +3875,7 @@
    "language": "Korean",
    "language_code": "ko",
    "papers": 738,
+   "speakers": 75000000,
    "categories": {
     "pretraining_adaptation": 101,
     "task_finetuning": 256,
@@ -3724,6 +3897,7 @@
    "language": "Italian",
    "language_code": "it",
    "papers": 922,
+   "speakers": 65250820,
    "categories": {
     "pretraining_adaptation": 64,
     "task_finetuning": 318,
@@ -3745,6 +3919,7 @@
    "language": "Malay",
    "language_code": "ms",
    "papers": 99,
+   "speakers": 34400000,
    "categories": {
     "pretraining_adaptation": 25,
     "task_finetuning": 48,
@@ -3766,6 +3941,7 @@
    "language": "Maltese",
    "language_code": "mt",
    "papers": 36,
+   "speakers": 460000,
    "categories": {
     "pretraining_adaptation": 7,
     "task_finetuning": 15,
@@ -3787,6 +3963,7 @@
    "language": "Myanmar (Burmese)",
    "language_code": "my",
    "papers": 46,
+   "speakers": 36000000,
    "categories": {
     "pretraining_adaptation": 12,
     "task_finetuning": 21,
@@ -3808,6 +3985,7 @@
    "language": "Nauru",
    "language_code": "na",
    "papers": 0,
+   "speakers": 6900,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -3829,6 +4007,7 @@
    "language": "Nepali",
    "language_code": "ne",
    "papers": 168,
+   "speakers": 20400000,
    "categories": {
     "pretraining_adaptation": 23,
     "task_finetuning": 80,
@@ -3850,6 +4029,7 @@
    "language": "Niuean",
    "language_code": "niu",
    "papers": 0,
+   "speakers": 1100,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -3871,6 +4051,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -3892,6 +4073,7 @@
    "language": "Norwegian",
    "language_code": "no",
    "papers": 145,
+   "speakers": 5500000,
    "categories": {
     "pretraining_adaptation": 21,
     "task_finetuning": 49,
@@ -3913,6 +4095,7 @@
    "language": "Chichewa",
    "language_code": "ny",
    "papers": 16,
+   "speakers": 13000000,
    "categories": {
     "pretraining_adaptation": 3,
     "task_finetuning": 8,
@@ -3934,6 +4117,7 @@
    "language": "Papiamento",
    "language_code": "pap",
    "papers": 3,
+   "speakers": 549000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -3955,6 +4139,7 @@
    "language": "Palauan",
    "language_code": "pau",
    "papers": 0,
+   "speakers": 16000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -3976,6 +4161,7 @@
    "language": "Pitcairn-Norfolk",
    "language_code": "pih",
    "papers": 0,
+   "speakers": 400,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -3997,6 +4183,7 @@
    "language": "Polish",
    "language_code": "pl",
    "papers": 361,
+   "speakers": 37000000,
    "categories": {
     "pretraining_adaptation": 39,
     "task_finetuning": 143,
@@ -4018,6 +4205,7 @@
    "language": "Portuguese",
    "language_code": "pt",
    "papers": 792,
+   "speakers": 225751001,
    "categories": {
     "pretraining_adaptation": 76,
     "task_finetuning": 291,
@@ -4039,6 +4227,7 @@
    "language": "Quechua",
    "language_code": "qu",
    "papers": 53,
+   "speakers": 8500000,
    "categories": {
     "pretraining_adaptation": 12,
     "task_finetuning": 21,
@@ -4060,6 +4249,7 @@
    "language": "Rarotongan",
    "language_code": "rar",
    "papers": 0,
+   "speakers": 21700,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -4081,6 +4271,7 @@
    "language": "Rundi",
    "language_code": "rn",
    "papers": 10,
+   "speakers": 7500000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 5,
@@ -4102,6 +4293,7 @@
    "language": "Romanian",
    "language_code": "ro",
    "papers": 248,
+   "speakers": 21100000,
    "categories": {
     "pretraining_adaptation": 28,
     "task_finetuning": 99,
@@ -4123,6 +4315,7 @@
    "language": "Russian",
    "language_code": "ru",
    "papers": 862,
+   "speakers": 170200000,
    "categories": {
     "pretraining_adaptation": 74,
     "task_finetuning": 323,
@@ -4144,6 +4337,7 @@
    "language": "Kinyarwanda",
    "language_code": "rw",
    "papers": 52,
+   "speakers": 9800000,
    "categories": {
     "pretraining_adaptation": 11,
     "task_finetuning": 33,
@@ -4165,6 +4359,7 @@
    "language": "Sango",
    "language_code": "sg",
    "papers": 2,
+   "speakers": 2900000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,
@@ -4186,6 +4381,7 @@
    "language": "Serbo-Croatian",
    "language_code": "sh",
    "papers": 169,
+   "speakers": 19000000,
    "categories": {
     "pretraining_adaptation": 15,
     "task_finetuning": 57,
@@ -4207,6 +4403,7 @@
    "language": "Sinhala",
    "language_code": "si",
    "papers": 100,
+   "speakers": 16000000,
    "categories": {
     "pretraining_adaptation": 14,
     "task_finetuning": 42,
@@ -4228,6 +4425,7 @@
    "language": "Slovak",
    "language_code": "sk",
    "papers": 75,
+   "speakers": 4900000,
    "categories": {
     "pretraining_adaptation": 7,
     "task_finetuning": 27,
@@ -4249,6 +4447,7 @@
    "language": "Slovenian",
    "language_code": "sl",
    "papers": 128,
+   "speakers": 1800000,
    "categories": {
     "pretraining_adaptation": 11,
     "task_finetuning": 51,
@@ -4270,6 +4469,7 @@
    "language": "Samoan",
    "language_code": "sm",
    "papers": 1,
+   "speakers": 200000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -4291,6 +4491,7 @@
    "language": "Shona",
    "language_code": "sn",
    "papers": 16,
+   "speakers": 12000000,
    "categories": {
     "pretraining_adaptation": 2,
     "task_finetuning": 8,
@@ -4312,6 +4513,7 @@
    "language": "Somali",
    "language_code": "so",
    "papers": 32,
+   "speakers": 9200000,
    "categories": {
     "pretraining_adaptation": 5,
     "task_finetuning": 13,
@@ -4333,6 +4535,7 @@
    "language": "Albanian",
    "language_code": "sq",
    "papers": 31,
+   "speakers": 7500000,
    "categories": {
     "pretraining_adaptation": 5,
     "task_finetuning": 10,
@@ -4354,6 +4557,7 @@
    "language": "Swati",
    "language_code": "ss",
    "papers": 6,
+   "speakers": 2140000,
    "categories": {
     "pretraining_adaptation": 3,
     "task_finetuning": 3,
@@ -4375,6 +4579,7 @@
    "language": "Sesotho",
    "language_code": "st",
    "papers": 20,
+   "speakers": 6400000,
    "categories": {
     "pretraining_adaptation": 2,
     "task_finetuning": 7,
@@ -4396,6 +4601,7 @@
    "language": "Swedish",
    "language_code": "sv",
    "papers": 271,
+   "speakers": 12226000,
    "categories": {
     "pretraining_adaptation": 30,
     "task_finetuning": 97,
@@ -4417,6 +4623,7 @@
    "language": "Swahili",
    "language_code": "sw",
    "papers": 206,
+   "speakers": 171000000,
    "categories": {
     "pretraining_adaptation": 27,
     "task_finetuning": 89,
@@ -4438,6 +4645,7 @@
    "language": "Tetum",
    "language_code": "tet",
    "papers": 1,
+   "speakers": 820000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -4459,6 +4667,7 @@
    "language": "Tajik",
    "language_code": "tg",
    "papers": 27,
+   "speakers": 8900000,
    "categories": {
     "pretraining_adaptation": 4,
     "task_finetuning": 13,
@@ -4480,6 +4689,7 @@
    "language": "Thai",
    "language_code": "th",
    "papers": 226,
+   "speakers": 55000000,
    "categories": {
     "pretraining_adaptation": 43,
     "task_finetuning": 95,
@@ -4501,6 +4711,7 @@
    "language": "Tigrinya",
    "language_code": "ti",
    "papers": 43,
+   "speakers": 10100000,
    "categories": {
     "pretraining_adaptation": 8,
     "task_finetuning": 17,
@@ -4522,6 +4733,7 @@
    "language": "Turkmen",
    "language_code": "tk",
    "papers": 8,
+   "speakers": 3900000,
    "categories": {
     "pretraining_adaptation": 1,
     "task_finetuning": 3,
@@ -4543,6 +4755,7 @@
    "language": "Tokelau",
    "language_code": "tkl",
    "papers": 0,
+   "speakers": 1300,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -4564,6 +4777,7 @@
    "language": "Malay",
    "language_code": "ms",
    "papers": 99,
+   "speakers": 34400000,
    "categories": {
     "pretraining_adaptation": 25,
     "task_finetuning": 48,
@@ -4585,6 +4799,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -4606,6 +4821,7 @@
    "language": "Norwegian",
    "language_code": "no",
    "papers": 145,
+   "speakers": 5500000,
    "categories": {
     "pretraining_adaptation": 21,
     "task_finetuning": 49,
@@ -4627,6 +4843,7 @@
    "language": "Portuguese",
    "language_code": "pt",
    "papers": 792,
+   "speakers": 225751001,
    "categories": {
     "pretraining_adaptation": 76,
     "task_finetuning": 291,
@@ -4648,6 +4865,7 @@
    "language": "Romanian",
    "language_code": "ro",
    "papers": 248,
+   "speakers": 21100000,
    "categories": {
     "pretraining_adaptation": 28,
     "task_finetuning": 99,
@@ -4669,6 +4887,7 @@
    "language": "Serbo-Croatian",
    "language_code": "sh",
    "papers": 169,
+   "speakers": 19000000,
    "categories": {
     "pretraining_adaptation": 15,
     "task_finetuning": 57,
@@ -4690,6 +4909,7 @@
    "language": "Swedish",
    "language_code": "sv",
    "papers": 271,
+   "speakers": 12226000,
    "categories": {
     "pretraining_adaptation": 30,
     "task_finetuning": 97,
@@ -4711,6 +4931,7 @@
    "language": "Swahili",
    "language_code": "sw",
    "papers": 206,
+   "speakers": 171000000,
    "categories": {
     "pretraining_adaptation": 27,
     "task_finetuning": 89,
@@ -4732,6 +4953,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -4753,6 +4975,7 @@
    "language": "Norwegian",
    "language_code": "no",
    "papers": 145,
+   "speakers": 5500000,
    "categories": {
     "pretraining_adaptation": 21,
     "task_finetuning": 49,
@@ -4774,6 +4997,7 @@
    "language": "Portuguese",
    "language_code": "pt",
    "papers": 792,
+   "speakers": 225751001,
    "categories": {
     "pretraining_adaptation": 76,
     "task_finetuning": 291,
@@ -4795,6 +5019,7 @@
    "language": "Serbo-Croatian",
    "language_code": "sh",
    "papers": 169,
+   "speakers": 19000000,
    "categories": {
     "pretraining_adaptation": 15,
     "task_finetuning": 57,
@@ -4816,6 +5041,7 @@
    "language": "Swahili",
    "language_code": "sw",
    "papers": 206,
+   "speakers": 171000000,
    "categories": {
     "pretraining_adaptation": 27,
     "task_finetuning": 89,
@@ -4837,6 +5063,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -4858,6 +5085,7 @@
    "language": "Serbo-Croatian",
    "language_code": "sh",
    "papers": 169,
+   "speakers": 19000000,
    "categories": {
     "pretraining_adaptation": 15,
     "task_finetuning": 57,
@@ -4879,6 +5107,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -4900,6 +5129,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -4921,6 +5151,7 @@
    "language": "Dutch",
    "language_code": "nl",
    "papers": 424,
+   "speakers": 24085200,
    "categories": {
     "pretraining_adaptation": 54,
     "task_finetuning": 172,
@@ -4942,6 +5173,7 @@
    "language": "Tswana",
    "language_code": "tn",
    "papers": 28,
+   "speakers": 6000000,
    "categories": {
     "pretraining_adaptation": 5,
     "task_finetuning": 11,
@@ -4963,6 +5195,7 @@
    "language": "Tonga",
    "language_code": "to",
    "papers": 1,
+   "speakers": 100000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -4984,6 +5217,7 @@
    "language": "Tok Pisin",
    "language_code": "tpi",
    "papers": 4,
+   "speakers": 5200000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 2,
@@ -5005,6 +5239,7 @@
    "language": "Turkish",
    "language_code": "tr",
    "papers": 496,
+   "speakers": 76290000,
    "categories": {
     "pretraining_adaptation": 67,
     "task_finetuning": 190,
@@ -5026,6 +5261,7 @@
    "language": "Tuvalu",
    "language_code": "tvl",
    "papers": 0,
+   "speakers": 9900,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -5047,6 +5283,7 @@
    "language": "Tahitian",
    "language_code": "ty",
    "papers": 2,
+   "speakers": 91000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -5068,6 +5305,7 @@
    "language": "Ukrainian",
    "language_code": "uk",
    "papers": 251,
+   "speakers": 29000000,
    "categories": {
     "pretraining_adaptation": 17,
     "task_finetuning": 89,
@@ -5089,6 +5327,7 @@
    "language": "Urdu",
    "language_code": "ur",
    "papers": 288,
+   "speakers": 288000000,
    "categories": {
     "pretraining_adaptation": 26,
     "task_finetuning": 126,
@@ -5110,6 +5349,7 @@
    "language": "Uzbek",
    "language_code": "uz",
    "papers": 53,
+   "speakers": 26000000,
    "categories": {
     "pretraining_adaptation": 4,
     "task_finetuning": 26,
@@ -5131,6 +5371,7 @@
    "language": "Vietnamese",
    "language_code": "vi",
    "papers": 443,
+   "speakers": 85000000,
    "categories": {
     "pretraining_adaptation": 58,
     "task_finetuning": 206,
@@ -5152,6 +5393,7 @@
    "language": "Makhuwa",
    "language_code": "vmw",
    "papers": 8,
+   "speakers": 3900000,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 6,
@@ -5173,6 +5415,7 @@
    "language": "Chinese",
    "language_code": "zh",
    "papers": 3609,
+   "speakers": 1288700000,
    "categories": {
     "pretraining_adaptation": 358,
     "task_finetuning": 1336,
@@ -5194,6 +5437,7 @@
    "language": "Zulu",
    "language_code": "zu",
    "papers": 44,
+   "speakers": 14000000,
    "categories": {
     "pretraining_adaptation": 6,
     "task_finetuning": 17,
@@ -5215,6 +5459,7 @@
    "language": "Chinese",
    "language_code": "zh",
    "papers": 3609,
+   "speakers": 1288700000,
    "categories": {
     "pretraining_adaptation": 358,
     "task_finetuning": 1336,
@@ -5236,6 +5481,7 @@
    "language": "Chinese",
    "language_code": "zh",
    "papers": 3609,
+   "speakers": 1288700000,
    "categories": {
     "pretraining_adaptation": 358,
     "task_finetuning": 1336,
@@ -5257,6 +5503,7 @@
    "language": "Chinese",
    "language_code": "zh",
    "papers": 3609,
+   "speakers": 1288700000,
    "categories": {
     "pretraining_adaptation": 358,
     "task_finetuning": 1336,
@@ -5278,6 +5525,7 @@
    "language": "Chinese",
    "language_code": "zh",
    "papers": 3609,
+   "speakers": 1288700000,
    "categories": {
     "pretraining_adaptation": 358,
     "task_finetuning": 1336,
@@ -5299,6 +5547,7 @@
    "language": null,
    "language_code": null,
    "papers": 0,
+   "speakers": null,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -5320,6 +5569,7 @@
    "language": null,
    "language_code": null,
    "papers": 0,
+   "speakers": null,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 0,
@@ -5341,6 +5591,7 @@
    "language": "Comorian",
    "language_code": "comorian",
    "papers": 1,
+   "speakers": null,
    "categories": {
     "pretraining_adaptation": 0,
     "task_finetuning": 1,

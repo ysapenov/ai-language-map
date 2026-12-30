@@ -76,3 +76,8 @@ Charts are by month, and every paper has a month (owner's rule). `issue_estimate
 ## Data model
 
 See the README. Fact table `fact_paper_language` at paper × language × category grain; dimensions `dim_paper`, `dim_language`, `dim_country`, `dim_category`, `dim_date` (monthly).
+
+
+## Papers per million speakers
+
+The map's second view divides a country's paper count by the estimated number of speakers of its state language worldwide (LinguaMeta `estimated_number_of_speakers`, in millions). It measures research relative to the size of the language community. Languages with very few speakers can get high values from one or two papers (Manx, for example), so the view should be read together with the raw count. Languages without a speaker estimate are shown grey in this view.

@@ -84,6 +84,8 @@ def main(ne=None):
       select pl.map_lang, p.paper_id, p.title, p.pub_date, p.date_type, p.url, p.venues, p.booktitle,
              p.source, pl.cats, pl.src, n.n
       from pl join dim_paper p using (paper_id) join nlang n using (paper_id)""").fetchall()
+    # estimated speakers per map language (LinguaMeta), for the "per million speakers" map
+    speakers = dict(con.execute("select code, speakers from dim_language where speakers is not null").fetchall())
     by_lang = collections.defaultdict(list)
     for r in rows:
         by_lang[r[0]].append(r[1:])
@@ -117,6 +119,7 @@ def main(ne=None):
         filt = lambda g, few: sum(1 for r in papers if (not g or gen.get(r[0])) and (not few or r[10] <= 5))
         summary["countries"][iso] = {
             "name": cname, "language": lname, "language_code": mlang, "papers": len(papers),
+            "speakers": speakers.get(mlang),
             "categories": {c: cats.get(c, 0) for c in CATS},
             "categorised": sum(1 for r in papers if r[9] == "claude"),
             "latest_month": max(months) if months else None,

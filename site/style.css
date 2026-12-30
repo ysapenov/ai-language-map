@@ -46,3 +46,4 @@ th button::after { content: attr(data-arrow); }
 table.small { border-collapse:collapse; font-size:13px; margin:8px 0; } table.small th, table.small td { border-bottom:1px solid var(--border); padding:4px 8px; text-align:left; }
 .hero { margin:4px 0 12px; } .hero .title { font-size:26px; margin:0 0 4px; line-height:1.2; }
 .hero .subtitle { margin:0; font-size:15px; color:var(--muted); max-width:760px; line-height:1.4; }
+p.small { font-size:12px; margin:-6px 0 8px; }
