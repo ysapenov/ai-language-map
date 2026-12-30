@@ -9,6 +9,7 @@ Usage: python pipeline/load_answers.py [batches/answers/pilot_0001.jsonl ...]
 """
 import glob, json, sys, pathlib
 import duckdb
+import pandas as pd
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 DB = ROOT / "data/raw/ai_language_map.duckdb"
@@ -49,7 +50,7 @@ def validate(ans, batch_ids, path):
 def main(paths):
     con = duckdb.connect(str(DB))
     cmap = code_map(con)
-    unknown, rows, errs, tagged = {}, [], [], set()
+    unknown, rows, errs, tagged, full_text = {}, [], [], set(), set()
     for p in paths:
         p = pathlib.Path(p)
         batch = ROOT / "batches" / p.name
@@ -63,8 +64,7 @@ def main(paths):
         batch_id = p.stem
         con.execute("delete from fact_paper_language where batch_id = ?", [batch_id])
         if batch_id.startswith("pass2"):  # a full-text label replaces the abstract label
-            con.executemany("delete from fact_paper_language where paper_id = ? and batch_id not like 'pass2%'",
-                            [[a["paper_id"]] for a in ans])
+            full_text.update(a["paper_id"] for a in ans)
         for a in ans:
             if not a.get("in_scope"):
                 continue
@@ -84,15 +84,21 @@ def main(paths):
     # every paper Claude has judged, in scope or not, so the site never falls back to the
     # keyword dictionary for it
     con.execute("create table if not exists claude_tagged (paper_id varchar primary key)")
-    con.executemany("insert or ignore into claude_tagged values (?)", [[i] for i in tagged])
+    tag_df = pd.DataFrame({"paper_id": sorted(tagged)})
+    con.execute("insert or ignore into claude_tagged select paper_id from tag_df")
     if errs:
         print("VALIDATION ERRORS:", *errs[:30], sep="\n  ")
     # papers taken out by the owner's resource rule (batches/exclusions/*.jsonl)
     excl = {json.loads(l)["paper_id"] for f in sorted((ROOT / "batches/exclusions").glob("*.jsonl"))
             for l in open(f) if l.strip()}
-    rows = [r for r in rows if r[0] not in excl]
-    con.executemany("insert or replace into fact_paper_language values (?,?,?,?,?,?)", rows)
-    con.executemany("delete from fact_paper_language where paper_id = ?", [[i] for i in excl])
+    # a full-text label replaces the abstract label; set-based deletes (row-by-row is slow in DuckDB)
+    ft_df = pd.DataFrame({"paper_id": sorted(full_text)})
+    ex_df = pd.DataFrame({"paper_id": sorted(excl)})
+    con.execute("delete from fact_paper_language where batch_id not like 'pass2%' and paper_id in (select paper_id from ft_df)")
+    rows = [r for r in rows if r[0] not in excl and (r[0] not in full_text or r[5].startswith("pass2"))]
+    rows_df = pd.DataFrame(rows, columns=["paper_id", "language", "category", "role", "label_source", "batch_id"])
+    con.execute("insert or replace into fact_paper_language select * from rows_df")
+    con.execute("delete from fact_paper_language where paper_id in (select paper_id from ex_df)")
     print(f"excluded {len(excl)} papers by owner rules")
     print(f"loaded {len(rows)} rows from {len(paths)} files")
     if unknown:

@@ -1,6 +1,6 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612302219";
-import { loadIndex, mountSlicer, tally } from "./slicer.js?v=202612302219";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612302220";
+import { loadIndex, mountSlicer, tally } from "./slicer.js?v=202612302220";
 
 document.getElementById("hdr").innerHTML = header("Map");
 const [summary, world, index] = await Promise.all([
