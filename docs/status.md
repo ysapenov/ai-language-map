@@ -11,11 +11,16 @@ Updated: 2026-12-30
   - `data/reference/country_main_language.csv`: 251 countries and territories. The owner reviewed the 48 flagged countries (8 changed, 40 kept); 13 overrides in total.
   - Star schema: `fact_paper_language` (empty), `dim_paper`, `dim_language`, `dim_country`, `dim_category` (6), `dim_date` (monthly).
 
-## Next (stage 2)
-- arXiv `cs.CL` metadata from 2020 (check that export.arxiv.org is reachable; otherwise ask the owner to allow it).
-- Match arXiv preprints to Anthology papers by title to avoid double counting.
-- Dictionary tagging over titles and abstracts; first draft counts per language.
-- Try to fill `paper_text` dates for `year_only` journal papers.
+## Stage 2 (in progress)
+- Dictionary pass over ACL titles and abstracts (`pipeline/dictionary_tag.py`): 27,642 language candidates in 16,950 papers, 333 languages. 12,991 of these papers also have a language-model or dataset keyword; 10,373 name a language other than English. Outputs: `data/processed/paper_language_candidate.parquet`, `paper_scope.parquet`, `draft_counts_by_language.csv`, `draft_counts_by_country.csv`.
+- Known limits: English is under-counted (most English-only papers never name the language); a few alternative names can still be false hits. The Claude pass will settle both.
+- arXiv: `export.arxiv.org` is blocked by the build environment's network settings (also `aclanthology.org`, `api.openalex.org`, `api.semanticscholar.org`). The owner needs to allow it for arXiv to be added.
+- Hong Kong and Macao currently map to English/Portuguese because the source lists Chinese as official only in Taiwan; to check with the owner.
+
+## Next
+- When arXiv is reachable: `cs.CL` metadata from 2020, match preprints to Anthology papers by title, dictionary pass over arXiv.
+- Try to fill `paper_text` dates for `year_only` journal papers (needs paper PDFs; aclanthology.org is blocked).
+- Stage 3: gold set of 100 papers, stratified by language resource level, drawn from `paper_language_candidate` plus papers with no candidate.
 
 - Site spec written: `docs/site.md` (hover tooltip with country, language, paper count, categories, latest month).
 

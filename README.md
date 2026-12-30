@@ -4,7 +4,7 @@ An open, regularly updated world map of language-model research by language.
 
 For every country the map shows how many research papers since 2020 study its state language with language models — training or evaluating a model on that language, or building a dataset or benchmark for it. Clicking a country lists the papers by publication date, broken down by category, with a month-by-month trend.
 
-> Status: stage 1 done — 76,993 ACL Anthology papers (2020–2026) loaded, language and country reference tables built. Language tagging has not started, so there are no counts yet.
+> Status: stage 1 done; stage 2 in progress. 76,993 ACL Anthology papers (2020–2026) are loaded and a first dictionary pass found language names in 16,950 of them. These are draft candidates, not final counts: the Claude pass (stage 4–5) decides which languages each paper actually studies. arXiv is not reachable from the build environment yet.
 
 ## Why
 
@@ -32,7 +32,7 @@ NLP research is concentrated on a handful of languages. Earlier work measured th
 | --- | --- | --- |
 | 0 ✓ | Repository skeleton, licences, plan | This README |
 | 1 ✓ | Load ACL Anthology, reference data (LinguaMeta, Glottolog), country → state language table, star schema | `dim_paper`, `dim_language`, `dim_country`, `dim_category`, `dim_date` |
-| 2 | arXiv `cs.CL`, filter, dictionary tagging | First counts per language |
+| 2 (in progress) | arXiv `cs.CL` (blocked: arXiv not reachable yet), filter, dictionary tagging (done for ACL) | `paper_language_candidate`, draft counts |
 | 3 | Gold set of 100 papers (20 checked by the owner) | `gold/` |
 | 4 | Pilot tagging of 500 papers, accuracy report | Accuracy table |
 | 5 | Tag the full corpus | `paper_language` |
