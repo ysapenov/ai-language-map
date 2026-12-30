@@ -133,28 +133,6 @@ document.querySelectorAll("#tbl th").forEach(th => th.querySelector("button").ad
   const k = th.dataset.key;
   if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = k === "n" || k === "latest_month" ? -1 : 1; }
   drawTable();
-  drawKpis();
-}
-
-function drawKpis() {
-  const key = gen.checked && few.checked ? "gen_few" : gen.checked ? "gen" : few.checked ? "few" : "all";
-  const k = summary.kpis?.[key];
-  if (!k) return;
-  const cs = Object.values(summary.countries);
-  const withP = cs.filter(c => count(c) > 0).length;
-  const fmtN = v => v.toLocaleString("en");
-  const items = [
-    [fmtN(summary.corpus.papers), "papers analysed"],
-    [fmtN(k.papers_used), "papers on the map"],
-    [fmtN(k.languages), "languages"],
-    [fmtN(withP), "countries with papers"],
-    [fmtN(cs.length - withP), "countries with none"],
-    [Math.round(k.outside_top10_share * 100) + "%", `papers on languages outside the top 10`],
-    [`${monthLabel(summary.corpus.from)} – ${monthLabel(summary.corpus.to)}`, `period · updated ${new Date(summary.generated).toLocaleDateString("en", { month: "short", day: "numeric", year: "numeric" })}`],
-  ];
-  document.getElementById("kpis").innerHTML = items.map(([v, l]) =>
-    `<div class="kpi"><div class="v">${escapeHtml(v)}</div><div class="l">${escapeHtml(l)}</div></div>`).join("");
-  document.querySelector("#kpis .kpi:nth-child(6)").title = "Top 10: " + k.top10.join(", ");
 }));
 gen.addEventListener("change", draw);
 few.addEventListener("change", draw);

@@ -72,7 +72,8 @@ def main(ne=None):
     """)
     # generative flag only exists for Claude-labelled papers
     gen = {}
-    for f in sorted((ROOT / "batches/answers").glob("pilot_*.jsonl")) + sorted((ROOT / "batches/answers").glob("pass2_*.jsonl")):
+    ans = sorted((ROOT / "batches/answers").glob("*.jsonl"))
+    for f in [a for a in ans if not a.name.startswith("pass2")] + [a for a in ans if a.name.startswith("pass2")]:
         for line in open(f):
             a = json.loads(line)
             gen[a["paper_id"]] = bool(a.get("generative_llm"))

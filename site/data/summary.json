@@ -26,20 +26,20 @@
    ]
   },
   "gen": {
-   "papers_used": 280,
-   "languages": 76,
-   "outside_top10_share": 0.204,
+   "papers_used": 7674,
+   "languages": 357,
+   "outside_top10_share": 0.419,
    "top10": [
     "English",
     "Mandarin Chinese",
+    "Arabic",
+    "German",
     "Spanish",
     "French",
-    "German",
     "Japanese",
-    "Russian",
-    "Arabic",
     "Hindi",
-    "Turkish"
+    "Korean",
+    "Italian"
    ]
   },
   "few": {
@@ -60,20 +60,20 @@
    ]
   },
   "gen_few": {
-   "papers_used": 258,
-   "languages": 41,
-   "outside_top10_share": 0.14,
+   "papers_used": 7246,
+   "languages": 245,
+   "outside_top10_share": 0.386,
    "top10": [
     "English",
     "Mandarin Chinese",
+    "Arabic",
+    "German",
     "Spanish",
     "Japanese",
-    "German",
     "French",
-    "Turkish",
-    "Hindi",
-    "Polish",
-    "Arabic"
+    "Korean",
+    "Italian",
+    "Hindi"
    ]
   }
  },
@@ -102,9 +102,9 @@
    "categorised": 138,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 62,
     "few": 78,
-    "gen_few": 0
+    "gen_few": 20
    }
   },
   "YE": {
@@ -123,9 +123,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "AZ": {
@@ -144,9 +144,9 @@
    "categorised": 30,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 20,
     "few": 18,
-    "gen_few": 0
+    "gen_few": 7
    }
   },
   "BY": {
@@ -165,9 +165,9 @@
    "categorised": 29,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 15,
     "few": 11,
-    "gen_few": 1
+    "gen_few": 6
    }
   },
   "BG": {
@@ -186,9 +186,9 @@
    "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 4,
+    "gen": 65,
     "few": 104,
-    "gen_few": 0
+    "gen_few": 34
    }
   },
   "VU": {
@@ -207,9 +207,9 @@
    "categorised": 1,
    "latest_month": "2026-10",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 1,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "GW": {
@@ -249,9 +249,9 @@
    "categorised": 25,
    "latest_month": "2026-09",
    "filtered": {
-    "gen": 0,
+    "gen": 11,
     "few": 14,
-    "gen_few": 0
+    "gen_few": 5
    }
   },
   "BD": {
@@ -270,9 +270,9 @@
    "categorised": 511,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 6,
+    "gen": 257,
     "few": 388,
-    "gen_few": 0
+    "gen_few": 174
    }
   },
   "AD": {
@@ -291,9 +291,9 @@
    "categorised": 112,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 55,
     "few": 80,
-    "gen_few": 2
+    "gen_few": 31
    }
   },
   "GU": {
@@ -375,9 +375,9 @@
    "categorised": 231,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 113,
     "few": 172,
-    "gen_few": 2
+    "gen_few": 55
    }
   },
   "DK": {
@@ -396,9 +396,9 @@
    "categorised": 180,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 70,
     "few": 145,
-    "gen_few": 0
+    "gen_few": 40
    }
   },
   "LI": {
@@ -417,9 +417,9 @@
    "categorised": 1517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 20,
+    "gen": 770,
     "few": 1448,
-    "gen_few": 7
+    "gen_few": 574
    }
   },
   "MV": {
@@ -438,7 +438,7 @@
    "categorised": 4,
    "latest_month": "2026-09",
    "filtered": {
-    "gen": 0,
+    "gen": 2,
     "few": 0,
     "gen_few": 0
    }
@@ -459,7 +459,7 @@
    "categorised": 3,
    "latest_month": "2026-11",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 0,
     "gen_few": 0
    }
@@ -480,9 +480,9 @@
    "categorised": 224,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 8,
+    "gen": 139,
     "few": 236,
-    "gen_few": 2
+    "gen_few": 89
    }
   },
   "ZM": {
@@ -501,9 +501,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "VE": {
@@ -522,9 +522,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "EE": {
@@ -543,9 +543,9 @@
    "categorised": 97,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 51,
     "few": 59,
-    "gen_few": 0
+    "gen_few": 23
    }
   },
   "IR": {
@@ -564,9 +564,9 @@
    "categorised": 361,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 163,
     "few": 335,
-    "gen_few": 2
+    "gen_few": 133
    }
   },
   "FI": {
@@ -585,9 +585,9 @@
    "categorised": 226,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 4,
+    "gen": 107,
     "few": 157,
-    "gen_few": 1
+    "gen_few": 55
    }
   },
   "PH": {
@@ -606,9 +606,9 @@
    "categorised": 33,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 20,
     "few": 28,
-    "gen_few": 0
+    "gen_few": 13
    }
   },
   "FJ": {
@@ -627,7 +627,7 @@
    "categorised": 1,
    "latest_month": "2025-07",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 0,
     "gen_few": 0
    }
@@ -648,9 +648,9 @@
    "categorised": 15,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 8,
     "few": 9,
-    "gen_few": 0
+    "gen_few": 4
    }
   },
   "YT": {
@@ -669,9 +669,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "IE": {
@@ -690,9 +690,9 @@
    "categorised": 79,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 37,
     "few": 74,
-    "gen_few": 0
+    "gen_few": 23
    }
   },
   "KI": {
@@ -732,9 +732,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "DE": {
@@ -753,9 +753,9 @@
    "categorised": 1517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 20,
+    "gen": 770,
     "few": 1448,
-    "gen_few": 7
+    "gen_few": 574
    }
   },
   "CY": {
@@ -774,9 +774,9 @@
    "categorised": 224,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 8,
+    "gen": 139,
     "few": 236,
-    "gen_few": 2
+    "gen_few": 89
    }
   },
   "VI": {
@@ -795,9 +795,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "UY": {
@@ -816,9 +816,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "AF": {
@@ -837,9 +837,9 @@
    "categorised": 361,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 163,
     "few": 335,
-    "gen_few": 2
+    "gen_few": 133
    }
   },
   "WF": {
@@ -858,9 +858,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "SY": {
@@ -879,9 +879,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "CH": {
@@ -900,9 +900,9 @@
    "categorised": 1517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 20,
+    "gen": 770,
     "few": 1448,
-    "gen_few": 7
+    "gen_few": 574
    }
   },
   "VG": {
@@ -921,9 +921,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "SV": {
@@ -942,9 +942,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "TG": {
@@ -963,9 +963,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "SD": {
@@ -984,9 +984,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "AT": {
@@ -1005,9 +1005,9 @@
    "categorised": 1517,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 20,
+    "gen": 770,
     "few": 1448,
-    "gen_few": 7
+    "gen_few": 574
    }
   },
   "VC": {
@@ -1026,9 +1026,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "PR": {
@@ -1047,9 +1047,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "TF": {
@@ -1068,9 +1068,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "SA": {
@@ -1089,9 +1089,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "US": {
@@ -1110,9 +1110,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "PE": {
@@ -1131,9 +1131,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "TD": {
@@ -1152,9 +1152,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "QA": {
@@ -1173,9 +1173,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "UM": {
@@ -1194,9 +1194,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "PA": {
@@ -1215,9 +1215,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "SN": {
@@ -1236,9 +1236,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "PS": {
@@ -1257,9 +1257,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "TT": {
@@ -1278,9 +1278,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "NI": {
@@ -1299,9 +1299,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "RE": {
@@ -1320,9 +1320,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "OM": {
@@ -1341,9 +1341,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "TC": {
@@ -1362,9 +1362,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "MX": {
@@ -1383,9 +1383,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "PM": {
@@ -1404,9 +1404,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "MR": {
@@ -1425,9 +1425,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "SS": {
@@ -1446,9 +1446,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "HN": {
@@ -1467,9 +1467,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "NE": {
@@ -1488,9 +1488,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "MA": {
@@ -1509,9 +1509,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "SL": {
@@ -1530,9 +1530,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GT": {
@@ -1551,9 +1551,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "NC": {
@@ -1572,9 +1572,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "LY": {
@@ -1593,9 +1593,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "SH": {
@@ -1614,9 +1614,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GQ": {
@@ -1635,9 +1635,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "MQ": {
@@ -1656,9 +1656,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "LB": {
@@ -1677,9 +1677,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "SB": {
@@ -1698,9 +1698,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "ES": {
@@ -1719,9 +1719,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "MF": {
@@ -1740,9 +1740,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "KW": {
@@ -1761,9 +1761,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "PN": {
@@ -1782,9 +1782,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "EC": {
@@ -1803,9 +1803,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "MC": {
@@ -1824,9 +1824,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "JO": {
@@ -1845,9 +1845,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "NG": {
@@ -1866,9 +1866,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "DO": {
@@ -1887,9 +1887,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "GP": {
@@ -1908,9 +1908,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "IQ": {
@@ -1929,9 +1929,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "NA": {
@@ -1950,9 +1950,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CU": {
@@ -1971,9 +1971,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "GN": {
@@ -1992,9 +1992,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "EH": {
@@ -2013,9 +2013,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "MS": {
@@ -2034,9 +2034,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CR": {
@@ -2055,9 +2055,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "GF": {
@@ -2076,9 +2076,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "EG": {
@@ -2097,9 +2097,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "MP": {
@@ -2118,9 +2118,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CO": {
@@ -2139,9 +2139,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "GA": {
@@ -2160,9 +2160,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "DJ": {
@@ -2181,9 +2181,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "LR": {
@@ -2202,9 +2202,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CL": {
@@ -2223,9 +2223,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "FR": {
@@ -2244,9 +2244,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "BH": {
@@ -2265,9 +2265,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "LC": {
@@ -2286,9 +2286,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "AR": {
@@ -2307,9 +2307,9 @@
    "categorised": 1355,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 25,
+    "gen": 702,
     "few": 1094,
-    "gen_few": 10
+    "gen_few": 474
    }
   },
   "CM": {
@@ -2328,9 +2328,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "AE": {
@@ -2349,9 +2349,9 @@
    "categorised": 1885,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 926,
     "few": 1769,
-    "gen_few": 4
+    "gen_few": 744
    }
   },
   "KY": {
@@ -2370,9 +2370,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CI": {
@@ -2391,9 +2391,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "KN": {
@@ -2412,9 +2412,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CG": {
@@ -2433,9 +2433,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "JM": {
@@ -2454,9 +2454,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CD": {
@@ -2475,9 +2475,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "JE": {
@@ -2496,9 +2496,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CA": {
@@ -2517,9 +2517,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "IO": {
@@ -2538,9 +2538,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BL": {
@@ -2559,9 +2559,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "HM": {
@@ -2580,9 +2580,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BJ": {
@@ -2601,9 +2601,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "GY": {
@@ -2622,9 +2622,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BF": {
@@ -2643,9 +2643,9 @@
    "categorised": 1293,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 22,
+    "gen": 624,
     "few": 1145,
-    "gen_few": 6
+    "gen_few": 408
    }
   },
   "GS": {
@@ -2664,9 +2664,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GM": {
@@ -2685,9 +2685,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GI": {
@@ -2706,9 +2706,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GH": {
@@ -2727,9 +2727,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GG": {
@@ -2748,9 +2748,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GD": {
@@ -2769,9 +2769,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "GB": {
@@ -2790,9 +2790,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "FM": {
@@ -2811,9 +2811,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "FK": {
@@ -2832,9 +2832,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "DM": {
@@ -2853,9 +2853,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CX": {
@@ -2874,9 +2874,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "CC": {
@@ -2895,9 +2895,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BZ": {
@@ -2916,9 +2916,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BS": {
@@ -2937,9 +2937,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BM": {
@@ -2958,9 +2958,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "BB": {
@@ -2979,9 +2979,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "AU": {
@@ -3000,9 +3000,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "AS": {
@@ -3021,9 +3021,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "AI": {
@@ -3042,9 +3042,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "AG": {
@@ -3063,9 +3063,9 @@
    "categorised": 5042,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 241,
+    "gen": 3119,
     "few": 9240,
-    "gen_few": 219
+    "gen_few": 2739
    }
   },
   "PY": {
@@ -3084,9 +3084,9 @@
    "categorised": 32,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 20,
     "few": 20,
-    "gen_few": 0
+    "gen_few": 10
    }
   },
   "IM": {
@@ -3105,7 +3105,7 @@
    "categorised": 2,
    "latest_month": "2026-07",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 1,
     "gen_few": 0
    }
@@ -3126,9 +3126,9 @@
    "categorised": 169,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 66,
     "few": 143,
-    "gen_few": 0
+    "gen_few": 38
    }
   },
   "IN": {
@@ -3147,9 +3147,9 @@
    "categorised": 861,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 14,
+    "gen": 461,
     "few": 655,
-    "gen_few": 5
+    "gen_few": 290
    }
   },
   "HT": {
@@ -3168,9 +3168,9 @@
    "categorised": 17,
    "latest_month": "2026-11",
    "filtered": {
-    "gen": 1,
+    "gen": 11,
     "few": 8,
-    "gen_few": 0
+    "gen_few": 3
    }
   },
   "HU": {
@@ -3189,9 +3189,9 @@
    "categorised": 120,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 60,
     "few": 83,
-    "gen_few": 0
+    "gen_few": 30
    }
   },
   "AM": {
@@ -3210,9 +3210,9 @@
    "categorised": 28,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 13,
     "few": 21,
-    "gen_few": 0
+    "gen_few": 6
    }
   },
   "ID": {
@@ -3231,9 +3231,9 @@
    "categorised": 253,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 4,
+    "gen": 147,
     "few": 166,
-    "gen_few": 2
+    "gen_few": 80
    }
   },
   "IS": {
@@ -3252,9 +3252,9 @@
    "categorised": 56,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 21,
     "few": 36,
-    "gen_few": 0
+    "gen_few": 11
    }
   },
   "VA": {
@@ -3273,9 +3273,9 @@
    "categorised": 761,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 11,
+    "gen": 422,
     "few": 675,
-    "gen_few": 1
+    "gen_few": 302
    }
   },
   "JP": {
@@ -3294,9 +3294,9 @@
    "categorised": 918,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 18,
+    "gen": 589,
     "few": 860,
-    "gen_few": 8
+    "gen_few": 455
    }
   },
   "GE": {
@@ -3315,9 +3315,9 @@
    "categorised": 34,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 17,
     "few": 14,
-    "gen_few": 0
+    "gen_few": 6
    }
   },
   "DZ": {
@@ -3336,7 +3336,7 @@
    "categorised": 3,
    "latest_month": "2026-09",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 2,
     "gen_few": 0
    }
@@ -3378,9 +3378,9 @@
    "categorised": 84,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 50,
     "few": 51,
-    "gen_few": 0
+    "gen_few": 24
    }
   },
   "GL": {
@@ -3420,9 +3420,9 @@
    "categorised": 59,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 34,
     "few": 32,
-    "gen_few": 0
+    "gen_few": 16
    }
   },
   "KR": {
@@ -3441,9 +3441,9 @@
    "categorised": 674,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 10,
+    "gen": 460,
     "few": 569,
-    "gen_few": 2
+    "gen_few": 353
    }
   },
   "KG": {
@@ -3462,9 +3462,9 @@
    "categorised": 33,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 14,
     "few": 17,
-    "gen_few": 0
+    "gen_few": 5
    }
   },
   "LU": {
@@ -3483,9 +3483,9 @@
    "categorised": 22,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 14,
     "few": 19,
-    "gen_few": 0
+    "gen_few": 11
    }
   },
   "LA": {
@@ -3504,9 +3504,9 @@
    "categorised": 31,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 20,
     "few": 9,
-    "gen_few": 0
+    "gen_few": 4
    }
   },
   "LT": {
@@ -3525,9 +3525,9 @@
    "categorised": 58,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 39,
     "few": 23,
-    "gen_few": 0
+    "gen_few": 14
    }
   },
   "LV": {
@@ -3546,9 +3546,9 @@
    "categorised": 61,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 29,
     "few": 33,
-    "gen_few": 0
+    "gen_few": 7
    }
   },
   "MU": {
@@ -3588,9 +3588,9 @@
    "categorised": 7,
    "latest_month": "2026-07",
    "filtered": {
-    "gen": 0,
+    "gen": 6,
     "few": 1,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "MH": {
@@ -3630,9 +3630,9 @@
    "categorised": 3,
    "latest_month": "2026-01",
    "filtered": {
-    "gen": 1,
+    "gen": 2,
     "few": 2,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "MK": {
@@ -3651,9 +3651,9 @@
    "categorised": 25,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 9,
     "few": 18,
-    "gen_few": 0
+    "gen_few": 5
    }
   },
   "MN": {
@@ -3672,9 +3672,9 @@
    "categorised": 28,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 16,
     "few": 22,
-    "gen_few": 0
+    "gen_few": 10
    }
   },
   "SM": {
@@ -3693,9 +3693,9 @@
    "categorised": 761,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 11,
+    "gen": 422,
     "few": 675,
-    "gen_few": 1
+    "gen_few": 302
    }
   },
   "KP": {
@@ -3714,9 +3714,9 @@
    "categorised": 674,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 10,
+    "gen": 460,
     "few": 569,
-    "gen_few": 2
+    "gen_few": 353
    }
   },
   "IT": {
@@ -3735,9 +3735,9 @@
    "categorised": 761,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 11,
+    "gen": 422,
     "few": 675,
-    "gen_few": 1
+    "gen_few": 302
    }
   },
   "MY": {
@@ -3756,9 +3756,9 @@
    "categorised": 88,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 63,
     "few": 47,
-    "gen_few": 0
+    "gen_few": 29
    }
   },
   "MT": {
@@ -3777,9 +3777,9 @@
    "categorised": 36,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 19,
     "few": 16,
-    "gen_few": 0
+    "gen_few": 5
    }
   },
   "MM": {
@@ -3798,9 +3798,9 @@
    "categorised": 41,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 23,
     "few": 3,
-    "gen_few": 0
+    "gen_few": 3
    }
   },
   "NR": {
@@ -3840,9 +3840,9 @@
    "categorised": 149,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 67,
     "few": 116,
-    "gen_few": 2
+    "gen_few": 50
    }
   },
   "NU": {
@@ -3882,9 +3882,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "SJ": {
@@ -3903,9 +3903,9 @@
    "categorised": 132,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 48,
     "few": 104,
-    "gen_few": 1
+    "gen_few": 32
    }
   },
   "MW": {
@@ -3924,9 +3924,9 @@
    "categorised": 14,
    "latest_month": "2026-10",
    "filtered": {
-    "gen": 1,
+    "gen": 8,
     "few": 6,
-    "gen_few": 0
+    "gen_few": 3
    }
   },
   "AN": {
@@ -3945,9 +3945,9 @@
    "categorised": 2,
    "latest_month": "2026-11",
    "filtered": {
-    "gen": 0,
+    "gen": 2,
     "few": 1,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "PW": {
@@ -4008,9 +4008,9 @@
    "categorised": 326,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 10,
+    "gen": 166,
     "few": 236,
-    "gen_few": 4
+    "gen_few": 107
    }
   },
   "PT": {
@@ -4029,9 +4029,9 @@
    "categorised": 682,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 10,
+    "gen": 380,
     "few": 582,
-    "gen_few": 2
+    "gen_few": 275
    }
   },
   "BO": {
@@ -4050,9 +4050,9 @@
    "categorised": 49,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 21,
     "few": 34,
-    "gen_few": 0
+    "gen_few": 7
    }
   },
   "CK": {
@@ -4092,9 +4092,9 @@
    "categorised": 10,
    "latest_month": "2026-07",
    "filtered": {
-    "gen": 0,
+    "gen": 4,
     "few": 3,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "RO": {
@@ -4113,9 +4113,9 @@
    "categorised": 216,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 101,
     "few": 172,
-    "gen_few": 1
+    "gen_few": 66
    }
   },
   "RU": {
@@ -4134,9 +4134,9 @@
    "categorised": 728,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 15,
+    "gen": 391,
     "few": 552,
-    "gen_few": 4
+    "gen_few": 233
    }
   },
   "RW": {
@@ -4155,9 +4155,9 @@
    "categorised": 50,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 20,
     "few": 18,
-    "gen_few": 1
+    "gen_few": 4
    }
   },
   "CF": {
@@ -4176,7 +4176,7 @@
    "categorised": 2,
    "latest_month": "2024-11",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 0,
     "gen_few": 0
    }
@@ -4197,9 +4197,9 @@
    "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 62,
     "few": 108,
-    "gen_few": 0
+    "gen_few": 31
    }
   },
   "LK": {
@@ -4218,9 +4218,9 @@
    "categorised": 86,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 44,
     "few": 77,
-    "gen_few": 0
+    "gen_few": 34
    }
   },
   "SK": {
@@ -4239,9 +4239,9 @@
    "categorised": 69,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 37,
     "few": 36,
-    "gen_few": 1
+    "gen_few": 19
    }
   },
   "SI": {
@@ -4260,9 +4260,9 @@
    "categorised": 112,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 50,
     "few": 85,
-    "gen_few": 0
+    "gen_few": 29
    }
   },
   "WS": {
@@ -4281,7 +4281,7 @@
    "categorised": 1,
    "latest_month": "2025-07",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 0,
     "gen_few": 0
    }
@@ -4302,9 +4302,9 @@
    "categorised": 14,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 11,
     "few": 3,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "SO": {
@@ -4323,9 +4323,9 @@
    "categorised": 28,
    "latest_month": "2026-11",
    "filtered": {
-    "gen": 0,
+    "gen": 15,
     "few": 13,
-    "gen_few": 0
+    "gen_few": 5
    }
   },
   "AL": {
@@ -4344,9 +4344,9 @@
    "categorised": 27,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 1,
+    "gen": 12,
     "few": 14,
-    "gen_few": 0
+    "gen_few": 3
    }
   },
   "SZ": {
@@ -4365,9 +4365,9 @@
    "categorised": 5,
    "latest_month": "2026-05",
    "filtered": {
-    "gen": 0,
+    "gen": 3,
     "few": 2,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "LS": {
@@ -4386,9 +4386,9 @@
    "categorised": 16,
    "latest_month": "2026-07",
    "filtered": {
-    "gen": 0,
+    "gen": 12,
     "few": 7,
-    "gen_few": 0
+    "gen_few": 2
    }
   },
   "SE": {
@@ -4407,9 +4407,9 @@
    "categorised": 233,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 97,
     "few": 179,
-    "gen_few": 0
+    "gen_few": 54
    }
   },
   "UG": {
@@ -4428,9 +4428,9 @@
    "categorised": 192,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 114,
     "few": 90,
-    "gen_few": 0
+    "gen_few": 47
    }
   },
   "TL": {
@@ -4470,9 +4470,9 @@
    "categorised": 26,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 12,
     "few": 19,
-    "gen_few": 0
+    "gen_few": 9
    }
   },
   "TH": {
@@ -4491,9 +4491,9 @@
    "categorised": 200,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 150,
     "few": 121,
-    "gen_few": 0
+    "gen_few": 80
    }
   },
   "ER": {
@@ -4512,9 +4512,9 @@
    "categorised": 36,
    "latest_month": "2026-10",
    "filtered": {
-    "gen": 0,
+    "gen": 12,
     "few": 29,
-    "gen_few": 0
+    "gen_few": 6
    }
   },
   "TM": {
@@ -4533,9 +4533,9 @@
    "categorised": 7,
    "latest_month": "2026-10",
    "filtered": {
-    "gen": 0,
+    "gen": 6,
     "few": 2,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "TK": {
@@ -4575,9 +4575,9 @@
    "categorised": 88,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 63,
     "few": 47,
-    "gen_few": 0
+    "gen_few": 29
    }
   },
   "SR": {
@@ -4596,9 +4596,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "NO": {
@@ -4617,9 +4617,9 @@
    "categorised": 132,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 48,
     "few": 104,
-    "gen_few": 1
+    "gen_few": 32
    }
   },
   "BR": {
@@ -4638,9 +4638,9 @@
    "categorised": 682,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 10,
+    "gen": 380,
     "few": 582,
-    "gen_few": 2
+    "gen_few": 275
    }
   },
   "MD": {
@@ -4659,9 +4659,9 @@
    "categorised": 216,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 101,
     "few": 172,
-    "gen_few": 1
+    "gen_few": 66
    }
   },
   "ME": {
@@ -4680,9 +4680,9 @@
    "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 62,
     "few": 108,
-    "gen_few": 0
+    "gen_few": 31
    }
   },
   "AX": {
@@ -4701,9 +4701,9 @@
    "categorised": 233,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 97,
     "few": 179,
-    "gen_few": 0
+    "gen_few": 54
    }
   },
   "TZ": {
@@ -4722,9 +4722,9 @@
    "categorised": 192,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 114,
     "few": 90,
-    "gen_few": 0
+    "gen_few": 47
    }
   },
   "NL": {
@@ -4743,9 +4743,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "BV": {
@@ -4764,9 +4764,9 @@
    "categorised": 132,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 2,
+    "gen": 48,
     "few": 104,
-    "gen_few": 1
+    "gen_few": 32
    }
   },
   "AO": {
@@ -4785,9 +4785,9 @@
    "categorised": 682,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 10,
+    "gen": 380,
     "few": 582,
-    "gen_few": 2
+    "gen_few": 275
    }
   },
   "HR": {
@@ -4806,9 +4806,9 @@
    "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 62,
     "few": 108,
-    "gen_few": 0
+    "gen_few": 31
    }
   },
   "KE": {
@@ -4827,9 +4827,9 @@
    "categorised": 192,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 114,
     "few": 90,
-    "gen_few": 0
+    "gen_few": 47
    }
   },
   "CW": {
@@ -4848,9 +4848,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "BA": {
@@ -4869,9 +4869,9 @@
    "categorised": 144,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 62,
     "few": 108,
-    "gen_few": 0
+    "gen_few": 31
    }
   },
   "BQ": {
@@ -4890,9 +4890,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "BE": {
@@ -4911,9 +4911,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "AW": {
@@ -4932,9 +4932,9 @@
    "categorised": 370,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 5,
+    "gen": 152,
     "few": 312,
-    "gen_few": 2
+    "gen_few": 103
    }
   },
   "BW": {
@@ -4953,9 +4953,9 @@
    "categorised": 24,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 12,
     "few": 16,
-    "gen_few": 0
+    "gen_few": 3
    }
   },
   "TO": {
@@ -4974,7 +4974,7 @@
    "categorised": 1,
    "latest_month": "2025-07",
    "filtered": {
-    "gen": 0,
+    "gen": 1,
     "few": 0,
     "gen_few": 0
    }
@@ -4995,9 +4995,9 @@
    "categorised": 4,
    "latest_month": "2026-11",
    "filtered": {
-    "gen": 0,
+    "gen": 4,
     "few": 1,
-    "gen_few": 0
+    "gen_few": 1
    }
   },
   "TR": {
@@ -5016,9 +5016,9 @@
    "categorised": 423,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 11,
+    "gen": 217,
     "few": 354,
-    "gen_few": 5
+    "gen_few": 148
    }
   },
   "TV": {
@@ -5058,7 +5058,7 @@
    "categorised": 2,
    "latest_month": "2026-09",
    "filtered": {
-    "gen": 0,
+    "gen": 2,
     "few": 0,
     "gen_few": 0
    }
@@ -5079,9 +5079,9 @@
    "categorised": 226,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 3,
+    "gen": 152,
     "few": 165,
-    "gen_few": 1
+    "gen_few": 99
    }
   },
   "PK": {
@@ -5100,9 +5100,9 @@
    "categorised": 260,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 4,
+    "gen": 121,
     "few": 192,
-    "gen_few": 1
+    "gen_few": 79
    }
   },
   "UZ": {
@@ -5121,9 +5121,9 @@
    "categorised": 40,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 0,
+    "gen": 17,
     "few": 31,
-    "gen_few": 0
+    "gen_few": 7
    }
   },
   "VN": {
@@ -5142,9 +5142,9 @@
    "categorised": 378,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 6,
+    "gen": 201,
     "few": 340,
-    "gen_few": 1
+    "gen_few": 134
    }
   },
   "MZ": {
@@ -5163,9 +5163,9 @@
    "categorised": 8,
    "latest_month": "2025-11",
    "filtered": {
-    "gen": 0,
+    "gen": 5,
     "few": 6,
-    "gen_few": 0
+    "gen_few": 4
    }
   },
   "TW": {
@@ -5184,9 +5184,9 @@
    "categorised": 3140,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 45,
+    "gen": 2193,
     "few": 3229,
-    "gen_few": 30
+    "gen_few": 1976
    }
   },
   "ZA": {
@@ -5205,9 +5205,9 @@
    "categorised": 40,
    "latest_month": "2026-11",
    "filtered": {
-    "gen": 1,
+    "gen": 26,
     "few": 11,
-    "gen_few": 0
+    "gen_few": 6
    }
   },
   "SG": {
@@ -5226,9 +5226,9 @@
    "categorised": 3140,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 45,
+    "gen": 2193,
     "few": 3229,
-    "gen_few": 30
+    "gen_few": 1976
    }
   },
   "MO": {
@@ -5247,9 +5247,9 @@
    "categorised": 3140,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 45,
+    "gen": 2193,
     "few": 3229,
-    "gen_few": 30
+    "gen_few": 1976
    }
   },
   "HK": {
@@ -5268,9 +5268,9 @@
    "categorised": 3140,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 45,
+    "gen": 2193,
     "few": 3229,
-    "gen_few": 30
+    "gen_few": 1976
    }
   },
   "CN": {
@@ -5289,9 +5289,9 @@
    "categorised": 3140,
    "latest_month": "2026-12",
    "filtered": {
-    "gen": 45,
+    "gen": 2193,
     "few": 3229,
-    "gen_few": 30
+    "gen_few": 1976
    }
   },
   "AQ": {
