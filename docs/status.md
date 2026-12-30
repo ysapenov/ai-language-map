@@ -1,6 +1,6 @@
 # Status and next steps
 
-Updated: 2026-12-30 (stage 2)
+Updated: 2026-12-30 (stage 4)
 
 ## Done
 - Stage 0: repository skeleton, licences (MIT code, CC BY 4.0 data), README, methodology.
@@ -18,10 +18,22 @@ Updated: 2026-12-30 (stage 2)
   - Hong Kong and Macao set to Chinese (owner's choice).
   - Known limits: English is under-counted (most English-only papers never name the language); a few alternative names can still be false hits. The Claude pass will settle both.
 
-## Next (stage 3)
-- Gold set of 100 papers, stratified by language resource level (Joshi classes) and by whether the dictionary found a language, labelled from full text: languages (ISO 639-3), role, categories. Store in `gold/gold.jsonl` with a short justification per label.
-- Pick 20 of them for the owner to check.
-- Write the batch format for the Claude pass (`batches/`), and a loader that validates answers into `fact_paper_language`.
+- Stage 3:
+  - Gold set: 100 papers (`gold/gold.jsonl`), stratified (high resource 30, low resource 30, multilingual 15, no language found 15, likely out of scope 10), labelled from full text with evidence per paper. 87 in scope.
+  - `gold/owner_check.md`: 20 of them for the owner to check (all 4 low-confidence, 8 medium, 8 high).
+  - Label format and rules: `gold/GUIDELINES.md`. Batch writer: `pipeline/make_batches.py`.
+
+- Stage 4 (pilot):
+  - 500 papers in 10 batches of 50 (the 100 gold papers plus 400 random in-scope ones), tagged from title and abstract by 5 Claude sessions in about 3–4 minutes each (100 papers per session).
+  - `pipeline/load_answers.py` validates answers and loads them into `fact_paper_language` (564 rows). `pipeline/evaluate.py` writes `gold/pilot_eval.md`.
+  - Results (provisional until the owner check): scope 95%, language precision 0.99, recall 0.48, category F1 0.89. Recall is low because abstracts of multilingual papers don't list their languages; 222 of 416 in-scope pilot papers had no stated language or many languages.
+  - Historical languages (Latin, Ancient Greek, Gothic, Old Church Slavonic, Classical Armenian, Classical Chinese) are not in LinguaMeta and were skipped on load; add them from Glottolog in stage 5.
+
+## Next (stage 5)
+- Full-text pass for the flagged pilot papers (first 2–3 pages), then re-run the evaluation to measure the combined recall.
+- Add historical languages to `dim_language`.
+- Plan the full run: about 122,000 keyword-flagged papers at 100 papers per session is about 1,200 sessions. Decide with the owner whether to tag everything or start with papers from 2023 on.
 
 ## Waiting on the owner
-- Check of 20 gold papers after stage 3 (~30–40 min).
+- Check of 20 gold papers in `gold/owner_check.md` (~30–40 min). Reply with the numbers that are wrong.
+- Edge cases (see methodology, Validation): speech-only models, dataset papers without an LM, languages in a pre-training mix.

@@ -4,7 +4,7 @@ An open, regularly updated world map of language-model research by language.
 
 For every country the map shows how many research papers since 2020 study its state language with language models — training or evaluating a model on that language, or building a dataset or benchmark for it. Clicking a country lists the papers by publication date, broken down by category, with a month-by-month trend.
 
-> Status: stages 1–2 done. 156,815 papers since 2020: 76,993 from the ACL Anthology and 79,822 arXiv `cs.CL` preprints with no Anthology version (32,625 preprints matched to Anthology papers are counted once). A dictionary pass found language names in 26,989 papers (377 languages). These are draft candidates, not final counts: the Claude pass (stages 4–5) decides which languages each paper actually studies.
+> Status: stages 1–4 done. 156,815 papers since 2020: 76,993 from the ACL Anthology and 79,822 arXiv `cs.CL` preprints with no Anthology version (32,625 preprints matched to Anthology papers are counted once). A gold set of 100 papers was labelled from full text, and a pilot tagged 500 papers from their abstracts ([provisional results](gold/pilot_eval.md)). Abstracts are precise but often leave out the languages of multilingual papers, so stage 5 adds a full-text pass for those papers.
 
 ## Why
 
@@ -33,9 +33,9 @@ NLP research is concentrated on a handful of languages. Earlier work measured th
 | 0 ✓ | Repository skeleton, licences, plan | This README |
 | 1 ✓ | Load ACL Anthology, reference data (LinguaMeta, Glottolog), country → state language table, star schema | `dim_paper`, `dim_language`, `dim_country`, `dim_category`, `dim_date` |
 | 2 ✓ | arXiv `cs.CL`, preprint ↔ Anthology matching, dates from paper text and event dates, dictionary tagging | `paper_language_candidate`, draft counts |
-| 3 | Gold set of 100 papers (20 checked by the owner) | `gold/` |
-| 4 | Pilot tagging of 500 papers, accuracy report | Accuracy table |
-| 5 | Tag the full corpus | `paper_language` |
+| 3 ✓ | Gold set of 100 papers (20 checked by the owner) | `gold/` |
+| 4 ✓ | Pilot tagging of 500 papers, accuracy report | [`gold/pilot_eval.md`](gold/pilot_eval.md) |
+| 5 | Tag the full corpus: abstract pass, then a full-text pass for papers whose abstract doesn't name the languages | `fact_paper_language` |
 | 6 | Site: country heatmap with hover details, country page with papers and monthly trend ([spec](docs/site.md)) | MVP on GitHub Pages |
 | 7 | Write-up | README, method page |
 | 8+ | OpenAlex, time slider, monthly refresh, dataset release | Full version |
