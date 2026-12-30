@@ -1,0 +1,15 @@
+#!/usr/bin/env bash
+# Rebuild everything from the sources. Run from the repository root.
+# Needs git, curl, pdftotext and Python with duckdb and wordfreq. Network: github.com,
+# raw.githubusercontent.com, export.arxiv.org, aclanthology.org.
+set -euo pipefail
+DB=data/raw/ai_language_map.duckdb
+./pipeline/fetch_sources.sh                                   # ACL XML, LinguaMeta, Glottolog
+python pipeline/fetch_arxiv.py data/raw/arxiv 2020 "$(date +%Y)"  # arXiv cs.CL, resumable
+python pipeline/load_acl.py data/raw/acl-anthology "$DB"
+python pipeline/load_arxiv.py data/raw/arxiv "$DB"
+python pipeline/fill_paper_text_dates.py "$DB" data/raw/pdf_text
+python pipeline/fill_issue_event_dates.py "$DB" data/reference/event_dates.csv
+python pipeline/build_reference.py data/raw/url-nlp/linguameta data/raw/glottolog/languages.csv "$DB" data/reference
+python pipeline/build_model.py "$DB" .
+python pipeline/dictionary_tag.py "$DB" data/raw/url-nlp/linguameta .

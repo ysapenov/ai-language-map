@@ -42,15 +42,21 @@ Comorian varieties (Ngazidja, Ndzwani, Maore, Mwali) have no ISO macrolanguage c
 
 Every paper has a `pub_date` (never empty) and a `date_type` that says where it came from. Sources, in order of preference:
 
-| `date_type` | Source | `pub_date` |
-| --- | --- | --- |
-| `proceedings_month` | Month of the proceedings or journal issue in the Anthology metadata | First day of that month |
-| `anthology_publication` | Date the volume was published in the Anthology (same year) | That date |
-| `paper_text` | Date stated in the paper itself (planned, for journals such as TACL) | That date |
-| `event` | Dates of the conference (planned, where the Anthology records them) | First day of the event |
-| `year_only` | Only the year is known | 1 January of that year |
+| `date_type` | Source | `pub_date` | Papers |
+| --- | --- | --- | --- |
+| `proceedings_month` | Month of the proceedings or journal issue (Anthology metadata or the volume title) | First day of that month | 76,118 |
+| `anthology_publication` | Date the volume was published in the Anthology (same year) | That date | 138 |
+| `paper_text` | Date printed on the paper's first page, e.g. TACL "Published 1/2024" | First day of that month | 497 |
+| `event` | Dates of the conference, from [`event_dates.csv`](../data/reference/event_dates.csv) with sources (STIL 2023, 2024) | First day of the event | 114 |
+| `arxiv_submission` | arXiv preprints with no Anthology version: first submission date (v1) | That date | 79,822 |
+| `year_only` | Only the year is known (journals such as Dialogue & Discourse, TAL, NEJLT that print no date) | 1 January of that year | 126 |
 
-Charts are by month. `year_only` papers are counted in yearly totals and listed on country pages, and the monthly chart shows how many of them it leaves out. At stage 1: 76,113 `proceedings_month`, 138 `anthology_publication`, 742 `year_only` (mostly TACL and other journals, whose volumes carry no month).
+Charts are by month. `year_only` papers are counted in yearly totals and listed on country pages, and the monthly chart shows how many of them it leaves out.
+
+## Sources and de-duplication
+
+- ACL Anthology metadata from the Anthology's GitHub XML; first pages of year-only papers from aclanthology.org (only the date line is used; PDFs are not kept).
+- arXiv `cs.CL` metadata (CC0) through the arXiv query API, month by month. A preprint whose normalised title equals an Anthology paper's title (Anthology paper not more than a year older) is the same paper: 32,625 matches. It is counted once, as the Anthology paper; the match table is `data/processed/arxiv_acl_match.parquet`.
 
 ## Tagging
 

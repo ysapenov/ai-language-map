@@ -95,7 +95,7 @@ GT,Guatemala,es,Spanish,spa,official,,False,
 GU,Guam,ch,Chamorro,cha,official,,False,Reviewed by the project owner on Dec 29 2026
 GW,Guinea-Bissau,ble,Balanta-Kentohe,ble,"most speakers (no official language recorded), most speakers",,False,
 GY,Guyana,en,English,eng,official,,False,
-HK,Hong Kong,en,English,eng,official,,False,
+HK,Hong Kong,zh,Chinese,zho,override: Chosen by the project owner (Dec 29 2026); the source lists Chinese as official only in Taiwan,en,False,
 HM,Heard Island and McDonald Islands,en,English,eng,most speakers (no official language recorded),,False,
 HN,Honduras,es,Spanish,spa,official,,False,
 HR,Croatia,sh,Serbo-Croatian,hbs,official,,False,
@@ -148,7 +148,7 @@ MK,North Macedonia,mk,Macedonian,mkd,"official, most speakers",sq,False,Reviewed
 ML,Mali,bm,Bambara,bam,"official, most speakers",bbo boo boz bwq bze bzx dds dgb dti dto dts dtu dyi dym ff fr jod jud kao kfo kga kza man mey mxx myk mzj nfr plr sef seq sev snk spp tgw tmh xrb,False,Reviewed by the project owner on Dec 29 2026
 MM,Myanmar,my,Myanmar (Burmese),mya,official,,False,
 MN,Mongolia,mn,Mongolian,mon,official,,False,
-MO,Macao,pt,Portuguese,por,official,,False,
+MO,Macao,zh,Chinese,zho,override: Chosen by the project owner (Dec 29 2026); the source lists Chinese as official only in Taiwan,pt,False,
 MP,Northern Mariana Islands,en,English,eng,de facto official,,False,
 MQ,Martinique,fr,French,fra,official,,False,
 MR,Mauritania,ar,Arabic,ara,official,,False,

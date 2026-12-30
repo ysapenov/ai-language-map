@@ -4,7 +4,7 @@ An open, regularly updated world map of language-model research by language.
 
 For every country the map shows how many research papers since 2020 study its state language with language models — training or evaluating a model on that language, or building a dataset or benchmark for it. Clicking a country lists the papers by publication date, broken down by category, with a month-by-month trend.
 
-> Status: stage 1 done; stage 2 in progress. 76,993 ACL Anthology papers (2020–2026) are loaded and a first dictionary pass found language names in 16,950 of them. These are draft candidates, not final counts: the Claude pass (stage 4–5) decides which languages each paper actually studies. arXiv is not reachable from the build environment yet.
+> Status: stages 1–2 done. 156,815 papers since 2020: 76,993 from the ACL Anthology and 79,822 arXiv `cs.CL` preprints with no Anthology version (32,625 preprints matched to Anthology papers are counted once). A dictionary pass found language names in 26,989 papers (377 languages). These are draft candidates, not final counts: the Claude pass (stages 4–5) decides which languages each paper actually studies.
 
 ## Why
 
@@ -12,7 +12,7 @@ NLP research is concentrated on a handful of languages. Earlier work measured th
 
 ## What counts
 
-- **Papers:** ACL Anthology and arXiv `cs.CL`, from 2020 on (OpenAlex later).
+- **Papers:** ACL Anthology and arXiv `cs.CL`, from 2020 on (OpenAlex later). A preprint that has an Anthology version counts once, as the Anthology paper.
 - **A paper counts for a language** if a language model (any pretrained LM, from BERT to GPT-style LLMs) is trained, fine-tuned or evaluated on that language, or the paper creates a dataset or benchmark for it. A passing mention does not count. Multilingual papers count for each of their languages. The site will offer a "generative LLMs only" filter.
 - **Categories:** pre-training & adaptation · task fine-tuning · model evaluation · dataset or benchmark · analysis · survey & other. Counts are kept per language and per category.
 - **Country → language:** one state language per country, the one with most speakers when there are several; English only where there is no other (e.g. Kazakhstan → Kazakh, India → Hindi). Varieties roll up to their macrolanguage on the map (Egyptian, Moroccan Arabic → Arabic). See [`data/reference/country_main_language.csv`](data/reference/country_main_language.csv).
@@ -32,7 +32,7 @@ NLP research is concentrated on a handful of languages. Earlier work measured th
 | --- | --- | --- |
 | 0 ✓ | Repository skeleton, licences, plan | This README |
 | 1 ✓ | Load ACL Anthology, reference data (LinguaMeta, Glottolog), country → state language table, star schema | `dim_paper`, `dim_language`, `dim_country`, `dim_category`, `dim_date` |
-| 2 (in progress) | arXiv `cs.CL` (blocked: arXiv not reachable yet), filter, dictionary tagging (done for ACL) | `paper_language_candidate`, draft counts |
+| 2 ✓ | arXiv `cs.CL`, preprint ↔ Anthology matching, dates from paper text and event dates, dictionary tagging | `paper_language_candidate`, draft counts |
 | 3 | Gold set of 100 papers (20 checked by the owner) | `gold/` |
 | 4 | Pilot tagging of 500 papers, accuracy report | Accuracy table |
 | 5 | Tag the full corpus | `paper_language` |
@@ -51,7 +51,7 @@ A small star schema in DuckDB (`pipeline/build_model.py`):
 - `dim_category` — the six categories
 - `dim_date` — one row per month, so months without papers show as zero
 
-Rebuild everything with `pipeline/run_stage1.sh` (needs `git`, `curl`, Python with `duckdb`).
+Rebuild everything with `pipeline/run_all.sh` (needs `git`, `curl`, `pdftotext`, Python with `duckdb` and `wordfreq`).
 
 ## Background
 

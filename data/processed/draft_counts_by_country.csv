@@ -1,252 +1,252 @@
 country,country_name,state_language,language_name,papers_lm_or_data
-AU,Australia,en,English,6180
-VC,Saint Vincent and the Grenadines,en,English,6180
-US,United States of America,en,English,6180
-SS,South Sudan,en,English,6180
-PN,Pitcairn,en,English,6180
-NA,Namibia,en,English,6180
-JE,Jersey,en,English,6180
-GY,Guyana,en,English,6180
-GM,Gambia,en,English,6180
-GG,Guernsey,en,English,6180
-MP,Northern Mariana Islands,en,English,6180
-TT,Trinidad and Tobago,en,English,6180
-SH,"Saint Helena, Ascension and Tristan da Cunha",en,English,6180
-NG,Nigeria,en,English,6180
-FK,Falkland Islands (Malvinas),en,English,6180
-KN,Saint Kitts and Nevis,en,English,6180
-CX,Christmas Island,en,English,6180
-BB,Barbados,en,English,6180
-VG,"Virgin Islands, British",en,English,6180
-MS,Montserrat,en,English,6180
-LC,Saint Lucia,en,English,6180
-JM,Jamaica,en,English,6180
-IO,British Indian Ocean Territory,en,English,6180
-HK,Hong Kong,en,English,6180
-GS,South Georgia and the South Sandwich Islands,en,English,6180
-GI,Gibraltar,en,English,6180
-ZM,Zambia,en,English,6180
-GD,Grenada,en,English,6180
-DM,Dominica,en,English,6180
-CC,Cocos (Keeling) Islands,en,English,6180
-BZ,Belize,en,English,6180
-BM,Bermuda,en,English,6180
-AS,American Samoa,en,English,6180
-AI,Anguilla,en,English,6180
-UM,United States Minor Outlying Islands,en,English,6180
-VI,"Virgin Islands, U.S.",en,English,6180
-TC,Turks and Caicos Islands,en,English,6180
-SL,Sierra Leone,en,English,6180
-SB,Solomon Islands,en,English,6180
-LR,Liberia,en,English,6180
-KY,Cayman Islands,en,English,6180
-HM,Heard Island and McDonald Islands,en,English,6180
-GB,United Kingdom,en,English,6180
-FM,"Micronesia, Federated States of",en,English,6180
-BS,Bahamas,en,English,6180
-GH,Ghana,en,English,6180
-AG,Antigua and Barbuda,en,English,6180
-TW,Taiwan,zh,Chinese,1916
-CN,China,zh,Chinese,1916
-SG,Singapore,zh,Chinese,1916
-DJ,Djibouti,ar,Arabic,1327
-EG,Egypt,ar,Arabic,1327
-SA,Saudi Arabia,ar,Arabic,1327
-YE,Yemen,ar,Arabic,1327
-MR,Mauritania,ar,Arabic,1327
-IQ,Iraq,ar,Arabic,1327
-QA,Qatar,ar,Arabic,1327
-EH,Western Sahara,ar,Arabic,1327
-MA,Morocco,ar,Arabic,1327
-BH,Bahrain,ar,Arabic,1327
-AE,United Arab Emirates,ar,Arabic,1327
-SY,Syrian Arab Republic,ar,Arabic,1327
-KW,Kuwait,ar,Arabic,1327
-JO,Jordan,ar,Arabic,1327
-TN,Tunisia,ar,Arabic,1327
-LY,Libya,ar,Arabic,1327
-OM,Oman,ar,Arabic,1327
-PS,"Palestine, State of",ar,Arabic,1327
-LB,Lebanon,ar,Arabic,1327
-SD,Sudan,ar,Arabic,1327
-CH,Switzerland,de,German,1120
-DE,Germany,de,German,1120
-AT,Austria,de,German,1120
-LI,Liechtenstein,de,German,1120
-CD,"Congo, the Democratic Republic of the",fr,French,913
-NC,New Caledonia,fr,French,913
-MC,Monaco,fr,French,913
-GP,Guadeloupe,fr,French,913
-GA,Gabon,fr,French,913
-CM,Cameroon,fr,French,913
-CA,Canada,fr,French,913
-GF,French Guiana,fr,French,913
-GN,Guinea,fr,French,913
-TF,French Southern Territories,fr,French,913
-SN,Senegal,fr,French,913
-MF,Saint Martin (French part),fr,French,913
-BJ,Benin,fr,French,913
-BF,Burkina Faso,fr,French,913
-TG,Togo,fr,French,913
-CG,Congo,fr,French,913
-BL,Saint Barthélemy,fr,French,913
-YT,Mayotte,fr,French,913
-RE,Réunion,fr,French,913
-MQ,Martinique,fr,French,913
-FR,France,fr,French,913
-CI,Côte d'Ivoire,fr,French,913
-WF,Wallis and Futuna,fr,French,913
-TD,Chad,fr,French,913
-PM,Saint Pierre and Miquelon,fr,French,913
-NE,Niger,fr,French,913
-VE,"Venezuela, Bolivarian Republic of",es,Spanish,832
-NI,Nicaragua,es,Spanish,832
-CU,Cuba,es,Spanish,832
-UY,Uruguay,es,Spanish,832
-DO,Dominican Republic,es,Spanish,832
-HN,Honduras,es,Spanish,832
-SV,El Salvador,es,Spanish,832
-PA,Panama,es,Spanish,832
-CO,Colombia,es,Spanish,832
-ES,Spain,es,Spanish,832
-EC,Ecuador,es,Spanish,832
-PE,Peru,es,Spanish,832
-GQ,Equatorial Guinea,es,Spanish,832
-AR,Argentina,es,Spanish,832
-GT,Guatemala,es,Spanish,832
-CR,Costa Rica,es,Spanish,832
-CL,Chile,es,Spanish,832
-MX,Mexico,es,Spanish,832
-PR,Puerto Rico,es,Spanish,832
-JP,Japan,ja,Japanese,589
-IT,Italy,it,Italian,568
-VA,Vatican City,it,Italian,568
-SM,San Marino,it,Italian,568
-IN,India,hi,Hindi,457
-AO,Angola,pt,Portuguese,434
-MO,Macao,pt,Portuguese,434
-BR,Brazil,pt,Portuguese,434
-PT,Portugal,pt,Portuguese,434
-RU,Russian Federation,ru,Russian,433
-KR,"Korea, Republic of",ko,Korean,356
-KP,"Korea, Democratic People's Republic of",ko,Korean,356
-BQ,"Bonaire, Sint Eustatius and Saba",nl,Dutch,243
-CW,Curaçao,nl,Dutch,243
-SX,Sint Maarten (Dutch part),nl,Dutch,243
-NL,Netherlands,nl,Dutch,243
-BE,Belgium,nl,Dutch,243
-AW,Aruba,nl,Dutch,243
-SR,Suriname,nl,Dutch,243
-TR,Turkey,tr,Turkish,219
-BD,Bangladesh,bn,Bengali,207
-GR,Greece,el,Greek,175
-CY,Cyprus,el,Greek,175
-PL,Poland,pl,Polish,174
-AX,Åland Islands,sv,Swedish,170
-SE,Sweden,sv,Swedish,170
-VN,Viet Nam,vi,Vietnamese,150
-UA,Ukraine,uk,Ukrainian,148
-FI,Finland,fi,Finnish,139
-CZ,Czechia,cs,Czech,137
-IR,"Iran, Islamic Republic of",fa,Persian,133
-AF,Afghanistan,fa,Persian,133
-RO,Romania,ro,Romanian,129
-MD,"Moldova, Republic of",ro,Romanian,129
-PK,Pakistan,ur,Urdu,125
-ID,Indonesia,id,Indonesian,120
-DK,Denmark,da,Danish,114
-IL,Israel,he,Hebrew,103
-BG,Bulgaria,bg,Bulgarian,102
-NO,Norway,no,Norwegian,99
-SJ,Svalbard and Jan Mayen,no,Norwegian,99
-BV,Bouvet Island,no,Norwegian,99
-ME,Montenegro,sh,Serbo-Croatian,98
-RS,Serbia,sh,Serbo-Croatian,98
-HR,Croatia,sh,Serbo-Croatian,98
-BA,Bosnia and Herzegovina,sh,Serbo-Croatian,98
-NP,Nepal,ne,Nepali,79
-AD,Andorra,ca,Catalan,76
-HU,Hungary,hu,Hungarian,75
-TH,Thailand,th,Thai,75
-SI,Slovenia,sl,Slovenian,75
-ET,Ethiopia,am,Amharic,72
-KE,Kenya,sw,Swahili,70
-TZ,"Tanzania, United Republic of",sw,Swahili,70
-UG,Uganda,sw,Swahili,70
-IE,Ireland,ga,Irish,59
-EE,Estonia,et,Estonian,57
-LK,Sri Lanka,si,Sinhala,44
-KZ,Kazakhstan,kk,Kazakh,36
-LV,Latvia,lv,Latvian,33
-SK,Slovakia,sk,Slovak,32
-BO,"Bolivia, Plurinational State of",qu,Quechua,31
-MY,Malaysia,ms,Malay,28
-BN,Brunei Darussalam,ms,Malay,28
-IS,Iceland,is,Icelandic,26
-ER,Eritrea,ti,Tigrinya,25
-PH,Philippines,fil,Filipino,24
-LT,Lithuania,lt,Lithuanian,22
-MK,North Macedonia,mk,Macedonian,19
-AM,Armenia,hy,Armenian,17
-GE,Georgia,ka,Georgian,16
-RW,Rwanda,rw,Kinyarwanda,16
-KH,Cambodia,km,Khmer,15
-PY,Paraguay,gn,Guarani,14
-KG,Kyrgyzstan,ky,Kyrgyz,13
-UZ,Uzbekistan,uz,Uzbek,13
-MN,Mongolia,mn,Mongolian,13
-BY,Belarus,be,Belarusian,13
+VC,Saint Vincent and the Grenadines,en,English,10290
+GM,Gambia,en,English,10290
+SS,South Sudan,en,English,10290
+PN,Pitcairn,en,English,10290
+NA,Namibia,en,English,10290
+US,United States of America,en,English,10290
+JE,Jersey,en,English,10290
+AU,Australia,en,English,10290
+GY,Guyana,en,English,10290
+GB,United Kingdom,en,English,10290
+AG,Antigua and Barbuda,en,English,10290
+BS,Bahamas,en,English,10290
+UM,United States Minor Outlying Islands,en,English,10290
+TC,Turks and Caicos Islands,en,English,10290
+SL,Sierra Leone,en,English,10290
+FM,"Micronesia, Federated States of",en,English,10290
+SB,Solomon Islands,en,English,10290
+VI,"Virgin Islands, U.S.",en,English,10290
+LR,Liberia,en,English,10290
+KY,Cayman Islands,en,English,10290
+HM,Heard Island and McDonald Islands,en,English,10290
+GH,Ghana,en,English,10290
+TT,Trinidad and Tobago,en,English,10290
+SH,"Saint Helena, Ascension and Tristan da Cunha",en,English,10290
+NG,Nigeria,en,English,10290
+MP,Northern Mariana Islands,en,English,10290
+KN,Saint Kitts and Nevis,en,English,10290
+GG,Guernsey,en,English,10290
+FK,Falkland Islands (Malvinas),en,English,10290
+CX,Christmas Island,en,English,10290
+BB,Barbados,en,English,10290
+ZM,Zambia,en,English,10290
+BZ,Belize,en,English,10290
+AI,Anguilla,en,English,10290
+MS,Montserrat,en,English,10290
+LC,Saint Lucia,en,English,10290
+AS,American Samoa,en,English,10290
+JM,Jamaica,en,English,10290
+IO,British Indian Ocean Territory,en,English,10290
+VG,"Virgin Islands, British",en,English,10290
+GI,Gibraltar,en,English,10290
+GD,Grenada,en,English,10290
+DM,Dominica,en,English,10290
+BM,Bermuda,en,English,10290
+CC,Cocos (Keeling) Islands,en,English,10290
+GS,South Georgia and the South Sandwich Islands,en,English,10290
+MO,Macao,zh,Chinese,3501
+TW,Taiwan,zh,Chinese,3501
+CN,China,zh,Chinese,3501
+HK,Hong Kong,zh,Chinese,3501
+SG,Singapore,zh,Chinese,3501
+EG,Egypt,ar,Arabic,1940
+DJ,Djibouti,ar,Arabic,1940
+JO,Jordan,ar,Arabic,1940
+SD,Sudan,ar,Arabic,1940
+LY,Libya,ar,Arabic,1940
+LB,Lebanon,ar,Arabic,1940
+OM,Oman,ar,Arabic,1940
+TN,Tunisia,ar,Arabic,1940
+PS,"Palestine, State of",ar,Arabic,1940
+SA,Saudi Arabia,ar,Arabic,1940
+YE,Yemen,ar,Arabic,1940
+QA,Qatar,ar,Arabic,1940
+EH,Western Sahara,ar,Arabic,1940
+MR,Mauritania,ar,Arabic,1940
+IQ,Iraq,ar,Arabic,1940
+BH,Bahrain,ar,Arabic,1940
+MA,Morocco,ar,Arabic,1940
+KW,Kuwait,ar,Arabic,1940
+SY,Syrian Arab Republic,ar,Arabic,1940
+AE,United Arab Emirates,ar,Arabic,1940
+DE,Germany,de,German,1661
+AT,Austria,de,German,1661
+LI,Liechtenstein,de,German,1661
+CH,Switzerland,de,German,1661
+CM,Cameroon,fr,French,1378
+CA,Canada,fr,French,1378
+CD,"Congo, the Democratic Republic of the",fr,French,1378
+MC,Monaco,fr,French,1378
+NC,New Caledonia,fr,French,1378
+GA,Gabon,fr,French,1378
+GP,Guadeloupe,fr,French,1378
+NE,Niger,fr,French,1378
+CI,Côte d'Ivoire,fr,French,1378
+WF,Wallis and Futuna,fr,French,1378
+PM,Saint Pierre and Miquelon,fr,French,1378
+TD,Chad,fr,French,1378
+GF,French Guiana,fr,French,1378
+TG,Togo,fr,French,1378
+MF,Saint Martin (French part),fr,French,1378
+BF,Burkina Faso,fr,French,1378
+SN,Senegal,fr,French,1378
+BJ,Benin,fr,French,1378
+GN,Guinea,fr,French,1378
+TF,French Southern Territories,fr,French,1378
+CG,Congo,fr,French,1378
+YT,Mayotte,fr,French,1378
+RE,Réunion,fr,French,1378
+MQ,Martinique,fr,French,1378
+FR,France,fr,French,1378
+BL,Saint Barthélemy,fr,French,1378
+HN,Honduras,es,Spanish,1323
+DO,Dominican Republic,es,Spanish,1323
+VE,"Venezuela, Bolivarian Republic of",es,Spanish,1323
+CU,Cuba,es,Spanish,1323
+NI,Nicaragua,es,Spanish,1323
+UY,Uruguay,es,Spanish,1323
+MX,Mexico,es,Spanish,1323
+PR,Puerto Rico,es,Spanish,1323
+CO,Colombia,es,Spanish,1323
+ES,Spain,es,Spanish,1323
+SV,El Salvador,es,Spanish,1323
+PA,Panama,es,Spanish,1323
+EC,Ecuador,es,Spanish,1323
+AR,Argentina,es,Spanish,1323
+CL,Chile,es,Spanish,1323
+PE,Peru,es,Spanish,1323
+GT,Guatemala,es,Spanish,1323
+GQ,Equatorial Guinea,es,Spanish,1323
+CR,Costa Rica,es,Spanish,1323
+JP,Japan,ja,Japanese,965
+IN,India,hi,Hindi,835
+SM,San Marino,it,Italian,802
+VA,Vatican City,it,Italian,802
+IT,Italy,it,Italian,802
+RU,Russian Federation,ru,Russian,689
+AO,Angola,pt,Portuguese,669
+PT,Portugal,pt,Portuguese,669
+BR,Brazil,pt,Portuguese,669
+KR,"Korea, Republic of",ko,Korean,637
+KP,"Korea, Democratic People's Republic of",ko,Korean,637
+BD,Bangladesh,bn,Bengali,420
+TR,Turkey,tr,Turkish,412
+VN,Viet Nam,vi,Vietnamese,379
+CW,Curaçao,nl,Dutch,355
+BQ,"Bonaire, Sint Eustatius and Saba",nl,Dutch,355
+SR,Suriname,nl,Dutch,355
+AW,Aruba,nl,Dutch,355
+NL,Netherlands,nl,Dutch,355
+SX,Sint Maarten (Dutch part),nl,Dutch,355
+BE,Belgium,nl,Dutch,355
+IR,"Iran, Islamic Republic of",fa,Persian,330
+AF,Afghanistan,fa,Persian,330
+PL,Poland,pl,Polish,289
+GR,Greece,el,Greek,279
+CY,Cyprus,el,Greek,279
+PK,Pakistan,ur,Urdu,235
+ID,Indonesia,id,Indonesian,225
+CZ,Czechia,cs,Czech,219
+SE,Sweden,sv,Swedish,214
+AX,Åland Islands,sv,Swedish,214
+UA,Ukraine,uk,Ukrainian,201
+RO,Romania,ro,Romanian,198
+MD,"Moldova, Republic of",ro,Romanian,198
+FI,Finland,fi,Finnish,190
+IL,Israel,he,Hebrew,166
+DK,Denmark,da,Danish,157
+TH,Thailand,th,Thai,154
+KE,Kenya,sw,Swahili,139
+UG,Uganda,sw,Swahili,139
+TZ,"Tanzania, United Republic of",sw,Swahili,139
+NP,Nepal,ne,Nepali,135
+BA,Bosnia and Herzegovina,sh,Serbo-Croatian,130
+ME,Montenegro,sh,Serbo-Croatian,130
+RS,Serbia,sh,Serbo-Croatian,130
+HR,Croatia,sh,Serbo-Croatian,130
+BV,Bouvet Island,no,Norwegian,123
+SJ,Svalbard and Jan Mayen,no,Norwegian,123
+NO,Norway,no,Norwegian,123
+BG,Bulgaria,bg,Bulgarian,121
+HU,Hungary,hu,Hungarian,113
+ET,Ethiopia,am,Amharic,108
+SI,Slovenia,sl,Slovenian,104
+AD,Andorra,ca,Catalan,102
+LK,Sri Lanka,si,Sinhala,83
+IE,Ireland,ga,Irish,82
+EE,Estonia,et,Estonian,74
+KZ,Kazakhstan,kk,Kazakh,64
+BN,Brunei Darussalam,ms,Malay,56
+MY,Malaysia,ms,Malay,56
+SK,Slovakia,sk,Slovak,46
+KH,Cambodia,km,Khmer,39
+LT,Lithuania,lt,Lithuanian,38
+UZ,Uzbekistan,uz,Uzbek,38
+BO,"Bolivia, Plurinational State of",qu,Quechua,38
+LV,Latvia,lv,Latvian,37
+PH,Philippines,fil,Filipino,36
+ER,Eritrea,ti,Tigrinya,35
+IS,Iceland,is,Icelandic,28
+RW,Rwanda,rw,Kinyarwanda,26
+KG,Kyrgyzstan,ky,Kyrgyz,26
+AM,Armenia,hy,Armenian,24
+AZ,Azerbaijan,az,Azerbaijani,23
+MK,North Macedonia,mk,Macedonian,22
+GE,Georgia,ka,Georgian,21
+TJ,Tajikistan,tg,Tajik,20
+BW,Botswana,tn,Tswana,20
+MN,Mongolia,mn,Mongolian,20
+PY,Paraguay,gn,Guarani,19
+SO,Somalia,so,Somali,19
+AL,Albania,sq,Albanian,18
+ML,Mali,bm,Bambara,17
+BY,Belarus,be,Belarusian,15
 LU,Luxembourg,lb,Luxembourgish,12
-AZ,Azerbaijan,az,Azerbaijani,12
-AL,Albania,sq,Albanian,11
-SO,Somalia,so,Somali,11
-BW,Botswana,tn,Tswana,11
-ML,Mali,bm,Bambara,10
-HT,Haiti,ht,Haitian Creole,10
-LS,Lesotho,st,Sesotho,9
-ZA,South Africa,zu,Zulu,7
+HT,Haiti,ht,Haitian Creole,11
+ZA,South Africa,zu,Zulu,11
+LS,Lesotho,st,Sesotho,10
+MW,Malawi,ny,Chichewa,6
+SZ,Eswatini,ss,Swati,5
 MT,Malta,mt,Maltese,5
+ZW,Zimbabwe,sn,Shona,5
+BI,Burundi,rn,Rundi,5
 FO,Faroe Islands,fo,Faroese,4
-TJ,Tajikistan,tg,Tajik,4
-SZ,Eswatini,ss,Swati,3
 LA,Lao People's Democratic Republic,lo,Lao,3
-BI,Burundi,rn,Rundi,3
-MG,Madagascar,mg,Malagasy,2
-MW,Malawi,ny,Chichewa,2
-GL,Greenland,kl,Kalaallisut,1
+TM,Turkmenistan,tk,Turkmen,3
+DZ,Algeria,kab,Kabyle,3
+MG,Madagascar,mg,Malagasy,3
+GL,Greenland,kl,Kalaallisut,2
+MU,Mauritius,mfe,Morisyen,2
 PG,Papua New Guinea,tpi,Tok Pisin,1
-MU,Mauritius,mfe,Morisyen,1
 KM,Comoros,comorian,Comorian,1
-TM,Turkmenistan,tk,Turkmen,1
-DZ,Algeria,kab,Kabyle,1
-ST,São Tomé and Príncipe,cri,Sãotomense,0
-CF,Central African Republic,sg,Sango,0
 BT,Bhutan,dz,Dzongkha,0
+ST,São Tomé and Príncipe,cri,Sãotomense,0
 MZ,Mozambique,vmw,Makhuwa,0
-MH,Marshall Islands,mh,Marshallese,0
-NR,Nauru,na,Nauru,0
 KI,Kiribati,gil,Gilbertese,0
 PW,Palau,pau,Palauan,0
+MH,Marshall Islands,mh,Marshallese,0
+NR,Nauru,na,Nauru,0
+CF,Central African Republic,sg,Sango,0
 MV,Maldives,dv,Dhivehi,0
-SC,Seychelles,crs,Seselwa Creole French,0
-TO,Tonga,to,Tonga,0
-VU,Vanuatu,bi,Bislama,0
+WS,Samoa,sm,Samoan,0
+TK,Tokelau,tkl,Tokelau,0
+NU,Niue,niu,Niuean,0
+AN,Netherlands Antilles,pap,Papiamento,0
+CK,Cook Islands,rar,Rarotongan,0
+GU,Guam,ch,Chamorro,0
 CV,Cabo Verde,kea,Kabuverdianu,0
 FJ,Fiji,fj,Fijian,0
+TO,Tonga,to,Tonga,0
+VU,Vanuatu,bi,Bislama,0
+SC,Seychelles,crs,Seselwa Creole French,0
 MM,Myanmar,my,Myanmar (Burmese),0
 NF,Norfolk Island,pih,Pitcairn-Norfolk,0
 IM,Isle of Man,gv,Manx,0
 TL,Timor-Leste,tet,Tetum,0
 AQ,Antarctica,,,0
-PF,French Polynesia,ty,Tahitian,0
-NZ,New Zealand,mi,Maori,0
-GW,Guinea-Bissau,ble,Balanta-Kentohe,0
 DG,Diego Garcia,,,0
 TV,Tuvalu,tvl,Tuvalu,0
-ZW,Zimbabwe,sn,Shona,0
-WS,Samoa,sm,Samoan,0
-CK,Cook Islands,rar,Rarotongan,0
-GU,Guam,ch,Chamorro,0
-TK,Tokelau,tkl,Tokelau,0
-NU,Niue,niu,Niuean,0
-AN,Netherlands Antilles,pap,Papiamento,0
+GW,Guinea-Bissau,ble,Balanta-Kentohe,0
+NZ,New Zealand,mi,Maori,0
+PF,French Polynesia,ty,Tahitian,0
