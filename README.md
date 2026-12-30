@@ -2,9 +2,9 @@
 
 An open, regularly updated world map of language-model research by language.
 
-For every country the map shows how many research papers since 2020 study its state language with language models — training or evaluating a model on that language, or building a dataset or benchmark for it. Clicking a country lists the papers by publication date, broken down by category, with a trend over time.
+For every country the map shows how many research papers since 2020 study its state language with language models — training or evaluating a model on that language, or building a dataset or benchmark for it. Clicking a country lists the papers by publication date, broken down by category, with a month-by-month trend.
 
-> Status: early setup (stage 0 of the plan below). Nothing is published yet.
+> Status: stage 1 done — 76,993 ACL Anthology papers (2020–2026) loaded, language and country reference tables built. Language tagging has not started, so there are no counts yet.
 
 ## Why
 
@@ -13,31 +13,49 @@ NLP research is concentrated on a handful of languages. Earlier work measured th
 ## What counts
 
 - **Papers:** ACL Anthology and arXiv `cs.CL`, from 2020 on (OpenAlex later).
-- **A paper counts for a language** if a language model is trained, fine-tuned or evaluated on that language, or the paper creates a dataset or benchmark for it. A passing mention does not count. Multilingual papers count for each of their languages.
-- **Categories:** training & adaptation · model evaluation · dataset or benchmark · analysis · other. Counts are kept per language and per category.
-- **Country → language:** one main language per country — its state language; English only where there is no other state language (e.g. Kazakhstan → Kazakh, India → Hindi). See `data/reference/country_main_language.csv` (coming in stage 1).
+- **A paper counts for a language** if a language model (any pretrained LM, from BERT to GPT-style LLMs) is trained, fine-tuned or evaluated on that language, or the paper creates a dataset or benchmark for it. A passing mention does not count. Multilingual papers count for each of their languages. The site will offer a "generative LLMs only" filter.
+- **Categories:** pre-training & adaptation · task fine-tuning · model evaluation · dataset or benchmark · analysis · survey & other. Counts are kept per language and per category.
+- **Country → language:** one state language per country, the one with most speakers when there are several; English only where there is no other (e.g. Kazakhstan → Kazakh, India → Hindi). Varieties roll up to their macrolanguage on the map (Egyptian, Moroccan Arabic → Arabic). See [`data/reference/country_main_language.csv`](data/reference/country_main_language.csv).
+- **Dates:** every paper has a `pub_date` and a `date_type` saying where the date came from (see [methodology](docs/methodology.md#dates)).
 
 ## How it works
 
 1. **Collect** paper metadata (title, abstract, date, link) into DuckDB.
 2. **Pre-tag** with a dictionary of language names and alternative names (Glottolog, LinguaMeta).
 3. **Tag** the remaining cases with Claude, in batches of abstracts written to `batches/` and answered as JSONL (no API pipeline).
-4. **Validate** against a gold set of 200 papers (50 checked by hand) and a public benchmark ([Gagnier & Kirubakaran, EACL 2026 SRW](https://aclanthology.org/2026.eacl-srw.26.pdf)).
+4. **Validate** against a gold set of 100 papers (20 checked by hand) and a public benchmark ([Gagnier & Kirubakaran, EACL 2026 SRW](https://aclanthology.org/2026.eacl-srw.26.pdf)).
 5. **Publish** a static site (Observable Framework + MapLibre) on GitHub Pages.
 
 ## Plan
 
 | Stage | Work | Output |
 | --- | --- | --- |
-| 0 | Repository skeleton, licences, plan | This README |
-| 1 | Load ACL Anthology, reference data (LinguaMeta, Glottolog), country → main language table | `papers`, `languages`, `country_main_language.csv` |
+| 0 ✓ | Repository skeleton, licences, plan | This README |
+| 1 ✓ | Load ACL Anthology, reference data (LinguaMeta, Glottolog), country → state language table, star schema | `dim_paper`, `dim_language`, `dim_country`, `dim_category`, `dim_date` |
 | 2 | arXiv `cs.CL`, filter, dictionary tagging | First counts per language |
-| 3 | Gold set of 200 papers | `gold/` |
+| 3 | Gold set of 100 papers (20 checked by the owner) | `gold/` |
 | 4 | Pilot tagging of 500 papers, accuracy report | Accuracy table |
 | 5 | Tag the full corpus | `paper_language` |
 | 6 | Site: country heatmap, country page with papers and trend | MVP on GitHub Pages |
 | 7 | Write-up | README, method page |
 | 8+ | OpenAlex, time slider, monthly refresh, dataset release | Full version |
+
+## Data model
+
+A small star schema in DuckDB (`pipeline/build_model.py`):
+
+- `fact_paper_language` — one row per paper × language × category, with `role` (studied / mentioned) and `label_source` (dictionary / claude / manual)
+- `dim_paper` — title, venue, link, `pub_date`, `date_type` (committed as `data/processed/dim_paper.parquet`, without abstracts)
+- `dim_language` — ISO 639-3, Glottocode, names, speakers, coordinates, `map_language` (macrolanguage used on the map)
+- `dim_country` — one state language per country (the bridge from country to language)
+- `dim_category` — the six categories
+- `dim_date` — one row per month, so months without papers show as zero
+
+Rebuild everything with `pipeline/run_stage1.sh` (needs `git`, `curl`, Python with `duckdb`).
+
+## Background
+
+The idea grew out of [mmPISA-bench](https://github.com/ysapenov/mmPisa-bench), a multilingual reasoning benchmark built from OECD PISA questions in 43 languages that asks whether LLMs reason equally well across languages. This map asks the related question for research itself: how evenly do studies of language models cover the world's languages?
 
 ## Data sources and reuse
 

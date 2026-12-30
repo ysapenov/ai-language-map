@@ -1,0 +1,252 @@
+country,country_name,language,language_name,iso639_3,rule,other_official,needs_review,review_reason
+AD,Andorra,ca,Catalan,cat,official,,False,
+AE,United Arab Emirates,ar,Arabic,ara,official,,False,
+AF,Afghanistan,fa,Persian,fas,"official, most speakers",ps,True,several official languages
+AG,Antigua and Barbuda,en,English,eng,official,,False,
+AI,Anguilla,en,English,eng,official,,False,
+AL,Albania,sq,Albanian,sqi,official,,False,
+AM,Armenia,hy,Armenian,hye,official,,False,
+AN,Netherlands Antilles,pap,Papiamento,pap,most speakers (no official language recorded),,False,
+AO,Angola,pt,Portuguese,por,official,,False,
+AQ,Antarctica,,,,no language data,,False,
+AR,Argentina,es,Spanish,spa,de facto official,,False,
+AS,American Samoa,en,English,eng,de facto official,,False,
+AT,Austria,de,German,deu,official,,False,
+AU,Australia,en,English,eng,de facto official,,False,
+AW,Aruba,nl,Dutch,nld,"official, most speakers",pap,True,several official languages
+AX,Åland Islands,sv,Swedish,swe,official,,False,
+AZ,Azerbaijan,az,Azerbaijani,aze,official,,False,
+BA,Bosnia and Herzegovina,sh,Serbo-Croatian,hbs,"de facto official, most speakers",,False,
+BB,Barbados,en,English,eng,official,,False,
+BD,Bangladesh,bn,Bengali,ben,official,,False,
+BE,Belgium,nl,Dutch,nld,"official, most speakers",de fr,True,several official languages
+BF,Burkina Faso,fr,French,fra,official,,False,
+BG,Bulgaria,bg,Bulgarian,bul,official,,False,
+BH,Bahrain,ar,Arabic,ara,official,,False,
+BI,Burundi,rn,Rundi,run,"official, non-English preferred, most speakers",en fr,True,several official languages
+BJ,Benin,fr,French,fra,official,,False,
+BL,Saint Barthélemy,fr,French,fra,official,,False,
+BM,Bermuda,en,English,eng,official,,False,
+BN,Brunei Darussalam,ms,Malay,msa,official,,False,
+BO,"Bolivia, Plurinational State of",es,Spanish,spa,"official, most speakers",aro ay ayo brg cao cap cas cav caw cax caz cyb ese gn gyr ign ite ito jor kuq lec mcd mpd mtp mts mzp pcp pib psm puq qu rey srq swo tna tno tpj trn ure yaa yuq yuz ywn,True,several official languages
+BQ,"Bonaire, Sint Eustatius and Saba",nl,Dutch,nld,official,,False,
+BR,Brazil,pt,Portuguese,por,official,,False,
+BS,Bahamas,en,English,eng,official,,False,
+BT,Bhutan,dz,Dzongkha,dzo,official,,False,
+BV,Bouvet Island,no,Norwegian,nor,"most speakers (no official language recorded), most speakers",,False,
+BW,Botswana,tn,Tswana,tsn,"official, non-English preferred",en,True,more English speakers recorded
+BY,Belarus,be,Belarusian,bel,"official, most speakers",ru,True,several official languages
+BZ,Belize,en,English,eng,official,,False,
+CA,Canada,fr,French,fra,"official, non-English preferred",en,True,more English speakers recorded
+CC,Cocos (Keeling) Islands,en,English,eng,de facto official,,False,
+CD,"Congo, the Democratic Republic of the",fr,French,fra,official,,False,
+CF,Central African Republic,fr,French,fra,"official, most speakers",sg,True,several official languages
+CG,Congo,fr,French,fra,official,,False,
+CH,Switzerland,de,German,deu,"official, most speakers",fr it,True,several official languages
+CI,Côte d'Ivoire,fr,French,fra,official,,False,
+CK,Cook Islands,rar,Rarotongan,rar,"official, non-English preferred, most speakers",en pkp pnh rkh,True,several official languages
+CL,Chile,es,Spanish,spa,official,,False,
+CM,Cameroon,fr,French,fra,"official, non-English preferred",en,False,
+CN,China,zh,Chinese,zho,"de facto official, most speakers",,False,
+CO,Colombia,es,Spanish,spa,official,,False,
+CR,Costa Rica,es,Spanish,spa,official,,False,
+CU,Cuba,es,Spanish,spa,official,,False,
+CV,Cabo Verde,kea,Kabuverdianu,kea,most speakers (no official language recorded),,False,
+CW,Curaçao,nl,Dutch,nld,official,,False,
+CX,Christmas Island,en,English,eng,official,,False,
+CY,Cyprus,el,Greek,ell,"official, most speakers",tr,True,several official languages
+CZ,Czechia,cs,Czech,ces,official,,False,
+DE,Germany,de,German,deu,official,,False,
+DG,Diego Garcia,,,,no language data,,False,
+DJ,Djibouti,ar,Arabic,ara,"official, most speakers",fr,True,several official languages
+DK,Denmark,da,Danish,dan,official,,False,
+DM,Dominica,en,English,eng,official,,False,
+DO,Dominican Republic,es,Spanish,spa,official,,False,
+DZ,Algeria,ar,Arabic,ara,"official, most speakers",kab,True,several official languages
+EC,Ecuador,es,Spanish,spa,official,,False,
+EE,Estonia,et,Estonian,est,official,,False,
+EG,Egypt,ar,Arabic,ara,official,,False,
+EH,Western Sahara,ar,Arabic,ara,official,,False,
+ER,Eritrea,ti,Tigrinya,tir,"de facto official, non-English preferred, most speakers",,False,
+ES,Spain,es,Spanish,spa,official,,False,
+ET,Ethiopia,am,Amharic,amh,override: Amharic is the federal working language,aa om so ti,False,
+FI,Finland,fi,Finnish,fin,"official, most speakers",sv,True,several official languages
+FJ,Fiji,hif,Fiji Hindi,hif,"official, non-English preferred, most speakers",en fj,True,several official languages; more English speakers recorded
+FK,Falkland Islands (Malvinas),en,English,eng,official,,False,
+FM,"Micronesia, Federated States of",en,English,eng,official,,False,
+FO,Faroe Islands,fo,Faroese,fao,official,,False,
+FR,France,fr,French,fra,official,,False,
+GA,Gabon,fr,French,fra,official,,False,
+GB,United Kingdom,en,English,eng,official,,False,
+GD,Grenada,en,English,eng,official,,False,
+GE,Georgia,ka,Georgian,kat,official,,False,
+GF,French Guiana,fr,French,fra,official,,False,
+GG,Guernsey,en,English,eng,official,,False,
+GH,Ghana,en,English,eng,official,,False,
+GI,Gibraltar,en,English,eng,official,,False,
+GL,Greenland,kl,Kalaallisut,kal,official,,False,
+GM,Gambia,en,English,eng,official,,False,
+GN,Guinea,fr,French,fra,official,,False,
+GP,Guadeloupe,fr,French,fra,official,,False,
+GQ,Equatorial Guinea,es,Spanish,spa,"official, most speakers",fr pt,True,several official languages
+GR,Greece,el,Greek,ell,official,,False,
+GS,South Georgia and the South Sandwich Islands,en,English,eng,most speakers (no official language recorded),,False,
+GT,Guatemala,es,Spanish,spa,official,,False,
+GU,Guam,ch,Chamorro,cha,official,,True,more English speakers recorded
+GW,Guinea-Bissau,ble,Balanta-Kentohe,ble,"most speakers (no official language recorded), most speakers",,False,
+GY,Guyana,en,English,eng,official,,False,
+HK,Hong Kong,en,English,eng,official,,False,
+HM,Heard Island and McDonald Islands,en,English,eng,most speakers (no official language recorded),,False,
+HN,Honduras,es,Spanish,spa,official,,False,
+HR,Croatia,sh,Serbo-Croatian,hbs,official,,False,
+HT,Haiti,ht,Haitian Creole,hat,"official, most speakers",fr,True,several official languages
+HU,Hungary,hu,Hungarian,hun,official,,False,
+ID,Indonesia,id,Indonesian,ind,official,,False,
+IE,Ireland,ga,Irish,gle,"official, non-English preferred",en,True,more English speakers recorded
+IL,Israel,he,Hebrew,heb,"official, most speakers",ar,True,several official languages
+IM,Isle of Man,gv,Manx,glv,"official, non-English preferred",en,True,more English speakers recorded
+IN,India,hi,Hindi,hin,"official, non-English preferred",en,False,
+IO,British Indian Ocean Territory,en,English,eng,official,,False,
+IQ,Iraq,ar,Arabic,ara,official,,False,
+IR,"Iran, Islamic Republic of",fa,Persian,fas,official,,False,
+IS,Iceland,is,Icelandic,isl,official,,False,
+IT,Italy,it,Italian,ita,official,,False,
+JE,Jersey,en,English,eng,official,,False,
+JM,Jamaica,en,English,eng,official,,False,
+JO,Jordan,ar,Arabic,ara,official,,False,
+JP,Japan,ja,Japanese,jpn,official,,False,
+KE,Kenya,sw,Swahili,swa,"official, non-English preferred",en,False,
+KG,Kyrgyzstan,ky,Kyrgyz,kir,override: Kyrgyz is the state language; Russian is official but not the state language,ru,False,
+KH,Cambodia,km,Khmer,khm,official,,False,
+KI,Kiribati,gil,Gilbertese,gil,"official, non-English preferred",en,True,more English speakers recorded
+KM,Comoros,wlc,Mwali Comorian,wlc,"official, most speakers",ar fr swb wni zdj,True,several official languages
+KN,Saint Kitts and Nevis,en,English,eng,official,,False,
+KP,"Korea, Democratic People's Republic of",ko,Korean,kor,official,,False,
+KR,"Korea, Republic of",ko,Korean,kor,official,,False,
+KW,Kuwait,ar,Arabic,ara,official,,False,
+KY,Cayman Islands,en,English,eng,official,,False,
+KZ,Kazakhstan,kk,Kazakh,kaz,override: Kazakh is the state language; Russian is official but not the state language,ru,False,
+LA,Lao People's Democratic Republic,lo,Lao,lao,official,,False,
+LB,Lebanon,ar,Arabic,ara,official,,False,
+LC,Saint Lucia,en,English,eng,official,,False,
+LI,Liechtenstein,de,German,deu,official,,False,
+LK,Sri Lanka,si,Sinhala,sin,"official, most speakers",ta,True,several official languages
+LR,Liberia,en,English,eng,official,,False,
+LS,Lesotho,st,Sesotho,sot,"official, non-English preferred",en,False,
+LT,Lithuania,lt,Lithuanian,lit,official,,False,
+LU,Luxembourg,lb,Luxembourgish,ltz,override: Luxembourgish is the national language,de fr,False,
+LV,Latvia,lv,Latvian,lav,official,,False,
+LY,Libya,ar,Arabic,ara,official,,False,
+MA,Morocco,ar,Arabic,ara,"official, most speakers",tzm,True,several official languages
+MC,Monaco,fr,French,fra,official,,False,
+MD,"Moldova, Republic of",ro,Romanian,ron,official,,False,
+ME,Montenegro,sh,Serbo-Croatian,hbs,official,,False,
+MF,Saint Martin (French part),fr,French,fra,official,,False,
+MG,Madagascar,mg,Malagasy,mlg,"official, most speakers",fr,True,several official languages
+MH,Marshall Islands,mh,Marshallese,mah,"official, non-English preferred",en,True,more English speakers recorded
+MK,North Macedonia,mk,Macedonian,mkd,"official, most speakers",sq,True,several official languages
+ML,Mali,bm,Bambara,bam,"official, most speakers",bbo boo boz bwq bze bzx dds dgb dti dto dts dtu dyi dym ff fr jod jud kao kfo kga kza man mey mxx myk mzj nfr plr sef seq sev snk spp tgw tmh xrb,True,several official languages
+MM,Myanmar,my,Myanmar (Burmese),mya,official,,False,
+MN,Mongolia,mn,Mongolian,mon,official,,False,
+MO,Macao,pt,Portuguese,por,official,,False,
+MP,Northern Mariana Islands,en,English,eng,de facto official,,False,
+MQ,Martinique,fr,French,fra,official,,False,
+MR,Mauritania,ar,Arabic,ara,official,,False,
+MS,Montserrat,en,English,eng,official,,False,
+MT,Malta,mt,Maltese,mlt,"official, non-English preferred",en,False,
+MU,Mauritius,fr,French,fra,"de facto official, non-English preferred",,True,more English speakers recorded
+MV,Maldives,dv,Dhivehi,div,official,,False,
+MW,Malawi,ny,Chichewa,nya,"official, non-English preferred",en,False,
+MX,Mexico,es,Spanish,spa,de facto official,,False,
+MY,Malaysia,ms,Malay,msa,official,,False,
+MZ,Mozambique,vmw,Makhuwa,vmw,"most speakers (no official language recorded), most speakers",,False,
+NA,Namibia,en,English,eng,official,,False,
+NC,New Caledonia,fr,French,fra,official,,False,
+NE,Niger,fr,French,fra,official,,False,
+NF,Norfolk Island,pih,Pitcairn-Norfolk,pih,"official, non-English preferred",en,True,more English speakers recorded
+NG,Nigeria,en,English,eng,official,,False,
+NI,Nicaragua,es,Spanish,spa,official,,False,
+NL,Netherlands,nl,Dutch,nld,official,,False,
+NO,Norway,no,Norwegian,nor,"official, most speakers",,False,
+NP,Nepal,ne,Nepali,nep,official,,False,
+NR,Nauru,na,Nauru,nau,"official, non-English preferred",en,True,more English speakers recorded
+NU,Niue,niu,Niuean,niu,"official, non-English preferred",en,False,
+NZ,New Zealand,mi,Maori,mri,official,,True,more English speakers recorded
+OM,Oman,ar,Arabic,ara,official,,False,
+PA,Panama,es,Spanish,spa,official,,False,
+PE,Peru,es,Spanish,spa,official,,False,
+PF,French Polynesia,fr,French,fra,"official, most speakers",ty,True,several official languages
+PG,Papua New Guinea,tpi,Tok Pisin,tpi,"official, non-English preferred, most speakers",en ho,True,several official languages
+PH,Philippines,fil,Filipino,fil,"official, non-English preferred",en,True,more English speakers recorded
+PK,Pakistan,ur,Urdu,urd,"official, non-English preferred",en,False,
+PL,Poland,pl,Polish,pol,official,,False,
+PM,Saint Pierre and Miquelon,fr,French,fra,official,,False,
+PN,Pitcairn,en,English,eng,official,,False,
+PR,Puerto Rico,es,Spanish,spa,official,,False,
+PS,"Palestine, State of",ar,Arabic,ara,official,,False,
+PT,Portugal,pt,Portuguese,por,official,,False,
+PW,Palau,pau,Palauan,pau,"official, non-English preferred",en,False,
+PY,Paraguay,gn,Guarani,grn,"official, most speakers",es,True,several official languages
+QA,Qatar,ar,Arabic,ara,official,,False,
+RE,Réunion,fr,French,fra,official,,False,
+RO,Romania,ro,Romanian,ron,official,,False,
+RS,Serbia,sh,Serbo-Croatian,hbs,official,,False,
+RU,Russian Federation,ru,Russian,rus,official,,False,
+RW,Rwanda,rw,Kinyarwanda,kin,"official, non-English preferred, most speakers",en fr sw,True,several official languages
+SA,Saudi Arabia,ar,Arabic,ara,official,,False,
+SB,Solomon Islands,en,English,eng,official,,False,
+SC,Seychelles,crs,Seselwa Creole French,crs,"official, non-English preferred, most speakers",en fr,True,several official languages
+SD,Sudan,ar,Arabic,ara,"official, non-English preferred",en,False,
+SE,Sweden,sv,Swedish,swe,official,,False,
+SG,Singapore,zh,Chinese,zho,"official, non-English preferred, most speakers",en ms ta,True,several official languages
+SH,"Saint Helena, Ascension and Tristan da Cunha",en,English,eng,official,,False,
+SI,Slovenia,sl,Slovenian,slv,official,,False,
+SJ,Svalbard and Jan Mayen,no,Norwegian,nor,official,,False,
+SK,Slovakia,sk,Slovak,slk,official,,False,
+SL,Sierra Leone,en,English,eng,official,,False,
+SM,San Marino,it,Italian,ita,official,,False,
+SN,Senegal,fr,French,fra,official,,False,
+SO,Somalia,so,Somali,som,"official, most speakers",ar,True,several official languages
+SR,Suriname,nl,Dutch,nld,official,,False,
+SS,South Sudan,en,English,eng,official,,False,
+ST,São Tomé and Príncipe,cri,Sãotomense,cri,"most speakers (no official language recorded), most speakers",,False,
+SV,El Salvador,es,Spanish,spa,official,,False,
+SX,Sint Maarten (Dutch part),nl,Dutch,nld,"official, non-English preferred",en,True,more English speakers recorded
+SY,Syrian Arab Republic,ar,Arabic,ara,official,,False,
+SZ,Eswatini,ss,Swati,ssw,"official, non-English preferred",en,True,more English speakers recorded
+TC,Turks and Caicos Islands,en,English,eng,official,,False,
+TD,Chad,fr,French,fra,"official, most speakers",ar,True,several official languages
+TF,French Southern Territories,fr,French,fra,most speakers (no official language recorded),,False,
+TG,Togo,fr,French,fra,official,,False,
+TH,Thailand,th,Thai,tha,official,,False,
+TJ,Tajikistan,tg,Tajik,tgk,official,,False,
+TK,Tokelau,tkl,Tokelau,tkl,"official, non-English preferred",en,False,
+TL,Timor-Leste,pt,Portuguese,por,"official, most speakers",tet,True,several official languages
+TM,Turkmenistan,tk,Turkmen,tuk,official,,False,
+TN,Tunisia,ar,Arabic,ara,official,,False,
+TO,Tonga,to,Tonga,ton,"official, non-English preferred",en,False,
+TR,Turkey,tr,Turkish,tur,official,,False,
+TT,Trinidad and Tobago,en,English,eng,official,,False,
+TV,Tuvalu,tvl,Tuvalu,tvl,"official, non-English preferred",en,False,
+TW,Taiwan,zh,Chinese,zho,"official, most speakers",,False,
+TZ,"Tanzania, United Republic of",sw,Swahili,swa,"official, non-English preferred",en,False,
+UA,Ukraine,uk,Ukrainian,ukr,official,,False,
+UG,Uganda,sw,Swahili,swa,"official, non-English preferred",en,False,
+UM,United States Minor Outlying Islands,en,English,eng,de facto official,,False,
+US,United States of America,en,English,eng,de facto official,,False,
+UY,Uruguay,es,Spanish,spa,official,,False,
+UZ,Uzbekistan,uz,Uzbek,uzb,official,,False,
+VA,Vatican City,it,Italian,ita,de facto official,,False,
+VC,Saint Vincent and the Grenadines,en,English,eng,official,,False,
+VE,"Venezuela, Bolivarian Republic of",es,Spanish,spa,official,,False,
+VG,"Virgin Islands, British",en,English,eng,official,,False,
+VI,"Virgin Islands, U.S.",en,English,eng,de facto official,,False,
+VN,Viet Nam,vi,Vietnamese,vie,official,,False,
+VU,Vanuatu,bi,Bislama,bis,"official, non-English preferred, most speakers",en fr,True,several official languages
+WF,Wallis and Futuna,fr,French,fra,official,,False,
+WS,Samoa,sm,Samoan,smo,"official, non-English preferred",en,False,
+YE,Yemen,ar,Arabic,ara,official,,False,
+YT,Mayotte,fr,French,fra,official,,False,
+ZA,South Africa,zu,Zulu,zul,override: Zulu is the most spoken home language among the official languages; the source lists only English as official,en,False,
+ZM,Zambia,en,English,eng,official,,False,
+ZW,Zimbabwe,sn,Shona,sna,"official, non-English preferred, most speakers",bwg dov en hio kck mxc nd ndc nmq ny seh st swk tn toi ts twl twx ve xh,True,several official languages

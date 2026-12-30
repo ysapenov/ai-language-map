@@ -1,0 +1,7 @@
+category,name,description,sort_order
+pretraining_adaptation,Pre-training and adaptation,"Training a model from scratch or continuing pre-training on the language, extending the tokenizer",1
+task_finetuning,Task fine-tuning,Instruction tuning or fine-tuning on a specific task in the language,2
+evaluation,Model evaluation,Evaluating existing models on the language without a new dataset,3
+dataset_benchmark,Dataset or benchmark,"Creating a corpus, annotation or test set for the language",4
+analysis,Analysis,"Tokenisation, bias, interpretability, cross-lingual transfer",5
+survey_other,Survey and other,"Surveys, tools, position papers",6
