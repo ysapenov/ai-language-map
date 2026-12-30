@@ -18,7 +18,7 @@ Status (Dec 30, 2026): skeleton built on draft data (dictionary pass plus the 50
 
 ## Country page (click on a country)
 - List of papers, newest first: date, title (link to the paper), venue, categories.
-- Month-by-month chart of papers since January 2020 (`dim_date`, empty months shown as zero). Papers with `date_type = year_only` are counted in the yearly total, and the chart says how many it leaves out.
+- Month-by-month chart of papers since January 2020 (`dim_date`, empty months shown as zero). Every paper has a month; the chart notes how many months are estimates (`issue_estimate`).
 - Breakdown by category.
 
 ## Method page

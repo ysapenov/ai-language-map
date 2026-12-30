@@ -52,7 +52,7 @@ function draw() {
       .on("mouseleave", () => { tip.style.display = "none"; })
       .on("click", (ev, d) => { if (summary.countries[d.properties.iso]) location.href = `country.html?c=${d.properties.iso}`; })
       .on("keydown", (ev, d) => { if (ev.key === "Enter") location.href = `country.html?c=${d.properties.iso}`; })
-      .append("title").text(d => d.properties.name)
+      .call(p => p.append("title").text(d => d.properties.name))
   ).attr("fill", d => fill(d.properties.iso));
   // legend: ramp with log ticks
   const max = d3.max(vals) || 10;

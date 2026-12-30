@@ -10,6 +10,7 @@ python pipeline/load_acl.py data/raw/acl-anthology "$DB"
 python pipeline/load_arxiv.py data/raw/arxiv "$DB"
 python pipeline/fill_paper_text_dates.py "$DB" data/raw/pdf_text
 python pipeline/fill_issue_event_dates.py "$DB" data/reference/event_dates.csv
+python pipeline/fill_journal_dates.py
 python pipeline/build_reference.py data/raw/url-nlp/linguameta data/raw/glottolog/languages.csv "$DB" data/reference
 python pipeline/build_model.py "$DB" .
 python pipeline/dictionary_tag.py "$DB" data/raw/url-nlp/linguameta .

@@ -13,7 +13,7 @@ Updated: 2026-12-30 (stage 5, second pass on the pilot)
 
 - Stage 2:
   - arXiv `cs.CL` 2020–2026: 112,447 entries; 32,625 matched to Anthology papers by title, 79,822 added as arXiv-only papers. Total 156,815 papers.
-  - Dates: 497 year-only Anthology papers dated from their first page, 5 from the volume title, 114 from STIL event dates; 126 remain year-only (journals that print no date).
+  - Dates: 497 year-only Anthology papers dated from their first page, 5 from the volume title, 114 from STIL event dates; 126 remained year-only (journals that print no date); on Dec 30 these got a month too: 83 from OpenAlex publication dates, 43 TAL papers estimated from their issue number (`pipeline/fill_journal_dates.py`).
   - Dictionary pass over all titles and abstracts: 43,918 language candidates in 26,989 papers, 377 languages; 21,143 of these papers also have a language-model or dataset keyword.
   - Hong Kong and Macao set to Chinese (owner's choice).
   - Known limits: English is under-counted (most English-only papers never name the language); a few alternative names can still be false hits. The Claude pass will settle both.

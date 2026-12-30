@@ -40,8 +40,8 @@ function draw() {
       tip.style.display = "block"; tip.style.left = ev.clientX + 12 + "px"; tip.style.top = ev.clientY + 12 + "px";
     })
     .on("mouseleave", () => { tip.style.display = "none"; });
-  const yo = papers.filter(p => p.date_type === "year_only").length;
-  document.getElementById("yearonly").textContent = yo ? `${yo} papers have only a year of publication and are not in the monthly chart.` : "";
+  const est = papers.filter(p => p.date_type === "issue_estimate").length;
+  document.getElementById("yearonly").textContent = est ? `For ${est} journal papers the month is estimated from the issue number.` : "";
   // categories
   const tagged = papers.filter(p => p.source === "claude");
   const cc = d3.rollup(tagged.flatMap(p => p.categories), v => v.length, k => k);

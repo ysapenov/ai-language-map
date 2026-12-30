@@ -49,9 +49,10 @@ Every paper has a `pub_date` (never empty) and a `date_type` that says where it 
 | `paper_text` | Date printed on the paper's first page, e.g. TACL "Published 1/2024" | First day of that month | 497 |
 | `event` | Dates of the conference, from [`event_dates.csv`](../data/reference/event_dates.csv) with sources (STIL 2023, 2024) | First day of the event | 114 |
 | `arxiv_submission` | arXiv preprints with no Anthology version: first submission date (v1) | That date | 79,822 |
-| `year_only` | Only the year is known (journals such as Dialogue & Discourse, TAL, NEJLT that print no date) | 1 January of that year | 126 |
+| `journal_publication` | Journal papers listed with a year only: publication date from OpenAlex (by DOI or exact title), when it names a real month | first of that month | 83 |
+| `issue_estimate` | Estimate for TAL issues, which carry no month in the Anthology, OpenAlex or Semantic Scholar: issue n of N that year → month 12·n/N (April, August, December for 3 issues) | first of that month | 43 |
 
-Charts are by month. `year_only` papers are counted in yearly totals and listed on country pages, and the monthly chart shows how many of them it leaves out.
+Charts are by month, and every paper has a month (owner's rule). `issue_estimate` is the only estimated type; the site can show it as such.
 
 ## Sources and de-duplication
 
