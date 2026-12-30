@@ -42,13 +42,14 @@ def main(lm_dir, glotto_csv, db, out_dir):
             "speakers": int(r["estimated_number_of_speakers"]) if r["estimated_number_of_speakers"] else None,
             "is_macrolanguage": r["is_macrolanguage"] == "True",
             "macrolanguage": r["macrolanguage_bcp_47_code"] or None,
+            "map_language": None,
             "latitude": float(g["Latitude"]) if g.get("Latitude") else None,
             "longitude": float(g["Longitude"]) if g.get("Longitude") else None,
             "family_glottocode": g.get("Family_ID") or None,
             "macroarea": g.get("Macroarea") or None,
         })
 
-    # --- language x country from the per-language JSON files
+    # --- language x country from the per-language JSON files (map_language is filled after macro() exists)
     lc = {}
     for f in sorted((lm_dir / "data").glob("*.json")):
         if f.name == "locales.json":
@@ -75,6 +76,17 @@ def main(lm_dir, glotto_csv, db, out_dir):
     countries = {m["locale"]["locale_code"].upper(): m["locale"]["locale_name"]
                  for m in locales if len(m["locale"]["locale_code"]) == 2 and m["locale"]["locale_code"].isalpha()}
 
+    groups = {}
+    gpath = out_dir / "language_groups.csv"
+    if gpath.exists():
+        for r in csv.DictReader(open(gpath, encoding="utf-8")):
+            groups[r["code"]] = r
+
+    reviewed = set()
+    rpath = out_dir / "country_reviews.csv"
+    if rpath.exists():
+        reviewed = {r["country"]: r["note"] for r in csv.DictReader(open(rpath, encoding="utf-8"))}
+
     overrides = {}
     ov_path = out_dir / "country_overrides.csv"
     if ov_path.exists():
@@ -86,6 +98,8 @@ def main(lm_dir, glotto_csv, db, out_dir):
     keep_individual = {"id"}
 
     def macro(code):
+        if code in groups:
+            return groups[code]["group"]
         if code in keep_individual:
             return code
         r = by_code.get(code) or {}
@@ -93,6 +107,9 @@ def main(lm_dir, glotto_csv, db, out_dir):
 
     def speakers_in(cc, code):
         return sum((e["speakers"] or 0) for e in per_country.get(cc, []) if macro(e["code"]) == code)
+
+    for l in langs:
+        l["map_language"] = macro(l["code"])
 
     per_country = defaultdict(list)
     for e in lc.values():
@@ -127,12 +144,13 @@ def main(lm_dir, glotto_csv, db, out_dir):
             "country": cc,
             "country_name": name,
             "language": code,
-            "language_name": (by_code.get(code) or {}).get("english_name") if code else None,
+            "language_name": next((g["group_name"] for g in groups.values() if g["group"] == code), None)
+                             or ((by_code.get(code) or {}).get("english_name") if code else None),
             "iso639_3": (by_code.get(code) or {}).get("iso_639_3_code") if code else None,
             "rule": rule,
             "other_official": " ".join(others),
-            "needs_review": bool(not ov and (n_official_non_en >= 2 or en_bigger)),
-            "review_reason": "" if ov else "; ".join(x for x in [
+            "needs_review": bool(not ov and cc not in reviewed and (n_official_non_en >= 2 or en_bigger)),
+            "review_reason": reviewed.get(cc, "") if (ov or cc in reviewed) else "; ".join(x for x in [
                 "several official languages" if n_official_non_en >= 2 else "",
                 "more English speakers recorded" if en_bigger else ""] if x),
         })

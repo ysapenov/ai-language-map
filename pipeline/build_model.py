@@ -48,7 +48,7 @@ def main(db, root):
     con.execute("""
         create or replace table dim_language as
         select code, iso639_3, glottocode, name, endonym, speakers, is_macrolanguage, macrolanguage,
-               case when code = 'id' then code else coalesce(macrolanguage, code) end as map_language,
+               map_language,
                latitude, longitude, family_glottocode, macroarea
         from languages
     """)

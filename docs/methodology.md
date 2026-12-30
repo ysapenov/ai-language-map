@@ -34,7 +34,9 @@ One language per country:
 3. Overrides where the constitution names a state language that differs from the result of rule 1, or the source data is incomplete: [`data/reference/country_overrides.csv`](../data/reference/country_overrides.csv) (e.g. Kazakhstan → Kazakh, Kyrgyzstan → Kyrgyz).
 4. Varieties roll up to their macrolanguage on the map (Egyptian, Moroccan Arabic → Arabic; Mandarin → Chinese). Indonesian is kept separate from Malay.
 
-`needs_review` in [`country_main_language.csv`](../data/reference/country_main_language.csv) marks countries with several official languages or more recorded English speakers than speakers of the chosen language; the project owner checks these.
+`needs_review` in [`country_main_language.csv`](../data/reference/country_main_language.csv) marks countries with several official languages or more recorded English speakers than speakers of the chosen language. The project owner reviewed all 48 such countries on 29 December 2026 ([`country_reviews.csv`](../data/reference/country_reviews.csv)): 8 were changed (Bolivia → Quechua, Central African Republic → Sango, Algeria → Kabyle, Fiji → Fijian, Comoros → Comorian, Mauritius → Mauritian Creole, French Polynesia → Tahitian, Timor-Leste → Tetum) and 40 kept.
+
+Comorian varieties (Ngazidja, Ndzwani, Maore, Mwali) have no ISO macrolanguage code and are grouped as one "Comorian" in [`language_groups.csv`](../data/reference/language_groups.csv).
 
 ## Dates
 

@@ -1,7 +1,7 @@
 country,country_name,language,language_name,iso639_3,rule,other_official,needs_review,review_reason
 AD,Andorra,ca,Catalan,cat,official,,False,
 AE,United Arab Emirates,ar,Arabic,ara,official,,False,
-AF,Afghanistan,fa,Persian,fas,"official, most speakers",ps,True,several official languages
+AF,Afghanistan,fa,Persian,fas,"official, most speakers",ps,False,Reviewed by the project owner on Dec 29 2026
 AG,Antigua and Barbuda,en,English,eng,official,,False,
 AI,Anguilla,en,English,eng,official,,False,
 AL,Albania,sq,Albanian,sqi,official,,False,
@@ -13,38 +13,38 @@ AR,Argentina,es,Spanish,spa,de facto official,,False,
 AS,American Samoa,en,English,eng,de facto official,,False,
 AT,Austria,de,German,deu,official,,False,
 AU,Australia,en,English,eng,de facto official,,False,
-AW,Aruba,nl,Dutch,nld,"official, most speakers",pap,True,several official languages
+AW,Aruba,nl,Dutch,nld,"official, most speakers",pap,False,Reviewed by the project owner on Dec 29 2026
 AX,Åland Islands,sv,Swedish,swe,official,,False,
 AZ,Azerbaijan,az,Azerbaijani,aze,official,,False,
 BA,Bosnia and Herzegovina,sh,Serbo-Croatian,hbs,"de facto official, most speakers",,False,
 BB,Barbados,en,English,eng,official,,False,
 BD,Bangladesh,bn,Bengali,ben,official,,False,
-BE,Belgium,nl,Dutch,nld,"official, most speakers",de fr,True,several official languages
+BE,Belgium,nl,Dutch,nld,"official, most speakers",de fr,False,Reviewed by the project owner on Dec 29 2026
 BF,Burkina Faso,fr,French,fra,official,,False,
 BG,Bulgaria,bg,Bulgarian,bul,official,,False,
 BH,Bahrain,ar,Arabic,ara,official,,False,
-BI,Burundi,rn,Rundi,run,"official, non-English preferred, most speakers",en fr,True,several official languages
+BI,Burundi,rn,Rundi,run,"official, non-English preferred, most speakers",en fr,False,Reviewed by the project owner on Dec 29 2026
 BJ,Benin,fr,French,fra,official,,False,
 BL,Saint Barthélemy,fr,French,fra,official,,False,
 BM,Bermuda,en,English,eng,official,,False,
 BN,Brunei Darussalam,ms,Malay,msa,official,,False,
-BO,"Bolivia, Plurinational State of",es,Spanish,spa,"official, most speakers",aro ay ayo brg cao cap cas cav caw cax caz cyb ese gn gyr ign ite ito jor kuq lec mcd mpd mtp mts mzp pcp pib psm puq qu rey srq swo tna tno tpj trn ure yaa yuq yuz ywn,True,several official languages
+BO,"Bolivia, Plurinational State of",qu,Quechua,que,override: Chosen by the project owner on review (Dec 29 2026),aro ay ayo brg cao cap cas cav caw cax caz cyb es ese gn gyr ign ite ito jor kuq lec mcd mpd mtp mts mzp pcp pib psm puq rey srq swo tna tno tpj trn ure yaa yuq yuz ywn,False,Reviewed by the project owner on Dec 29 2026
 BQ,"Bonaire, Sint Eustatius and Saba",nl,Dutch,nld,official,,False,
 BR,Brazil,pt,Portuguese,por,official,,False,
 BS,Bahamas,en,English,eng,official,,False,
 BT,Bhutan,dz,Dzongkha,dzo,official,,False,
 BV,Bouvet Island,no,Norwegian,nor,"most speakers (no official language recorded), most speakers",,False,
-BW,Botswana,tn,Tswana,tsn,"official, non-English preferred",en,True,more English speakers recorded
-BY,Belarus,be,Belarusian,bel,"official, most speakers",ru,True,several official languages
+BW,Botswana,tn,Tswana,tsn,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
+BY,Belarus,be,Belarusian,bel,"official, most speakers",ru,False,Reviewed by the project owner on Dec 29 2026
 BZ,Belize,en,English,eng,official,,False,
-CA,Canada,fr,French,fra,"official, non-English preferred",en,True,more English speakers recorded
+CA,Canada,fr,French,fra,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 CC,Cocos (Keeling) Islands,en,English,eng,de facto official,,False,
 CD,"Congo, the Democratic Republic of the",fr,French,fra,official,,False,
-CF,Central African Republic,fr,French,fra,"official, most speakers",sg,True,several official languages
+CF,Central African Republic,sg,Sango,sag,override: Chosen by the project owner on review (Dec 29 2026),fr,False,Reviewed by the project owner on Dec 29 2026
 CG,Congo,fr,French,fra,official,,False,
-CH,Switzerland,de,German,deu,"official, most speakers",fr it,True,several official languages
+CH,Switzerland,de,German,deu,"official, most speakers",fr it,False,Reviewed by the project owner on Dec 29 2026
 CI,Côte d'Ivoire,fr,French,fra,official,,False,
-CK,Cook Islands,rar,Rarotongan,rar,"official, non-English preferred, most speakers",en pkp pnh rkh,True,several official languages
+CK,Cook Islands,rar,Rarotongan,rar,"official, non-English preferred, most speakers",en pkp pnh rkh,False,Reviewed by the project owner on Dec 29 2026
 CL,Chile,es,Spanish,spa,official,,False,
 CM,Cameroon,fr,French,fra,"official, non-English preferred",en,False,
 CN,China,zh,Chinese,zho,"de facto official, most speakers",,False,
@@ -54,15 +54,15 @@ CU,Cuba,es,Spanish,spa,official,,False,
 CV,Cabo Verde,kea,Kabuverdianu,kea,most speakers (no official language recorded),,False,
 CW,Curaçao,nl,Dutch,nld,official,,False,
 CX,Christmas Island,en,English,eng,official,,False,
-CY,Cyprus,el,Greek,ell,"official, most speakers",tr,True,several official languages
+CY,Cyprus,el,Greek,ell,"official, most speakers",tr,False,Reviewed by the project owner on Dec 29 2026
 CZ,Czechia,cs,Czech,ces,official,,False,
 DE,Germany,de,German,deu,official,,False,
 DG,Diego Garcia,,,,no language data,,False,
-DJ,Djibouti,ar,Arabic,ara,"official, most speakers",fr,True,several official languages
+DJ,Djibouti,ar,Arabic,ara,"official, most speakers",fr,False,Reviewed by the project owner on Dec 29 2026
 DK,Denmark,da,Danish,dan,official,,False,
 DM,Dominica,en,English,eng,official,,False,
 DO,Dominican Republic,es,Spanish,spa,official,,False,
-DZ,Algeria,ar,Arabic,ara,"official, most speakers",kab,True,several official languages
+DZ,Algeria,kab,Kabyle,kab,override: Chosen by the project owner on review (Dec 29 2026),ar,False,Reviewed by the project owner on Dec 29 2026
 EC,Ecuador,es,Spanish,spa,official,,False,
 EE,Estonia,et,Estonian,est,official,,False,
 EG,Egypt,ar,Arabic,ara,official,,False,
@@ -70,8 +70,8 @@ EH,Western Sahara,ar,Arabic,ara,official,,False,
 ER,Eritrea,ti,Tigrinya,tir,"de facto official, non-English preferred, most speakers",,False,
 ES,Spain,es,Spanish,spa,official,,False,
 ET,Ethiopia,am,Amharic,amh,override: Amharic is the federal working language,aa om so ti,False,
-FI,Finland,fi,Finnish,fin,"official, most speakers",sv,True,several official languages
-FJ,Fiji,hif,Fiji Hindi,hif,"official, non-English preferred, most speakers",en fj,True,several official languages; more English speakers recorded
+FI,Finland,fi,Finnish,fin,"official, most speakers",sv,False,Reviewed by the project owner on Dec 29 2026
+FJ,Fiji,fj,Fijian,fij,override: Chosen by the project owner on review (Dec 29 2026),en hif,False,Reviewed by the project owner on Dec 29 2026
 FK,Falkland Islands (Malvinas),en,English,eng,official,,False,
 FM,"Micronesia, Federated States of",en,English,eng,official,,False,
 FO,Faroe Islands,fo,Faroese,fao,official,,False,
@@ -88,23 +88,23 @@ GL,Greenland,kl,Kalaallisut,kal,official,,False,
 GM,Gambia,en,English,eng,official,,False,
 GN,Guinea,fr,French,fra,official,,False,
 GP,Guadeloupe,fr,French,fra,official,,False,
-GQ,Equatorial Guinea,es,Spanish,spa,"official, most speakers",fr pt,True,several official languages
+GQ,Equatorial Guinea,es,Spanish,spa,"official, most speakers",fr pt,False,Reviewed by the project owner on Dec 29 2026
 GR,Greece,el,Greek,ell,official,,False,
 GS,South Georgia and the South Sandwich Islands,en,English,eng,most speakers (no official language recorded),,False,
 GT,Guatemala,es,Spanish,spa,official,,False,
-GU,Guam,ch,Chamorro,cha,official,,True,more English speakers recorded
+GU,Guam,ch,Chamorro,cha,official,,False,Reviewed by the project owner on Dec 29 2026
 GW,Guinea-Bissau,ble,Balanta-Kentohe,ble,"most speakers (no official language recorded), most speakers",,False,
 GY,Guyana,en,English,eng,official,,False,
 HK,Hong Kong,en,English,eng,official,,False,
 HM,Heard Island and McDonald Islands,en,English,eng,most speakers (no official language recorded),,False,
 HN,Honduras,es,Spanish,spa,official,,False,
 HR,Croatia,sh,Serbo-Croatian,hbs,official,,False,
-HT,Haiti,ht,Haitian Creole,hat,"official, most speakers",fr,True,several official languages
+HT,Haiti,ht,Haitian Creole,hat,"official, most speakers",fr,False,Reviewed by the project owner on Dec 29 2026
 HU,Hungary,hu,Hungarian,hun,official,,False,
 ID,Indonesia,id,Indonesian,ind,official,,False,
-IE,Ireland,ga,Irish,gle,"official, non-English preferred",en,True,more English speakers recorded
-IL,Israel,he,Hebrew,heb,"official, most speakers",ar,True,several official languages
-IM,Isle of Man,gv,Manx,glv,"official, non-English preferred",en,True,more English speakers recorded
+IE,Ireland,ga,Irish,gle,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
+IL,Israel,he,Hebrew,heb,"official, most speakers",ar,False,Reviewed by the project owner on Dec 29 2026
+IM,Isle of Man,gv,Manx,glv,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 IN,India,hi,Hindi,hin,"official, non-English preferred",en,False,
 IO,British Indian Ocean Territory,en,English,eng,official,,False,
 IQ,Iraq,ar,Arabic,ara,official,,False,
@@ -118,8 +118,8 @@ JP,Japan,ja,Japanese,jpn,official,,False,
 KE,Kenya,sw,Swahili,swa,"official, non-English preferred",en,False,
 KG,Kyrgyzstan,ky,Kyrgyz,kir,override: Kyrgyz is the state language; Russian is official but not the state language,ru,False,
 KH,Cambodia,km,Khmer,khm,official,,False,
-KI,Kiribati,gil,Gilbertese,gil,"official, non-English preferred",en,True,more English speakers recorded
-KM,Comoros,wlc,Mwali Comorian,wlc,"official, most speakers",ar fr swb wni zdj,True,several official languages
+KI,Kiribati,gil,Gilbertese,gil,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
+KM,Comoros,comorian,Comorian,,override: Chosen by the project owner on review (Dec 29 2026); all Comorian varieties together,ar fr,False,Reviewed by the project owner on Dec 29 2026
 KN,Saint Kitts and Nevis,en,English,eng,official,,False,
 KP,"Korea, Democratic People's Republic of",ko,Korean,kor,official,,False,
 KR,"Korea, Republic of",ko,Korean,kor,official,,False,
@@ -130,22 +130,22 @@ LA,Lao People's Democratic Republic,lo,Lao,lao,official,,False,
 LB,Lebanon,ar,Arabic,ara,official,,False,
 LC,Saint Lucia,en,English,eng,official,,False,
 LI,Liechtenstein,de,German,deu,official,,False,
-LK,Sri Lanka,si,Sinhala,sin,"official, most speakers",ta,True,several official languages
+LK,Sri Lanka,si,Sinhala,sin,"official, most speakers",ta,False,Reviewed by the project owner on Dec 29 2026
 LR,Liberia,en,English,eng,official,,False,
 LS,Lesotho,st,Sesotho,sot,"official, non-English preferred",en,False,
 LT,Lithuania,lt,Lithuanian,lit,official,,False,
 LU,Luxembourg,lb,Luxembourgish,ltz,override: Luxembourgish is the national language,de fr,False,
 LV,Latvia,lv,Latvian,lav,official,,False,
 LY,Libya,ar,Arabic,ara,official,,False,
-MA,Morocco,ar,Arabic,ara,"official, most speakers",tzm,True,several official languages
+MA,Morocco,ar,Arabic,ara,"official, most speakers",tzm,False,Reviewed by the project owner on Dec 29 2026
 MC,Monaco,fr,French,fra,official,,False,
 MD,"Moldova, Republic of",ro,Romanian,ron,official,,False,
 ME,Montenegro,sh,Serbo-Croatian,hbs,official,,False,
 MF,Saint Martin (French part),fr,French,fra,official,,False,
-MG,Madagascar,mg,Malagasy,mlg,"official, most speakers",fr,True,several official languages
-MH,Marshall Islands,mh,Marshallese,mah,"official, non-English preferred",en,True,more English speakers recorded
-MK,North Macedonia,mk,Macedonian,mkd,"official, most speakers",sq,True,several official languages
-ML,Mali,bm,Bambara,bam,"official, most speakers",bbo boo boz bwq bze bzx dds dgb dti dto dts dtu dyi dym ff fr jod jud kao kfo kga kza man mey mxx myk mzj nfr plr sef seq sev snk spp tgw tmh xrb,True,several official languages
+MG,Madagascar,mg,Malagasy,mlg,"official, most speakers",fr,False,Reviewed by the project owner on Dec 29 2026
+MH,Marshall Islands,mh,Marshallese,mah,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
+MK,North Macedonia,mk,Macedonian,mkd,"official, most speakers",sq,False,Reviewed by the project owner on Dec 29 2026
+ML,Mali,bm,Bambara,bam,"official, most speakers",bbo boo boz bwq bze bzx dds dgb dti dto dts dtu dyi dym ff fr jod jud kao kfo kga kza man mey mxx myk mzj nfr plr sef seq sev snk spp tgw tmh xrb,False,Reviewed by the project owner on Dec 29 2026
 MM,Myanmar,my,Myanmar (Burmese),mya,official,,False,
 MN,Mongolia,mn,Mongolian,mon,official,,False,
 MO,Macao,pt,Portuguese,por,official,,False,
@@ -154,7 +154,7 @@ MQ,Martinique,fr,French,fra,official,,False,
 MR,Mauritania,ar,Arabic,ara,official,,False,
 MS,Montserrat,en,English,eng,official,,False,
 MT,Malta,mt,Maltese,mlt,"official, non-English preferred",en,False,
-MU,Mauritius,fr,French,fra,"de facto official, non-English preferred",,True,more English speakers recorded
+MU,Mauritius,mfe,Morisyen,mfe,override: Chosen by the project owner on review (Dec 29 2026),,False,Reviewed by the project owner on Dec 29 2026
 MV,Maldives,dv,Dhivehi,div,official,,False,
 MW,Malawi,ny,Chichewa,nya,"official, non-English preferred",en,False,
 MX,Mexico,es,Spanish,spa,de facto official,,False,
@@ -163,21 +163,21 @@ MZ,Mozambique,vmw,Makhuwa,vmw,"most speakers (no official language recorded), mo
 NA,Namibia,en,English,eng,official,,False,
 NC,New Caledonia,fr,French,fra,official,,False,
 NE,Niger,fr,French,fra,official,,False,
-NF,Norfolk Island,pih,Pitcairn-Norfolk,pih,"official, non-English preferred",en,True,more English speakers recorded
+NF,Norfolk Island,pih,Pitcairn-Norfolk,pih,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 NG,Nigeria,en,English,eng,official,,False,
 NI,Nicaragua,es,Spanish,spa,official,,False,
 NL,Netherlands,nl,Dutch,nld,official,,False,
 NO,Norway,no,Norwegian,nor,"official, most speakers",,False,
 NP,Nepal,ne,Nepali,nep,official,,False,
-NR,Nauru,na,Nauru,nau,"official, non-English preferred",en,True,more English speakers recorded
+NR,Nauru,na,Nauru,nau,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 NU,Niue,niu,Niuean,niu,"official, non-English preferred",en,False,
-NZ,New Zealand,mi,Maori,mri,official,,True,more English speakers recorded
+NZ,New Zealand,mi,Maori,mri,official,,False,Reviewed by the project owner on Dec 29 2026
 OM,Oman,ar,Arabic,ara,official,,False,
 PA,Panama,es,Spanish,spa,official,,False,
 PE,Peru,es,Spanish,spa,official,,False,
-PF,French Polynesia,fr,French,fra,"official, most speakers",ty,True,several official languages
-PG,Papua New Guinea,tpi,Tok Pisin,tpi,"official, non-English preferred, most speakers",en ho,True,several official languages
-PH,Philippines,fil,Filipino,fil,"official, non-English preferred",en,True,more English speakers recorded
+PF,French Polynesia,ty,Tahitian,tah,override: Chosen by the project owner on review (Dec 29 2026),fr,False,Reviewed by the project owner on Dec 29 2026
+PG,Papua New Guinea,tpi,Tok Pisin,tpi,"official, non-English preferred, most speakers",en ho,False,Reviewed by the project owner on Dec 29 2026
+PH,Philippines,fil,Filipino,fil,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 PK,Pakistan,ur,Urdu,urd,"official, non-English preferred",en,False,
 PL,Poland,pl,Polish,pol,official,,False,
 PM,Saint Pierre and Miquelon,fr,French,fra,official,,False,
@@ -186,19 +186,19 @@ PR,Puerto Rico,es,Spanish,spa,official,,False,
 PS,"Palestine, State of",ar,Arabic,ara,official,,False,
 PT,Portugal,pt,Portuguese,por,official,,False,
 PW,Palau,pau,Palauan,pau,"official, non-English preferred",en,False,
-PY,Paraguay,gn,Guarani,grn,"official, most speakers",es,True,several official languages
+PY,Paraguay,gn,Guarani,grn,"official, most speakers",es,False,Reviewed by the project owner on Dec 29 2026
 QA,Qatar,ar,Arabic,ara,official,,False,
 RE,Réunion,fr,French,fra,official,,False,
 RO,Romania,ro,Romanian,ron,official,,False,
 RS,Serbia,sh,Serbo-Croatian,hbs,official,,False,
 RU,Russian Federation,ru,Russian,rus,official,,False,
-RW,Rwanda,rw,Kinyarwanda,kin,"official, non-English preferred, most speakers",en fr sw,True,several official languages
+RW,Rwanda,rw,Kinyarwanda,kin,"official, non-English preferred, most speakers",en fr sw,False,Reviewed by the project owner on Dec 29 2026
 SA,Saudi Arabia,ar,Arabic,ara,official,,False,
 SB,Solomon Islands,en,English,eng,official,,False,
-SC,Seychelles,crs,Seselwa Creole French,crs,"official, non-English preferred, most speakers",en fr,True,several official languages
+SC,Seychelles,crs,Seselwa Creole French,crs,"official, non-English preferred, most speakers",en fr,False,Reviewed by the project owner on Dec 29 2026
 SD,Sudan,ar,Arabic,ara,"official, non-English preferred",en,False,
 SE,Sweden,sv,Swedish,swe,official,,False,
-SG,Singapore,zh,Chinese,zho,"official, non-English preferred, most speakers",en ms ta,True,several official languages
+SG,Singapore,zh,Chinese,zho,"official, non-English preferred, most speakers",en ms ta,False,Reviewed by the project owner on Dec 29 2026
 SH,"Saint Helena, Ascension and Tristan da Cunha",en,English,eng,official,,False,
 SI,Slovenia,sl,Slovenian,slv,official,,False,
 SJ,Svalbard and Jan Mayen,no,Norwegian,nor,official,,False,
@@ -206,22 +206,22 @@ SK,Slovakia,sk,Slovak,slk,official,,False,
 SL,Sierra Leone,en,English,eng,official,,False,
 SM,San Marino,it,Italian,ita,official,,False,
 SN,Senegal,fr,French,fra,official,,False,
-SO,Somalia,so,Somali,som,"official, most speakers",ar,True,several official languages
+SO,Somalia,so,Somali,som,"official, most speakers",ar,False,Reviewed by the project owner on Dec 29 2026
 SR,Suriname,nl,Dutch,nld,official,,False,
 SS,South Sudan,en,English,eng,official,,False,
 ST,São Tomé and Príncipe,cri,Sãotomense,cri,"most speakers (no official language recorded), most speakers",,False,
 SV,El Salvador,es,Spanish,spa,official,,False,
-SX,Sint Maarten (Dutch part),nl,Dutch,nld,"official, non-English preferred",en,True,more English speakers recorded
+SX,Sint Maarten (Dutch part),nl,Dutch,nld,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 SY,Syrian Arab Republic,ar,Arabic,ara,official,,False,
-SZ,Eswatini,ss,Swati,ssw,"official, non-English preferred",en,True,more English speakers recorded
+SZ,Eswatini,ss,Swati,ssw,"official, non-English preferred",en,False,Reviewed by the project owner on Dec 29 2026
 TC,Turks and Caicos Islands,en,English,eng,official,,False,
-TD,Chad,fr,French,fra,"official, most speakers",ar,True,several official languages
+TD,Chad,fr,French,fra,"official, most speakers",ar,False,Reviewed by the project owner on Dec 29 2026
 TF,French Southern Territories,fr,French,fra,most speakers (no official language recorded),,False,
 TG,Togo,fr,French,fra,official,,False,
 TH,Thailand,th,Thai,tha,official,,False,
 TJ,Tajikistan,tg,Tajik,tgk,official,,False,
 TK,Tokelau,tkl,Tokelau,tkl,"official, non-English preferred",en,False,
-TL,Timor-Leste,pt,Portuguese,por,"official, most speakers",tet,True,several official languages
+TL,Timor-Leste,tet,Tetum,tet,override: Chosen by the project owner on review (Dec 29 2026),pt,False,Reviewed by the project owner on Dec 29 2026
 TM,Turkmenistan,tk,Turkmen,tuk,official,,False,
 TN,Tunisia,ar,Arabic,ara,official,,False,
 TO,Tonga,to,Tonga,ton,"official, non-English preferred",en,False,
@@ -242,11 +242,11 @@ VE,"Venezuela, Bolivarian Republic of",es,Spanish,spa,official,,False,
 VG,"Virgin Islands, British",en,English,eng,official,,False,
 VI,"Virgin Islands, U.S.",en,English,eng,de facto official,,False,
 VN,Viet Nam,vi,Vietnamese,vie,official,,False,
-VU,Vanuatu,bi,Bislama,bis,"official, non-English preferred, most speakers",en fr,True,several official languages
+VU,Vanuatu,bi,Bislama,bis,"official, non-English preferred, most speakers",en fr,False,Reviewed by the project owner on Dec 29 2026
 WF,Wallis and Futuna,fr,French,fra,official,,False,
 WS,Samoa,sm,Samoan,smo,"official, non-English preferred",en,False,
 YE,Yemen,ar,Arabic,ara,official,,False,
 YT,Mayotte,fr,French,fra,official,,False,
 ZA,South Africa,zu,Zulu,zul,override: Zulu is the most spoken home language among the official languages; the source lists only English as official,en,False,
 ZM,Zambia,en,English,eng,official,,False,
-ZW,Zimbabwe,sn,Shona,sna,"official, non-English preferred, most speakers",bwg dov en hio kck mxc nd ndc nmq ny seh st swk tn toi ts twl twx ve xh,True,several official languages
+ZW,Zimbabwe,sn,Shona,sna,"official, non-English preferred, most speakers",bwg dov en hio kck mxc nd ndc nmq ny seh st swk tn toi ts twl twx ve xh,False,Reviewed by the project owner on Dec 29 2026
