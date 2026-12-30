@@ -14,7 +14,7 @@ const count = c => !c ? 0 : gen.checked && few.checked ? c.filtered.gen_few
   : gen.checked ? c.filtered.gen : few.checked ? c.filtered.few : c.papers;
 
 // red -> yellow -> green (owner's choice): red = fewest papers, green = most.
-// Quantile bins, so each colour covers about the same number of countries.
+// Quantile bins over distinct counts (about the same number of state languages per colour).
 const RAMP = ["#d73027", "#fc8d59", "#fee08b", "#ffffbf", "#d9ef8b", "#91cf60", "#1a9850"];
 const width = 960, height = 500;
 const proj = d3.geoNaturalEarth1().fitSize([width, height], world);
@@ -39,7 +39,9 @@ function tooltipHtml(iso, name) {
 
 function draw() {
   const vals = Object.values(summary.countries).map(count).filter(v => v > 0);
-  const color = d3.scaleQuantile().domain(vals.length ? vals : [1]).range(RAMP);
+  // bins over distinct counts, so the ~60 countries that share English don't squeeze the scale
+  const uniq = [...new Set(vals)];
+  const color = d3.scaleQuantile().domain(uniq.length ? uniq : [1]).range(RAMP);
   const fill = iso => { const v = count(summary.countries[iso]); return v > 0 ? color(v) : "var(--nodata)"; };
   svg.selectAll("path.country").data(world.features, d => d.properties.iso).join(
     enter => enter.append("path").attr("class", "country").attr("d", path).attr("tabindex", 0)
