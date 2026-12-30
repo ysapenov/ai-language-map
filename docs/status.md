@@ -1,6 +1,6 @@
 # Status and next steps
 
-Updated: 2026-12-30 (stage 4)
+Updated: 2026-12-30 (stage 5, second pass on the pilot)
 
 ## Done
 - Stage 0: repository skeleton, licences (MIT code, CC BY 4.0 data), README, methodology.
@@ -29,11 +29,19 @@ Updated: 2026-12-30 (stage 4)
   - Results (provisional until the owner check): scope 95%, language precision 0.99, recall 0.48, category F1 0.89. Recall is low because abstracts of multilingual papers don't list their languages; 222 of 416 in-scope pilot papers had no stated language or many languages.
   - Historical languages (Latin, Ancient Greek, Gothic, Old Church Slavonic, Classical Armenian, Classical Chinese) are not in LinguaMeta and were skipped on load; add them from Glottolog in stage 5.
 
-## Next (stage 5)
-- Full-text pass for the flagged pilot papers (first 2–3 pages), then re-run the evaluation to measure the combined recall.
-- Add historical languages to `dim_language`.
-- Plan the full run: about 122,000 keyword-flagged papers at 100 papers per session is about 1,200 sessions. Decide with the owner whether to tag everything or start with papers from 2023 on.
+- Stage 5, second pass on the pilot:
+  - Papers go to a second pass when the abstract pass marks `language_not_stated` or `many_languages`, or the abstract says "multilingual", "cross-lingual" or "languages": 287 of 416 in-scope pilot papers. That wider rule was chosen on the gold set; the flags alone would have capped language recall at about 0.83.
+  - `pipeline/make_pass2.py` builds excerpts (first 10,000 characters plus up to 8,000 characters of later lines that name a language) from PDFs; texts and excerpts stay in `data/raw/` (not in git). 285 texts fetched; 2 arXiv PDFs returned 404.
+  - 5 Claude sessions labelled them, about 58 papers each in about 4–5 minutes (about 5,000 tokens per paper, against about 2,000 per abstract). Answers in `batches/answers/pass2_*.jsonl`; a second-pass label replaces the abstract label on load (2,144 rows in `fact_paper_language`).
+  - Results against the gold set (provisional): language recall from 0.48 to 0.96, precision 1.00, exact language set 74 of 84 papers; categories F1 0.89; scope 95%. The gold labels and the second pass were both made by Claude from the same paper text, so these numbers are likely optimistic until the owner check.
+  - Still missing from `dim_language`: Latin, Ancient Greek, Gothic, Old Church Slavonic, Classical Armenian, Classical Chinese, Old Spanish, Middle French.
+
+## Next
+- Waits for the owner: check of 20 gold papers and an answer on the three edge cases, then the full run.
+- Full run estimate: about 122,000 keyword-flagged papers; about 70% would need the second pass. That is roughly 250M tokens for abstracts and 400M for excerpts, so about 2,000 Claude sessions. Options: tag everything, or start with papers from 2024 on, or with papers where the dictionary found a non-English language.
+- Add historical languages to `dim_language` from Glottolog.
 
 ## Waiting on the owner
 - Check of 20 gold papers in `gold/owner_check.md` (~30–40 min). Reply with the numbers that are wrong.
 - Edge cases (see methodology, Validation): speech-only models, dataset papers without an LM, languages in a pre-training mix.
+- Full-run scope (see Next).

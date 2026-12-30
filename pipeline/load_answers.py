@@ -53,11 +53,16 @@ def main(paths):
     for p in paths:
         p = pathlib.Path(p)
         batch = ROOT / "batches" / p.name
+        if not batch.exists():  # second-pass batches hold full-text excerpts and stay out of git
+            batch = ROOT / "data/raw/pass2/batches" / p.name
         batch_ids = [json.loads(l)["paper_id"] for l in open(batch)]
         ans = [json.loads(l) for l in open(p)]
         errs += validate(ans, batch_ids, p.name)
         batch_id = p.stem
         con.execute("delete from fact_paper_language where batch_id = ?", [batch_id])
+        if batch_id.startswith("pass2_"):  # a full-text label replaces the abstract label
+            con.executemany("delete from fact_paper_language where paper_id = ? and batch_id like 'pilot_%'",
+                            [[a["paper_id"]] for a in ans])
         for a in ans:
             if not a.get("in_scope"):
                 continue
@@ -85,5 +90,7 @@ def main(paths):
 
 
 if __name__ == "__main__":
-    args = sys.argv[1:] or sorted(glob.glob(str(ROOT / "batches/answers/*.jsonl")))
+    # pilot_ (abstract pass) first, then pass2_ (full text), so the second pass wins
+    args = sys.argv[1:] or sorted(glob.glob(str(ROOT / "batches/answers/pilot_*.jsonl"))) + \
+        sorted(glob.glob(str(ROOT / "batches/answers/pass2_*.jsonl")))
     sys.exit(main(args))

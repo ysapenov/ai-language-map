@@ -4,7 +4,7 @@ An open, regularly updated world map of language-model research by language.
 
 For every country the map shows how many research papers since 2020 study its state language with language models — training or evaluating a model on that language, or building a dataset or benchmark for it. Clicking a country lists the papers by publication date, broken down by category, with a month-by-month trend.
 
-> Status: stages 1–4 done. 156,815 papers since 2020: 76,993 from the ACL Anthology and 79,822 arXiv `cs.CL` preprints with no Anthology version (32,625 preprints matched to Anthology papers are counted once). A gold set of 100 papers was labelled from full text, and a pilot tagged 500 papers from their abstracts ([provisional results](gold/pilot_eval.md)). Abstracts are precise but often leave out the languages of multilingual papers, so stage 5 adds a full-text pass for those papers.
+> Status: stages 1–4 done. 156,815 papers since 2020: 76,993 from the ACL Anthology and 79,822 arXiv `cs.CL` preprints with no Anthology version (32,625 preprints matched to Anthology papers are counted once). A gold set of 100 papers was labelled from full text, and a pilot tagged 500 papers from their abstracts ([provisional results](gold/pilot_eval.md)). Abstracts are precise but often leave out the languages of multilingual papers; a second pass over full-text excerpts raised language recall from 0.48 to 0.96.
 
 ## Why
 

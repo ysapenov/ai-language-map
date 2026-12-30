@@ -27,19 +27,7 @@ def prf(tp, fp, fn):
     return p, r, f
 
 
-def main():
-    gold = load([ROOT / "gold/gold.jsonl"])
-    pred = load(sorted(glob.glob(str(ROOT / "batches/answers/*.jsonl"))))
-    con = duckdb.connect(str(DB), read_only=True)
-    to_map = {}
-    for code, iso, mp in con.execute("select code, iso639_3, map_language from dim_language").fetchall():
-        for k in (code, iso):
-            if k:
-                to_map.setdefault(k, mp or code)
-    # varieties that should fold into one map language even when not in LinguaMeta
-    fold = {"acx": "ar", "afb": "ar", "aeb": "ar", "arz": "ar", "ary": "ar", "apc": "ar",
-            "cmn": "zh", "yue": "zh", "lzh": "zh"}
-
+def report(gold, pred, to_map, fold, title):
     def langs(a, level):
         s = set()
         for l in a.get("languages", []):
@@ -55,9 +43,8 @@ def main():
     n = len(ids)
     scope_ok = sum(gold[i]["in_scope"] == pred[i]["in_scope"] for i in ids)
     both = [i for i in ids if gold[i]["in_scope"] and pred[i]["in_scope"]]
-    lines = [f"# Pilot evaluation (provisional)", "",
-             f"Abstract-only tags vs full-text gold labels, {n} papers. "
-             "Provisional until the owner check of 20 gold papers is done.", ""]
+    lines = [f"## {title}", "",
+             f"Claude tags vs full-text gold labels, {n} papers.", ""]
     lines.append(f"- **In scope:** {scope_ok}/{n} agree ({scope_ok/n:.0%}).")
     for level in ("code", "map"):
         tp = fp = fn = exact = 0
@@ -91,14 +78,37 @@ def main():
     gen = sum(gold[i]["generative_llm"] == pred[i]["generative_llm"] for i in both)
     lines.append(f"- **Generative LLM flag:** {gen}/{len(both)} agree.")
     lns = sum(bool(pred[i].get("language_not_stated")) for i in both)
-    lines.append(f"- **Language not stated in abstract:** {lns}/{len(both)} in-scope papers "
-                 "(the full text was needed to find the language).")
+    lines.append(f"- **Language still not stated:** {lns}/{len(both)} in-scope papers.")
     lines.append("")
-    lines.append("## Disagreements on scope")
+    lines.append("Disagreements on scope:")
     for i in ids:
         if gold[i]["in_scope"] != pred[i]["in_scope"]:
             lines.append(f"- {i}: gold {gold[i]['in_scope']}, abstract {pred[i]['in_scope']} "
                          f"({gold[i].get('title','')[:80]})")
+    return lines
+
+
+def main():
+    gold = load([ROOT / "gold/gold.jsonl"])
+    pred1 = load(sorted(glob.glob(str(ROOT / "batches/answers/pilot_*.jsonl"))))
+    pred = dict(pred1)
+    pred.update(load(sorted(glob.glob(str(ROOT / "batches/answers/pass2_*.jsonl")))))
+    con = duckdb.connect(str(DB), read_only=True)
+    to_map = {}
+    for code, iso, mp in con.execute("select code, iso639_3, map_language from dim_language").fetchall():
+        for k in (code, iso):
+            if k:
+                to_map.setdefault(k, mp or code)
+    # varieties that should fold into one map language even when not in LinguaMeta
+    fold = {"acx": "ar", "afb": "ar", "aeb": "ar", "arz": "ar", "ary": "ar", "apc": "ar",
+            "cmn": "zh", "yue": "zh", "lzh": "zh"}
+
+    head = ["# Pilot evaluation (provisional)", "",
+            "Provisional until the owner has checked 20 gold papers (gold/owner_check.md). "
+            "Gold labels come from full texts.", ""]
+    lines = head + report(gold, pred1, to_map, fold, "Abstract pass only")
+    lines += [""] + report(gold, pred, to_map, fold,
+                           "Abstract pass + full-text second pass (papers whose abstract doesn't list languages)")
     txt = "\n".join(lines) + "\n"
     (ROOT / "gold/pilot_eval.md").write_text(txt)
     print(txt)
