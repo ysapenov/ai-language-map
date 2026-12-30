@@ -1,6 +1,6 @@
 // Category slicer shared by the map and the Languages page. Papers are recounted in the
 // browser from data/papers_index.json: [category bitmask, generative 0/1, number of languages, language indexes].
-import { CAT_LABELS, escapeHtml } from "./common.js?v=202612302220";
+import { CAT_LABELS, escapeHtml } from "./common.js?v=202612302231";
 
 export async function loadIndex() {
   return fetch("data/papers_index.json", { cache: "no-cache" }).then(r => r.json());

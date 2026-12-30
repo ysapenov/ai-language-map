@@ -1,5 +1,5 @@
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612302220";
-import { loadIndex, mountSlicer, tally } from "./slicer.js?v=202612302220";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612302231";
+import { loadIndex, mountSlicer, tally } from "./slicer.js?v=202612302231";
 
 document.getElementById("hdr").innerHTML = header("Languages");
 const [data, summary, index] = await Promise.all([

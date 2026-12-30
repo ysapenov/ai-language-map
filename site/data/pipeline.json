@@ -29,8 +29,8 @@
   "with_language": 29393
  },
  "abstract_pass": {
-  "tagged": 18771,
-  "in_scope": 16110
+  "tagged": 19371,
+  "in_scope": 16403
  },
  "second_pass": {
   "narrow": 947,
@@ -41,7 +41,7 @@
   "reviewed": 2474,
   "removed": 136
  },
- "on_map": 15587,
+ "on_map": 15671,
  "eval": {
   "abstract": {
    "lang_p": 0.99,
