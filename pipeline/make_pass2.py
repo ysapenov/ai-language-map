@@ -6,7 +6,8 @@ an excerpt: the first 10,000 characters of the text plus up to 8,000 characters 
 that name a language or the word "language". Batches go to data/raw/pass2/batches/ (git-ignored,
 because excerpts are full-text extracts); answers go to batches/answers/pass2_XXXX.jsonl.
 
-Usage: python pipeline/make_pass2.py <selected.csv> [batch size]
+Usage: python pipeline/make_pass2.py <selected.csv> [batch size] [prefix, default pass2]
+       Papers without a text yet are skipped; batches already written are not rewritten.
 """
 import csv, glob, json, re, sys, pathlib
 import duckdb
@@ -36,11 +37,13 @@ def excerpt(text, pat):
     return head + "\n[...later lines that name languages...]\n" + "\n".join(keep)
 
 
-def main(sel, size=30):
+def main(sel, size=30, prefix="pass2"):
     size = int(size)
     pat = name_pattern()
     ans = {}
-    for f in glob.glob(str(ROOT / "batches/answers/pilot_*.jsonl")):
+    for f in glob.glob(str(ROOT / "batches/answers/*.jsonl")):
+        if pathlib.Path(f).name.startswith("pass2"):
+            continue
         for l in open(f):
             a = json.loads(l); ans[a["paper_id"]] = a
     con = duckdb.connect(str(ROOT / "data/raw/ai_language_map.duckdb"), read_only=True)
@@ -57,7 +60,10 @@ def main(sel, size=30):
                      "abstract_pass": {k: ans[pid].get(k) for k in ("languages", "categories", "generative_llm", "language_not_stated", "many_languages")},
                      "excerpt": excerpt(tf.read_text(errors="replace"), pat)})
     for k in range(0, len(recs), size):
-        with open(out / f"pass2_{k // size + 1:04d}.jsonl", "w") as f:
+        name = out / f"{prefix}_{k // size + 1:04d}.jsonl"
+        if name.exists():
+            continue
+        with open(name, "w") as f:
             for rec in recs[k:k + size]:
                 f.write(json.dumps(rec, ensure_ascii=False) + "\n")
     print(f"{len(recs)} papers in {(len(recs) + size - 1) // size} batches; no text: {missing}")

@@ -86,10 +86,28 @@ def main(ne=None):
     by_lang = collections.defaultdict(list)
     for r in rows:
         by_lang[r[0]].append(r[1:])
+    # key figures for the KPI row, one set per filter combination
+    corpus = con.execute("select count(*), min(pub_date), max(pub_date) from dim_paper").fetchone()
+    per_paper = {}
+    for r in rows:
+        d = per_paper.setdefault(r[1], {"langs": set(), "gen": gen.get(r[1]), "n": r[11]})
+        d["langs"].add(r[0])
+    lang_name = dict(con.execute("select coalesce(map_language, code), first(name order by speakers desc nulls last) from dim_language group by 1").fetchall())
+    kpis = {}
+    for key, g, few in (("all", False, False), ("gen", True, False), ("few", False, True), ("gen_few", True, True)):
+        pp = [d for d in per_paper.values() if (not g or d["gen"]) and (not few or d["n"] <= 5)]
+        lc = collections.Counter(l for d in pp for l in d["langs"])
+        top10 = {l for l, _ in lc.most_common(10)}
+        outside = sum(1 for d in pp if d["langs"] - top10)
+        kpis[key] = {"papers_used": len(pp), "languages": len(lc),
+                     "outside_top10_share": round(outside / len(pp), 3) if pp else 0,
+                     "top10": [lang_name.get(l, l) for l, _ in lc.most_common(10)]}
     summary = {"generated": datetime.date.today().isoformat(),
                "status": "draft",
-               "note": "Draft: most counts come from a dictionary pass over titles and abstracts; "
-                       "categories exist only for the 500 pilot papers tagged by Claude.",
+               "note": "Draft: papers on languages other than English are tagged by Claude; papers only on "
+                       "English still come from a dictionary pass and are under-counted.",
+               "corpus": {"papers": corpus[0], "from": str(corpus[1])[:7], "to": str(corpus[2])[:7]},
+               "kpis": kpis,
                "categories": CATS, "countries": {}}
     for iso, cname, lang, lname, mlang in countries:
         papers = sorted(by_lang.get(mlang, []), key=lambda r: (str(r[2]), r[0]), reverse=True)
