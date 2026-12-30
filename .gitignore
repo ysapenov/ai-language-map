@@ -1,0 +1,14 @@
+# Raw downloads and local databases are rebuilt by the pipeline
+data/raw/
+*.duckdb
+*.duckdb.wal
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Site build
+site/node_modules/
+site/dist/
+site/.observablehq/cache/

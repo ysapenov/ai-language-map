@@ -1,0 +1,10 @@
+[project]
+name = "ai-language-map"
+version = "0.0.1"
+description = "World map of language-model research by language"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1",
+    "acl-anthology",
+    "requests>=2.32",
+]
