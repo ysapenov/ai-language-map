@@ -38,6 +38,8 @@ Updated: 2026-12-30 (stage 5, second pass on the pilot)
 
 - Stage 6, site skeleton (on draft data): see `docs/site.md`. Checked by running both pages in jsdom (239 country shapes, tooltip, filters, Kazakhstan and US country pages); not yet looked at in a real browser.
 
+- Stage 5, full run part 1 (non-English first, owner's choice): 16,423 papers whose dictionary hit names a non-English language, tagged from abstracts in 329 batches (`batches/answers/nonen_*.jsonl`): 14,740 in scope, 14,442 with a studied language. `fact_paper_language` now holds 46,378 rows, and the site shows these labels with categories. Second pass over full text: 664 papers with `language_not_stated` or `many_languages`; the wider rule from the pilot would add about 6,400 more.
+
 ## Next
 - Turn on GitHub Pages (Settings → Pages → Source: GitHub Actions) to publish the site.
 - Waits for the owner: check of 20 gold papers and an answer on the three edge cases, then the full run.
