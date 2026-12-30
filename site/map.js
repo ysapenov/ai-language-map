@@ -99,7 +99,8 @@ function drawKpis() {
   const items = [
     [fmtN(summary.corpus.papers), "papers analysed"],
     [fmtN(k.papers_used), "papers on the map"],
-    [fmtN(k.languages), "languages"],
+    [fmtN(k.languages), "languages in papers"],
+    [fmtN(new Set(cs.filter(c => count(c) > 0).map(c => c.language_code)).size), "languages on the map"],
     [fmtN(withP), "countries with papers"],
     [fmtN(cs.length - withP), "countries with none"],
     [Math.round(k.outside_top10_share * 100) + "%", `papers on languages outside the top 10`],
@@ -107,7 +108,7 @@ function drawKpis() {
   ];
   document.getElementById("kpis").innerHTML = items.map(([v, l]) =>
     `<div class="kpi"><div class="v">${escapeHtml(v)}</div><div class="l">${escapeHtml(l)}</div></div>`).join("");
-  document.querySelector("#kpis .kpi:nth-child(6)").title = "Top 10: " + k.top10.join(", ");
+  document.querySelector("#kpis .kpi:nth-child(7)").title = "Top 10: " + k.top10.join(", ");
 }
 
 // country table: alphabetical by default, every column sortable (click again to reverse)
