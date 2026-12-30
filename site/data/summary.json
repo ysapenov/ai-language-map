@@ -86,6 +86,28 @@
   "survey_other"
  ],
  "countries": {
+  "GH": {
+   "name": "Ghana",
+   "language": "Akan",
+   "language_code": "ak",
+   "papers": 31,
+   "speakers": 11000000,
+   "categories": {
+    "pretraining_adaptation": 4,
+    "task_finetuning": 15,
+    "evaluation": 16,
+    "dataset_benchmark": 19,
+    "analysis": 7,
+    "survey_other": 1
+   },
+   "categorised": 31,
+   "latest_month": "2026-12",
+   "filtered": {
+    "gen": 11,
+    "few": 16,
+    "gen_few": 3
+   }
+  },
   "ET": {
    "name": "Ethiopia",
    "language": "Amharic",
@@ -1934,8 +1956,8 @@
     "gen_few": 751
    }
   },
-  "NG": {
-   "name": "Nigeria",
+  "NA": {
+   "name": "Namibia",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2022,8 +2044,8 @@
     "gen_few": 751
    }
   },
-  "NA": {
-   "name": "Namibia",
+  "MS": {
+   "name": "Montserrat",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2110,8 +2132,8 @@
     "gen_few": 751
    }
   },
-  "MS": {
-   "name": "Montserrat",
+  "MP": {
+   "name": "Northern Mariana Islands",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2198,8 +2220,8 @@
     "gen_few": 751
    }
   },
-  "MP": {
-   "name": "Northern Mariana Islands",
+  "LR": {
+   "name": "Liberia",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2286,8 +2308,8 @@
     "gen_few": 751
    }
   },
-  "LR": {
-   "name": "Liberia",
+  "LC": {
+   "name": "Saint Lucia",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2374,8 +2396,8 @@
     "gen_few": 751
    }
   },
-  "LC": {
-   "name": "Saint Lucia",
+  "KY": {
+   "name": "Cayman Islands",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2462,8 +2484,8 @@
     "gen_few": 751
    }
   },
-  "KY": {
-   "name": "Cayman Islands",
+  "KN": {
+   "name": "Saint Kitts and Nevis",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2506,8 +2528,8 @@
     "gen_few": 428
    }
   },
-  "KN": {
-   "name": "Saint Kitts and Nevis",
+  "JM": {
+   "name": "Jamaica",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2550,8 +2572,8 @@
     "gen_few": 428
    }
   },
-  "JM": {
-   "name": "Jamaica",
+  "JE": {
+   "name": "Jersey",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2594,8 +2616,8 @@
     "gen_few": 428
    }
   },
-  "JE": {
-   "name": "Jersey",
+  "IO": {
+   "name": "British Indian Ocean Territory",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2638,8 +2660,8 @@
     "gen_few": 428
    }
   },
-  "IO": {
-   "name": "British Indian Ocean Territory",
+  "HM": {
+   "name": "Heard Island and McDonald Islands",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2682,8 +2704,8 @@
     "gen_few": 428
    }
   },
-  "HM": {
-   "name": "Heard Island and McDonald Islands",
+  "GY": {
+   "name": "Guyana",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2726,8 +2748,8 @@
     "gen_few": 428
    }
   },
-  "GY": {
-   "name": "Guyana",
+  "GS": {
+   "name": "South Georgia and the South Sandwich Islands",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -2770,28 +2792,6 @@
     "gen_few": 428
    }
   },
-  "GS": {
-   "name": "South Georgia and the South Sandwich Islands",
-   "language": "English",
-   "language_code": "en",
-   "papers": 10106,
-   "speakers": 1267445366,
-   "categories": {
-    "pretraining_adaptation": 519,
-    "task_finetuning": 2342,
-    "evaluation": 2661,
-    "dataset_benchmark": 2519,
-    "analysis": 1315,
-    "survey_other": 165
-   },
-   "categorised": 5262,
-   "latest_month": "2026-12",
-   "filtered": {
-    "gen": 3319,
-    "few": 9371,
-    "gen_few": 2863
-   }
-  },
   "GM": {
    "name": "Gambia",
    "language": "English",
@@ -2816,28 +2816,6 @@
   },
   "GI": {
    "name": "Gibraltar",
-   "language": "English",
-   "language_code": "en",
-   "papers": 10106,
-   "speakers": 1267445366,
-   "categories": {
-    "pretraining_adaptation": 519,
-    "task_finetuning": 2342,
-    "evaluation": 2661,
-    "dataset_benchmark": 2519,
-    "analysis": 1315,
-    "survey_other": 165
-   },
-   "categorised": 5262,
-   "latest_month": "2026-12",
-   "filtered": {
-    "gen": 3319,
-    "few": 9371,
-    "gen_few": 2863
-   }
-  },
-  "GH": {
-   "name": "Ghana",
    "language": "English",
    "language_code": "en",
    "papers": 10106,
@@ -3252,6 +3230,28 @@
     "gen": 1,
     "few": 1,
     "gen_few": 0
+   }
+  },
+  "NG": {
+   "name": "Nigeria",
+   "language": "Hausa",
+   "language_code": "ha",
+   "papers": 149,
+   "speakers": 28250000,
+   "categories": {
+    "pretraining_adaptation": 10,
+    "task_finetuning": 74,
+    "evaluation": 68,
+    "dataset_benchmark": 76,
+    "analysis": 36,
+    "survey_other": 6
+   },
+   "categorised": 143,
+   "latest_month": "2026-12",
+   "filtered": {
+    "gen": 76,
+    "few": 85,
+    "gen_few": 42
    }
   },
   "IL": {
