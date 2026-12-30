@@ -58,7 +58,7 @@ def main(ne=None):
     con.execute("""
       create temp view lang_map as
       select code, coalesce(map_language, code) as map_lang from dim_language;
-      create temp view labelled as select distinct paper_id from fact_paper_language;
+      create temp view labelled as select paper_id from fact_paper_language union select paper_id from claude_tagged;
       create temp view pl as
         select f.paper_id, m.map_lang, list(distinct f.category) as cats, 'claude' as src
         from fact_paper_language f join lang_map m on m.code = f.language
@@ -97,6 +97,18 @@ def main(ne=None):
         d = per_paper.setdefault(r[1], {"langs": set(), "gen": gen.get(r[1]), "n": r[11]})
         d["langs"].add(r[0])
     lang_name = dict(con.execute("select coalesce(map_language, code), first(name order by speakers desc nulls last) from dim_language group by 1").fetchall())
+    # compact per-paper index for the category slicer: the browser recounts papers per
+    # language for any mix of categories and filters (mask 0 = no categories, dictionary only)
+    pcats = collections.defaultdict(set)
+    for r in rows:
+        pcats[r[1]].update(r[9])
+    lang_codes = sorted({l for d in per_paper.values() for l in d["langs"]})
+    li = {l: i for i, l in enumerate(lang_codes)}
+    (OUT / "papers_index.json").write_text(json.dumps({
+        "cats": CATS, "langs": [[l, lang_name.get(l, l)] for l in lang_codes],
+        "papers": [[sum(1 << CATS.index(c) for c in pcats[pid] if c in CATS), 1 if d["gen"] else 0, d["n"],
+                    sorted(li[l] for l in d["langs"])] for pid, d in sorted(per_paper.items())]},
+        ensure_ascii=False, separators=(",", ":")))
     kpis = {}
     for key, g, few in (("all", False, False), ("gen", True, False), ("few", False, True), ("gen_few", True, True)):
         pp = [d for d in per_paper.values() if (not g or d["gen"]) and (not few or d["n"] <= 5)]

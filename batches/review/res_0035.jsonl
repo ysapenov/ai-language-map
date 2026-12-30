@@ -1,0 +1,50 @@
+{"paper_id": "2021.findings-emnlp.243", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.findings-emnlp.255", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.findings-emnlp.315", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.findings-emnlp.382", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2021.latechclfl-1.1", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.latechclfl-1.17", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.latechclfl-1.19", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.latechclfl-1.6", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.law-1.9", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.nllp-1.1", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.nllp-1.4", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.wmt-1.63", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.wnut-1.2", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.wnut-1.45", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2111.01136", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2112.01624", "keep": true, "reason": "Survey of NLP datasets/resources for languages."}
+{"paper_id": "2110.15716", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.rocling-1.10", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.rocling-1.9", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.14456", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.12913", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.11442", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.10952", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.07765", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.05952", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.08648", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2110.00435", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2109.02325", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.bucc-1.8", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.germeval-1.1", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.mmtlrl-1.4", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.100", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.102", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.121", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.123", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.135", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.141", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.145", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.81", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.82", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.85", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-1.87", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-srw.14", "keep": false, "reason": "Corpus for human translation studies of style; no model, not for NLP."}
+{"paper_id": "2021.ranlp-srw.23", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-srw.27", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.ranlp-srw.4", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.tacl-1.54", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2108.12531", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2108.08708", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2108.07499", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}

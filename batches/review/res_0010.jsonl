@@ -1,0 +1,50 @@
+{"paper_id": "2601.01088", "keep": true, "reason": "OCR word-image dataset for Kashmiri script recognition"}
+{"paper_id": "2601.01091", "keep": true, "reason": "Kashmiri text corpus for LLM pretraining"}
+{"paper_id": "2512.22491", "keep": true, "reason": "Manchu TTS model and speech dataset"}
+{"paper_id": "2512.19543", "keep": true, "reason": "Sentiment-annotated Algerian Arabic dataset for NLP"}
+{"paper_id": "2512.07367", "keep": true, "reason": "unsure: corpus with derived dataset for supervised NLP classification"}
+{"paper_id": "2025.eval4nlp-1.5", "keep": true, "reason": "Pipeline filtering NLP text corpora for gender bias"}
+{"paper_id": "2025.findings-ijcnlp.21", "keep": true, "reason": "Evaluates BanglaBERT, MuRIL, XLM-R for bias"}
+{"paper_id": "2025.iwclul-1.16", "keep": true, "reason": "Analyses FinBERT layer representations"}
+{"paper_id": "2025.iwclul-1.7", "keep": true, "reason": "Parallel corpus for Kildin Saami language technology"}
+{"paper_id": "2025.iwclul-1.8", "keep": true, "reason": "Morpheme lexicons to evaluate subword tokenizers"}
+{"paper_id": "2025.wslp-main.1", "keep": true, "reason": "Survey of sign language processing workshop and shared task"}
+{"paper_id": "2025.wslp-main.2", "keep": true, "reason": "Sign recognition and translation system with dataset"}
+{"paper_id": "2025.wslp-main.9", "keep": false, "reason": "Phonological similarity study of signs; no model, linguistic analysis"}
+{"paper_id": "2511.22315", "keep": true, "reason": "Kurdish Sorani NER dataset with neural baselines"}
+{"paper_id": "2511.21229", "keep": true, "reason": "Conversational speech corpus for Isan speech technology"}
+{"paper_id": "2511.18146", "keep": true, "reason": "Sentiment-annotated Sinhala comment dataset"}
+{"paper_id": "2511.11412", "keep": true, "reason": "unsure: book catalogue for text mining and cultural analytics"}
+{"paper_id": "2511.09796", "keep": true, "reason": "Studies divergences for NLP cross-lingual transfer"}
+{"paper_id": "2511.03656", "keep": true, "reason": "Chinese document QA benchmark"}
+{"paper_id": "2025.arabicnlp-main.18", "keep": true, "reason": "Speech corpus with dialect prediction experiments"}
+{"paper_id": "2025.arabicnlp-main.26", "keep": true, "reason": "Survey of Arabic LLM post-training datasets"}
+{"paper_id": "2025.arabicnlp-sharedtasks.134", "keep": true, "reason": "Arabic essay scoring shared task dataset"}
+{"paper_id": "2025.arabicnlp-sharedtasks.61", "keep": true, "reason": "Pronunciation assessment benchmark for speech technology"}
+{"paper_id": "2025.crac-1.6", "keep": true, "reason": "Arabic coreference dataset for NLP"}
+{"paper_id": "2025.emnlp-demos.74", "keep": true, "reason": "Arabic readability corpus with models"}
+{"paper_id": "2025.emnlp-demos.77", "keep": true, "reason": "unsure: searchable political text corpus portal, mainly for discourse study"}
+{"paper_id": "2025.emnlp-main.1400", "keep": true, "reason": "Machine translation evaluation benchmark"}
+{"paper_id": "2025.emnlp-main.1524", "keep": true, "reason": "Annotated dialect corpus with regression model"}
+{"paper_id": "2025.emnlp-main.1603", "keep": true, "reason": "Romanian lexical simplification dataset and baselines"}
+{"paper_id": "2025.emnlp-main.245", "keep": true, "reason": "Chinese calligraphy OCR benchmark"}
+{"paper_id": "2025.emnlp-main.592", "keep": true, "reason": "Uses multimodal language models to estimate information"}
+{"paper_id": "2025.emnlp-main.773", "keep": true, "reason": "False-friend detection with sBERT and masked LM embeddings"}
+{"paper_id": "2025.emnlp-main.846", "keep": true, "reason": "Arabic diacritization datasets and models"}
+{"paper_id": "2025.findings-emnlp.569", "keep": true, "reason": "Probes BERT on Korean morphemes"}
+{"paper_id": "2025.mrl-main.1", "keep": true, "reason": "Survey of CJK NLP datasets on Hugging Face"}
+{"paper_id": "2025.quantumnlp-1.3", "keep": true, "reason": "Bengali classification dataset labelled with LLMs"}
+{"paper_id": "2025.rocling-main.26", "keep": true, "reason": "Uses Chinese-CLIP text embeddings"}
+{"paper_id": "2025.wmt-1.86", "keep": true, "reason": "Corrected FLORES machine translation benchmark"}
+{"paper_id": "2510.24096", "keep": true, "reason": "Bengali dialect speech corpus for ASR"}
+{"paper_id": "2510.22631", "keep": true, "reason": "Italian commonsense reasoning benchmark for LMs"}
+{"paper_id": "2510.21220", "keep": true, "reason": "NLP techniques applied to far-right tweet corpus"}
+{"paper_id": "2510.19144", "keep": true, "reason": "Survey of Tibetan NLP and LLM work"}
+{"paper_id": "2510.13996", "keep": true, "reason": "German corpus for language model pretraining"}
+{"paper_id": "2510.14128", "keep": false, "reason": "Recipe dataset for computational gastronomy; not language processing"}
+{"paper_id": "2510.13871", "keep": true, "reason": "Quechua speech dataset for speech technology"}
+{"paper_id": "2510.13873", "keep": true, "reason": "Annotated French clinical NLP corpus"}
+{"paper_id": "2510.21762", "keep": true, "reason": "Classified paragraph dataset for text classification"}
+{"paper_id": "2510.09947", "keep": true, "reason": "Evaluates LLM tokenizers"}
+{"paper_id": "2510.11739", "keep": true, "reason": "Urdu tweet dataset for author profiling"}
+{"paper_id": "2509.23197", "keep": true, "reason": "Gender classification with multilingual embeddings"}

@@ -1,0 +1,50 @@
+{"paper_id": "2312.06374", "keep": true, "reason": "Stance prediction corpus"}
+{"paper_id": "2312.05467", "keep": true, "reason": "Toxic language lexicon"}
+{"paper_id": "2312.05061", "keep": true, "reason": "Transcribed hearings corpus for legal NLP"}
+{"paper_id": "2023.arabicnlp-1.17", "keep": true, "reason": "QA dataset"}
+{"paper_id": "2023.arabicnlp-1.18", "keep": true, "reason": "Sarcasm dataset"}
+{"paper_id": "2023.arabicnlp-1.2", "keep": true, "reason": "Morphologically annotated dialect corpus"}
+{"paper_id": "2023.arabicnlp-1.29", "keep": true, "reason": "Sense-annotated corpus and WSD benchmark"}
+{"paper_id": "2023.arabicnlp-1.44", "keep": true, "reason": "Shared task with models"}
+{"paper_id": "2023.arabicnlp-1.8", "keep": true, "reason": "Summarization corpus"}
+{"paper_id": "2023.conll-1.11", "keep": true, "reason": "Evaluates language-model-based parsers"}
+{"paper_id": "2023.conll-1.23", "keep": true, "reason": "Story corpus for computational linguistics"}
+{"paper_id": "2023.conll-1.30", "keep": false, "reason": "Object naming norms for cognitive science study"}
+{"paper_id": "2023.emnlp-main.1002", "keep": true, "reason": "Evaluates BERT models"}
+{"paper_id": "2023.emnlp-main.1045", "keep": true, "reason": "Speech corpus with ASR system"}
+{"paper_id": "2023.emnlp-main.175", "keep": true, "reason": "Debiasing mBERT"}
+{"paper_id": "2023.emnlp-main.241", "keep": true, "reason": "Spoken-to-written conversion dataset"}
+{"paper_id": "2023.emnlp-main.266", "keep": true, "reason": "Representation learning model on historical texts"}
+{"paper_id": "2023.emnlp-main.3", "keep": true, "reason": "Lexical substitution dataset and method"}
+{"paper_id": "2023.emnlp-main.305", "keep": true, "reason": "Dataset, metrics and baselines"}
+{"paper_id": "2023.emnlp-main.349", "keep": true, "reason": "Dataset with BERTopic clustering"}
+{"paper_id": "2023.emnlp-main.388", "keep": true, "reason": "Readability corpus with baseline models"}
+{"paper_id": "2023.emnlp-main.412", "keep": true, "reason": "Coherence corpus with baselines"}
+{"paper_id": "2023.emnlp-main.454", "keep": true, "reason": "Prompts pretrained language models"}
+{"paper_id": "2023.emnlp-main.462", "keep": true, "reason": "Information retrieval corpus"}
+{"paper_id": "2023.emnlp-main.473", "keep": true, "reason": "Cognate benchmark with ML models"}
+{"paper_id": "2023.emnlp-main.513", "keep": true, "reason": "Probes speech transformers"}
+{"paper_id": "2023.findings-emnlp.103", "keep": true, "reason": "Offensive language dataset"}
+{"paper_id": "2023.findings-emnlp.231", "keep": true, "reason": "Sense embeddings for semantic change"}
+{"paper_id": "2023.findings-emnlp.409", "keep": true, "reason": "Multimodal metaphor benchmark"}
+{"paper_id": "2023.findings-emnlp.520", "keep": true, "reason": "Pretrained MLM embeddings"}
+{"paper_id": "2023.findings-emnlp.680", "keep": true, "reason": "Cognitive distortion detection dataset"}
+{"paper_id": "2023.genbench-1.13", "keep": true, "reason": "Datasets for LLM probing"}
+{"paper_id": "2023.icon-1.14", "keep": true, "reason": "Causal event annotated corpus"}
+{"paper_id": "2023.icon-1.38", "keep": true, "reason": "UPoS tagged corpus with GRU tagger"}
+{"paper_id": "2023.icon-1.61", "keep": true, "reason": "Intent classification model"}
+{"paper_id": "2023.icon-1.69", "keep": true, "reason": "NMT baseline"}
+{"paper_id": "2023.icon-1.75", "keep": true, "reason": "Parallel corpus with NMT baselines"}
+{"paper_id": "2023.icon-1.76", "keep": true, "reason": "WSD corpus with classifiers"}
+{"paper_id": "2023.icon-1.8", "keep": true, "reason": "Event detection corpus with models"}
+{"paper_id": "2023.lchange-1.10", "keep": true, "reason": "Semantic change evaluation dataset"}
+{"paper_id": "2023.nlp4dh-1.13", "keep": true, "reason": "Metaphor-annotated corpus, mainly linguistic study; unsure"}
+{"paper_id": "2023.nlp4dh-1.26", "keep": true, "reason": "Annotation compared with model predictions"}
+{"paper_id": "2023.nlposs-1.4", "keep": true, "reason": "Thai NLP library with models"}
+{"paper_id": "2023.pandl-1.4", "keep": true, "reason": "NLG system and annotated dataset"}
+{"paper_id": "2312.00480", "keep": true, "reason": "Legal judgment prediction dataset"}
+{"paper_id": "2311.16840", "keep": true, "reason": "Dialogue corpus for LLM training"}
+{"paper_id": "2311.14836", "keep": true, "reason": "ASR data augmentation with speech models"}
+{"paper_id": "2311.12468", "keep": true, "reason": "Lipreading corpus with visual speech models"}
+{"paper_id": "2311.11331", "keep": true, "reason": "Augmented FAQ dataset for NLP"}
+{"paper_id": "2311.11116", "keep": true, "reason": "Speech emotion recognition and recommender models"}

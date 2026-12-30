@@ -1,0 +1,50 @@
+{"paper_id": "2024.lrec-main.1342", "keep": true, "reason": "unsure: sign-language corpus with subtitles aimed at machine translation"}
+{"paper_id": "2024.lrec-main.137", "keep": false, "reason": "Speech corpus for studying entrainment and imitation; no speech technology"}
+{"paper_id": "2024.lrec-main.1370", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1388", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1392", "keep": true, "reason": "unsure: parallel corpus mainly for learners and linguists"}
+{"paper_id": "2024.lrec-main.1394", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1398", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1399", "keep": false, "reason": "Child speech corpus for autism communication research; no model"}
+{"paper_id": "2024.lrec-main.1400", "keep": false, "reason": "Parliament corpus for social science and humanities research; no model"}
+{"paper_id": "2024.lrec-main.1429", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1446", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1448", "keep": false, "reason": "WhatsApp corpus for linguistic research on Italian; no model"}
+{"paper_id": "2024.lrec-main.1450", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1473", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1485", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1489", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1500", "keep": true, "reason": "unsure: literary corpus for computational literary studies"}
+{"paper_id": "2024.lrec-main.153", "keep": true, "reason": "Trains, evaluates or surveys language models or NLP"}
+{"paper_id": "2024.lrec-main.1534", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.1541", "keep": false, "reason": "Wearable sensor sign-language dataset; no text, speech or LM"}
+{"paper_id": "2024.lrec-main.1546", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.163", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.189", "keep": true, "reason": "Trains, evaluates or surveys language models or NLP"}
+{"paper_id": "2024.lrec-main.190", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.193", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.231", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.24", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.243", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.27", "keep": true, "reason": "unsure: L2 speech corpus with ASR alignment, phonetic analysis focus"}
+{"paper_id": "2024.lrec-main.291", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.308", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.31", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.332", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.334", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.357", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.362", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.366", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.378", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.383", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.389", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.430", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.434", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.442", "keep": true, "reason": "Trains, evaluates or surveys language models or NLP"}
+{"paper_id": "2024.lrec-main.443", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.488", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.491", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.581", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.59", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.608", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}
+{"paper_id": "2024.lrec-main.61", "keep": true, "reason": "Builds NLP/speech resource or evaluates language models"}

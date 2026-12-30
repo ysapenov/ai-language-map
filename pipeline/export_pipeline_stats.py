@@ -73,6 +73,9 @@ def main():
         "abstract_pass": {"tagged": len(abstract_ids), "in_scope": len(abstract_scope)},
         "second_pass": {"narrow": len(narrow), "wide_done": len(wide - narrow),
                         "wide_selected": sum(1 for _ in wide_sel.open()) - 1 if wide_sel.exists() else None},
+        "resource_rule": {"reviewed": sum(1 for f in (ROOT / "batches/review").glob("res_*.jsonl") for _ in f.open()) + 3
+                          if (ROOT / "batches/review").exists() else None,
+                          "removed": sum(1 for f in (ROOT / "batches/exclusions").glob("*.jsonl") for l in f.open() if l.strip())},
         "on_map": q("select count(distinct paper_id) from fact_paper_language where role = 'studied'"),
         "eval": evals(),
     }

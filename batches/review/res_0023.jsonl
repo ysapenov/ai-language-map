@@ -1,0 +1,50 @@
+{"paper_id": "2023.tacl-1.56", "keep": true, "reason": "USTS dataset of 15,000 Chinese sentence pairs"}
+{"paper_id": "2308.00802", "keep": true, "reason": "GRDD dataset of Cretan, Pontic, Northern, Cypriot Greek dialects"}
+{"paper_id": "2308.04444", "keep": true, "reason": "New German tweet dataset with policy preference annotations; classifier trained"}
+{"paper_id": "2307.08720", "keep": true, "reason": "ivrit.ai: 3,300 hours Hebrew speech dataset for ASR"}
+{"paper_id": "2307.07948", "keep": true, "reason": "Special session ASR data for Bengali and Bhojpuri; wav2vec2, Whisper"}
+{"paper_id": "2307.03764", "keep": true, "reason": "Stance classifier on Persian Twitter with annotator-built corpus"}
+{"paper_id": "2023.acl-industry.20", "keep": true, "reason": "Tab-CQA tabular conversational QA dataset from Chinese financial reports"}
+{"paper_id": "2023.acl-long.115", "keep": true, "reason": "BIG-C: 180 hours of Bemba image-grounded dialogue speech with transcriptions and English translations; ASR, MT,"}
+{"paper_id": "2023.acl-long.193", "keep": true, "reason": "FEDLEGAL federated benchmark built from Chinese court data"}
+{"paper_id": "2023.acl-long.257", "keep": true, "reason": "Movie101 large-scale Chinese movie narration benchmark"}
+{"paper_id": "2023.acl-long.278", "keep": true, "reason": "IM-TQA Chinese table question answering dataset"}
+{"paper_id": "2023.acl-long.556", "keep": true, "reason": "Dataset of 389 Greek papyri transcriptions for date regression"}
+{"paper_id": "2023.acl-long.638", "keep": true, "reason": "Sentence-aligned Simple German to German corpus"}
+{"paper_id": "2023.acl-long.712", "keep": true, "reason": "LM probabilities predict grammaticality of English preposition tests by Chinese learners"}
+{"paper_id": "2023.acl-long.768", "keep": true, "reason": "Turkish NER and sentiment corpora, pretrained spaCy models, education material"}
+{"paper_id": "2023.acl-long.822", "keep": true, "reason": "Learner annotations for SA, NLI, NER, MRC in English, Korean, Indonesian; labels used to train"}
+{"paper_id": "2023.acl-short.150", "keep": true, "reason": "STT4SG-350, 343h Swiss German speech with Standard German text; ASR model"}
+{"paper_id": "2023.americasnlp-1.4", "keep": true, "reason": "Annotated machine-readable corpus of Nahuatl Florentine Codex"}
+{"paper_id": "2023.americasnlp-1.8", "keep": true, "reason": "SVM dialect ID on small Ojibwe corpus; word-level dataset released"}
+{"paper_id": "2023.bea-1.28", "keep": true, "reason": "Handwriting dataset transcribing 1,350 pages of German learner data FD-LEX"}
+{"paper_id": "2023.bea-1.51", "keep": true, "reason": "Real-world benchmark dataset for French grammar gap-filling"}
+{"paper_id": "2023.cawl-1.2", "keep": true, "reason": "Phonetic probing of CANINE character representations in six Nordic languages; Faroese zero-shot"}
+{"paper_id": "2023.cawl-1.6", "keep": true, "reason": "Own Japanese-English loanword dictionary; n-gram, LSTM, transformer models"}
+{"paper_id": "2023.clinicalnlp-1.12", "keep": true, "reason": "KoDAK Korean clinical dataset; tokenization vs KM-BERT"}
+{"paper_id": "2023.codi-1.23", "keep": true, "reason": "Parallel German simplified newspaper corpus with RST annotations"}
+{"paper_id": "2023.findings-acl.331", "keep": true, "reason": "Readability corpora for Tagalog, Bikol (first), Cebuano; mBERT embeddings plus CrossNGO features; English as n-gram"}
+{"paper_id": "2023.findings-acl.414", "keep": true, "reason": "K-UniMorph Korean inflection dataset from the Sejong corpus; transformer inflection baselines"}
+{"paper_id": "2023.findings-acl.460", "keep": true, "reason": "HeGeL: 5,649 crowdsourced Hebrew place descriptions; baselines with Hebrew pretrained encoder AlephBERT"}
+{"paper_id": "2023.findings-acl.646", "keep": true, "reason": "HaVQA Hausa VQA dataset; English-Hausa parallel; MT baselines"}
+{"paper_id": "2023.findings-acl.696", "keep": true, "reason": "Gujarati SNACS dataset with MuRIL/IndicBERT/XLM-R baselines; Hindi aligned annotation; English SNACS, Estonian UPoS in CRA"}
+{"paper_id": "2023.findings-acl.822", "keep": true, "reason": "442 Dutch children's stories labelled for ToM; feature-based classifier"}
+{"paper_id": "2023.law-1.12", "keep": true, "reason": "Annotation procedure tested on Italian case law"}
+{"paper_id": "2023.law-1.15", "keep": false, "reason": "Pragmatic annotation for study of moral predicates; no model"}
+{"paper_id": "2023.law-1.26", "keep": true, "reason": "Enriched NArabizi Treebank: NER, offensive language layers"}
+{"paper_id": "2023.law-1.7", "keep": false, "reason": "Annotated corpora for linguistic study of referent prominence; no model"}
+{"paper_id": "2023.sigmorphon-1.14", "keep": true, "reason": "Shared task data curated from two Korean speech corpora plus experiment"}
+{"paper_id": "2023.starsem-1.23", "keep": true, "reason": "DRS parsing on Parallel Meaning Bank with BERT (English) and mBERT (German, Dutch, Italian) plus"}
+{"paper_id": "2023.tacl-1.44", "keep": true, "reason": "Collects human Chinese unknown-character naming answers; transformers trained from scratch compared with humans"}
+{"paper_id": "2023.wassa-1.24", "keep": true, "reason": "LetHerLearn emotion dataset for Dari tweets; neural baselines"}
+{"paper_id": "2307.00021", "keep": true, "reason": "SAHAAYAK 1.5M Sanskrit-Hindi parallel sentence pairs for MT"}
+{"paper_id": "2306.12679", "keep": true, "reason": "ITRC-Opinion 60,000 colloquial Persian texts; CNN and LSTM models"}
+{"paper_id": "2307.09630", "keep": true, "reason": "Noor-Ghateh Arabic Hadith segmentation dataset; Farasa, Camel, ALP evaluated"}
+{"paper_id": "2306.11252", "keep": true, "reason": "HK-LegiCoST Cantonese audio, traditional Chinese transcripts, English translations"}
+{"paper_id": "2306.10097", "keep": true, "reason": "CML-TTS speech dataset in seven languages; YourTTS also with LibriTTS English"}
+{"paper_id": "2306.08290", "keep": true, "reason": "New French Cued Speech dataset recorded; word-level recognition benchmark"}
+{"paper_id": "2306.08526", "keep": true, "reason": "AlbMoRe 800 Albanian movie reviews; traditional ML baselines"}
+{"paper_id": "2306.07201", "keep": true, "reason": "LTCR Long-Text Chinese Rumor detection dataset"}
+{"paper_id": "2306.05088", "keep": true, "reason": "unsure: Siamese RNN trained on L2 speech for convergence"}
+{"paper_id": "2306.02596", "keep": true, "reason": "First Mandarin Cued Speech corpus from five speakers"}
+{"paper_id": "2306.01261", "keep": true, "reason": "Spanish hate-to-non-hate translation dataset with baselines"}

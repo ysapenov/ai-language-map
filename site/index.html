@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AI Language Map: LLM research by language</title>
-<link rel="stylesheet" href="style.css?v=202612301930">
+<link rel="stylesheet" href="style.css?v=202612301959">
 </head>
 <body>
 <header id="hdr"></header>
@@ -26,6 +26,8 @@
     <label><input type="checkbox" id="f-few"> Papers with 5 languages or fewer</label>
     <label><input type="checkbox" id="f-cb"> Colour-blind-safe colours</label>
   </div>
+  <div class="filters slicer" id="slicer" role="group" aria-label="Paper categories"></div>
+  <p class="muted small" id="slicer-note" hidden>Only papers in the chosen categories are counted. Papers not yet tagged by Claude have no category and drop out of every category view.</p>
   <div id="map" role="img" aria-label="World map of papers per country"></div>
   <div class="legend" id="legend"></div>
   <h2>Table</h2>
@@ -34,6 +36,6 @@
   <p class="muted" id="downloads">Download the data (CSV, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>): <a href="data/csv/countries.csv" download>countries</a> · <a href="data/csv/languages.csv" download>languages</a> · <a href="data/csv/papers.csv" download>papers</a> · <a href="data/csv/paper_language.csv" download>paper–language links</a>.</p>
 </main>
 <div class="tooltip" id="tip" role="tooltip"></div>
-<script type="module" src="map.js?v=202612301930"></script>
+<script type="module" src="map.js?v=202612301959"></script>
 </body>
 </html>

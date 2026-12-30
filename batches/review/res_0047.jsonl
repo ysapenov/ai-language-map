@@ -1,0 +1,50 @@
+{"paper_id": "2020.parlaclarin-1.1", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.parlaclarin-1.12", "keep": false, "reason": "Political science study of migration debates via topic modelling; no LM"}
+{"paper_id": "2020.parlaclarin-1.13", "keep": true, "reason": "unsure: parliamentary corpus mainly for political discourse analysis"}
+{"paper_id": "2020.parlaclarin-1.3", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.parlaclarin-1.4", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.parlaclarin-1.6", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.rail-1.3", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.readi-1.14", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.readi-1.2", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.readi-1.7", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.restup-1.2", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.signlang-1.12", "keep": true, "reason": "unsure: sign language corpus mainly linguistic, adds pose data"}
+{"paper_id": "2020.signlang-1.13", "keep": false, "reason": "Sign elicitation tool for human dictionary and corpus; no model"}
+{"paper_id": "2020.signlang-1.16", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.signlang-1.19", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.signlang-1.27", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.signlang-1.3", "keep": true, "reason": "unsure: sign corpus annotation for corpus linguistics, mentions MT use"}
+{"paper_id": "2020.signlang-1.30", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.signlang-1.32", "keep": false, "reason": "Sign language video corpus for linguistic research and teaching; no model"}
+{"paper_id": "2020.signlang-1.8", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.sltu-1.23", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.sltu-1.28", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.sltu-1.3", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.sltu-1.36", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.sltu-1.41", "keep": true, "reason": "unsure: Twi dictionary with lexicographic model, also for app"}
+{"paper_id": "2020.sltu-1.46", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.sltu-1.50", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.trac-1.2", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.trac-1.21", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.trac-1.25", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.wildre-1.2", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.wildre-1.3", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2020.wildre-1.5", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.13945", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.14303", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.12502", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.11861", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.10816", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.09367", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.04315", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.14134", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.03136", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.03283", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.03329", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.00798", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.00648", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2003.14026", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.00050", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2004.13842", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}
+{"paper_id": "2003.12450", "keep": true, "reason": "Model trained/evaluated or NLP/speech resource"}

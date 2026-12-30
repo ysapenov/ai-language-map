@@ -1,0 +1,50 @@
+{"paper_id": "2024.rfp-1.4", "keep": true, "reason": "Annotated corpus and topic classification benchmark"}
+{"paper_id": "2024.sigul-1.22", "keep": true, "reason": "Monolingual text dataset for NLP"}
+{"paper_id": "2024.sigul-1.32", "keep": true, "reason": "Speech corpus for ASR and TTS"}
+{"paper_id": "2024.sigul-1.43", "keep": false, "reason": "Historical terminology from explorer notebooks, linguistic heritage study"}
+{"paper_id": "2024.sigul-1.44", "keep": true, "reason": "Tweet dataset with NLP embedding analysis"}
+{"paper_id": "2024.sigul-1.47", "keep": true, "reason": "Aspect-based sentiment dataset"}
+{"paper_id": "2024.sigul-1.9", "keep": true, "reason": "POS and lemma annotated corpus"}
+{"paper_id": "2024.trac-1.13", "keep": true, "reason": "Stereotype-annotated dataset, stance-detection style; unsure"}
+{"paper_id": "2024.trac-1.17", "keep": true, "reason": "Hate speech benchmark dataset"}
+{"paper_id": "2024.trac-1.9", "keep": true, "reason": "Multi-task sentiment dataset with baselines"}
+{"paper_id": "2024.unlp-1.1", "keep": true, "reason": "Parser-annotated news corpus"}
+{"paper_id": "2024.unlp-1.2", "keep": true, "reason": "Recruitment NLP corpus"}
+{"paper_id": "2024.unlp-1.3", "keep": true, "reason": "Parallel corpus for NLP and translation"}
+{"paper_id": "2024.unlp-1.4", "keep": true, "reason": "NER corpus with baseline"}
+{"paper_id": "2405.01590", "keep": true, "reason": "Pretraining dataset for Arabic LLMs"}
+{"paper_id": "2404.17552", "keep": true, "reason": "Speaker corpus built with diarization models"}
+{"paper_id": "2404.01009", "keep": true, "reason": "Parallel corpus for NLP models"}
+{"paper_id": "2404.00739", "keep": true, "reason": "Multilayer NLP-annotated corpus"}
+{"paper_id": "2403.20084", "keep": true, "reason": "IPA dataset with deep learning benchmarks"}
+{"paper_id": "2404.00124", "keep": true, "reason": "Speech dataset for dialect recognition"}
+{"paper_id": "2403.10758", "keep": true, "reason": "OIE model and annotated dataset"}
+{"paper_id": "2403.05902", "keep": true, "reason": "UD treebank annotation guidelines"}
+{"paper_id": "2403.04261", "keep": true, "reason": "Review of biomedical NLP challenges"}
+{"paper_id": "2403.03575", "keep": true, "reason": "Parallel corpus, MT models trained"}
+{"paper_id": "2403.01116", "keep": true, "reason": "Benchmark evaluating language models"}
+{"paper_id": "2403.01196", "keep": true, "reason": "MT model fine-tuning"}
+{"paper_id": "2403.01270", "keep": true, "reason": "Harmful content dataset with ML baselines"}
+{"paper_id": "2024.caldpseudo-1.5", "keep": true, "reason": "Deidentified clinical corpus for language model"}
+{"paper_id": "2024.computel-1.11", "keep": true, "reason": "Trains TTS models"}
+{"paper_id": "2024.dravidianlangtech-1.8", "keep": true, "reason": "Shared task with models"}
+{"paper_id": "2024.eacl-short.39", "keep": true, "reason": "Metaphor detection dataset with baselines"}
+{"paper_id": "2024.eacl-srw.3", "keep": true, "reason": "Dialect corpus for NLP"}
+{"paper_id": "2024.findings-eacl.35", "keep": true, "reason": "Geoparsing training and evaluation dataset"}
+{"paper_id": "2024.latechclfl-1.24", "keep": true, "reason": "NE-annotated historical corpus; unsure"}
+{"paper_id": "2024.latechclfl-1.5", "keep": true, "reason": "Synthetic corpus for NLP"}
+{"paper_id": "2024.law-1.17", "keep": true, "reason": "Coreference and discourse annotated corpus"}
+{"paper_id": "2024.law-1.7", "keep": true, "reason": "Corpus for anonymization process"}
+{"paper_id": "2024.ltedi-1.9", "keep": true, "reason": "Easy German corpus for simplification"}
+{"paper_id": "2403.00506", "keep": false, "reason": "Eye-tracking reading corpus"}
+{"paper_id": "2402.05794", "keep": true, "reason": "Phonetically rich corpus for speech technology"}
+{"paper_id": "2402.04028", "keep": true, "reason": "Topic modeling corpus with classifiers"}
+{"paper_id": "2401.07847", "keep": true, "reason": "Survey of transformer sentiment analysis"}
+{"paper_id": "2401.06443", "keep": true, "reason": "VQA dataset with pretraining"}
+{"paper_id": "2401.05632", "keep": true, "reason": "Survey of NLP for dialects"}
+{"paper_id": "2401.05314", "keep": true, "reason": "Dataset for automated dubbing"}
+{"paper_id": "2401.03677", "keep": true, "reason": "Shared task dataset with models"}
+{"paper_id": "2024.dnd-15.6", "keep": true, "reason": "Speech-act annotated tweet dataset"}
+{"paper_id": "2312.15779", "keep": true, "reason": "Syllabification tool with ML"}
+{"paper_id": "2312.12364", "keep": true, "reason": "Conversational speech corpus for ASR"}
+{"paper_id": "2312.06926", "keep": true, "reason": "Neural machine translation"}

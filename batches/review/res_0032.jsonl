@@ -1,0 +1,50 @@
+{"paper_id": "2022.lrec-1.83", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.84", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.85", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.86", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.88", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.9", "keep": true, "reason": "unsure: annotated writer corpus with tokenization, POS, lemmas"}
+{"paper_id": "2022.lrec-1.91", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.98", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lt4hala-1.18", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lt4hala-1.19", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lt4hala-1.5", "keep": true, "reason": "unsure: word-sense annotated historical corpus"}
+{"paper_id": "2022.mwe-1.14", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.nidcp-1.2", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.nidcp-1.6", "keep": false, "reason": "Dialect documentation speech corpus; no speech-technology purpose"}
+{"paper_id": "2022.osact-1.2", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.osact-1.20", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.osact-1.4", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.parlaclarin-1.15", "keep": false, "reason": "Parliament corpus for content studies; no model"}
+{"paper_id": "2022.parlaclarin-1.17", "keep": true, "reason": "unsure: machine-actionable NLP-annotated parliamentary corpus"}
+{"paper_id": "2022.parlaclarin-1.18", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.parlaclarin-1.19", "keep": false, "reason": "Parliament corpus used for linguistic analysis of tense; no model"}
+{"paper_id": "2022.parlaclarin-1.2", "keep": true, "reason": "unsure: parliamentary corpus preparation pipeline"}
+{"paper_id": "2022.parlaclarin-1.3", "keep": true, "reason": "unsure: historical debates corpus with topic models, embeddings"}
+{"paper_id": "2022.parlaclarin-1.4", "keep": true, "reason": "unsure: ParlaMint TEI corpus with linguistic annotation"}
+{"paper_id": "2022.parlaclarin-1.6", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.politicalnlp-1.12", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.politicalnlp-1.8", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.politicalnlp-1.9", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.rapid-1.5", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.readi-1.4", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.salld-1.2", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.salld-1.6", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.signlang-1.14", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.signlang-1.18", "keep": false, "reason": "Sign language repository for community, teaching, research; no model"}
+{"paper_id": "2022.signlang-1.2", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.signlang-1.23", "keep": false, "reason": "Sign lexicon with frequency/iconicity ratings for researchers, educators"}
+{"paper_id": "2022.signlang-1.6", "keep": false, "reason": "Sign language documentation recordings; no model or NLP purpose"}
+{"paper_id": "2022.sigul-1.26", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.sigul-1.5", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.sigul-1.9", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.sltat-1.12", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.sltat-1.9", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.wildre-1.12", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.wildre-1.13", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.wildre-1.15", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.wildre-1.4", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.wildre-1.7", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2205.10412", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2205.06985", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2205.05886", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}

@@ -1,18 +1,23 @@
 import * as d3 from "https://cdn.jsdelivr.net/npm/d3@7.9.0/+esm";
-import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301930";
+import { CAT_LABELS, monthLabel, escapeHtml, header } from "./common.js?v=202612301959";
+import { loadIndex, mountSlicer, tally } from "./slicer.js?v=202612301959";
 
 document.getElementById("hdr").innerHTML = header("Map");
-const [summary, world] = await Promise.all([
+const [summary, world, index] = await Promise.all([
   fetch("data/summary.json", { cache: "no-cache" }).then(r => r.json()),
   fetch("data/countries.geojson", { cache: "no-cache" }).then(r => r.json()),
+  loadIndex(),
 ]);
 document.getElementById("draft").textContent = summary.status === "draft"
   ? `Draft data (${summary.generated}). ${summary.note}` : `Data as of ${summary.generated}.`;
 
 document.getElementById("period").textContent = `${summary.corpus.from.slice(0, 4)}–${summary.corpus.to.slice(0, 4)}`;
 const gen = document.getElementById("f-gen"), few = document.getElementById("f-few");
-const count = c => !c ? 0 : gen.checked && few.checked ? c.filtered.gen_few
-  : gen.checked ? c.filtered.gen : few.checked ? c.filtered.few : c.papers;
+// counts come from the per-paper index, so the category slicer and the filters combine freely
+let chosenCats = new Set(), T = null;
+const retally = () => { T = tally(index, { cats: chosenCats, gen: gen.checked, few: few.checked }); };
+const langStats = c => (c && c.language_code && T.byLang.get(c.language_code)) || null;
+const count = c => langStats(c)?.n ?? 0;
 
 const mRaw = document.getElementById("m-raw"), mNorm = document.getElementById("m-norm");
 const norm = () => mNorm.checked;
@@ -50,8 +55,9 @@ function tooltipHtml(iso, name) {
   if (!c) return `<h3>${escapeHtml(name)}</h3><div class="muted">No state language on record</div>`;
   if (!c.language_code) return `<h3>${escapeHtml(c.name)}</h3><div class="muted">Not enough reliable data on the most spoken language, so no language is shown. See its languages on the Languages page.</div>`;
   const n = count(c);
-  const max = Math.max(1, ...Object.values(c.categories));
-  const cats = Object.entries(c.categories).map(([k, v]) =>
+  const catCounts = langStats(c)?.cats ?? Object.fromEntries(summary.categories.map(k => [k, 0]));
+  const max = Math.max(1, ...Object.values(catCounts));
+  const cats = Object.entries(catCounts).filter(([k]) => !chosenCats.size || chosenCats.has(k)).map(([k, v]) =>
     `<div class="catrow"><span>${CAT_LABELS[k]}</span><span class="bar" style="width:${(v / max) * 100}%"></span><span>${v}</span></div>`).join("");
   return `<h3>${escapeHtml(c.name)}</h3>
     <div class="muted">State language: ${escapeHtml(c.language)}</div>
@@ -59,7 +65,7 @@ function tooltipHtml(iso, name) {
     <div class="muted">${!c.speakers ? "No speaker estimate" : n < MIN_PAPERS ? `Too few papers for a per-million value (fewer than ${MIN_PAPERS}); ${fmtSpk(c.speakers)} speakers` : `${fmtPerM(perM(c))} per million speakers (${fmtSpk(c.speakers)} speakers)`}</div>
     <div class="muted" style="margin-bottom:6px">Latest month: ${monthLabel(c.latest_month)}</div>
     ${cats}
-    <div class="muted" style="margin-top:4px;font-size:11px">Categories for ${c.categorised} tagged papers so far</div>`;
+    ${chosenCats.size ? "" : `<div class="muted" style="margin-top:4px;font-size:11px">Categories for ${c.categorised} tagged papers so far</div>`}`;
 }
 
 function draw() {
@@ -113,15 +119,13 @@ function draw() {
 }
 
 function drawKpis() {
-  const key = gen.checked && few.checked ? "gen_few" : gen.checked ? "gen" : few.checked ? "few" : "all";
-  const k = summary.kpis?.[key];
-  if (!k) return;
+  const k = T;
   const cs = Object.values(summary.countries);
   const withP = cs.filter(c => count(c) > 0).length;
   const fmtN = v => v.toLocaleString("en");
   const items = [
     [fmtN(summary.corpus.papers), "papers collected"],
-    [fmtN(k.papers_used), "papers on the map"],
+    [fmtN(k.papers), chosenCats.size ? "papers on the map in the chosen categories" : "papers on the map"],
     [fmtN(k.languages), "languages in papers"],
     [fmtN(new Set(cs.filter(c => count(c) > 0).map(c => c.language_code)).size), "languages on the map"],
     [fmtN(withP), "countries with papers"],
@@ -160,8 +164,14 @@ document.querySelectorAll("#tbl th").forEach(th => th.querySelector("button").ad
   if (k === sortKey) sortDir = -sortDir; else { sortKey = k; sortDir = k === "n" || k === "per_m" || k === "latest_month" ? -1 : 1; }
   drawTable();
 }));
-gen.addEventListener("change", draw);
-few.addEventListener("change", draw);
+const redraw = () => { retally(); draw(); };
+gen.addEventListener("change", redraw);
+few.addEventListener("change", redraw);
+mountSlicer(document.getElementById("slicer"), index.cats, cats => {
+  chosenCats = cats;
+  document.getElementById("slicer-note").hidden = !cats.size;
+  redraw();
+});
 mRaw.addEventListener("change", draw);
 cb.addEventListener("change", () => {
   RAMP = cb.checked ? VIRIDIS : RYG;
@@ -169,4 +179,5 @@ cb.addEventListener("change", () => {
   draw();
 });
 mNorm.addEventListener("change", draw);
+retally();
 draw();

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301930"></head>
+<title>LLM research by language — method</title><link rel="stylesheet" href="style.css?v=202612301959"></head>
 <body>
 <header id="hdr"></header>
 <main style="max-width:820px">
@@ -40,7 +40,7 @@
 <p><strong>What counts.</strong></p>
 <ul>
   <li>Papers that train, adapt, fine-tune or evaluate a pretrained language model on a specific language. BERT-style models count too; the "generative LLMs only" filter on the map narrows to GPT-style models.</li>
-  <li>Papers that build a dataset or benchmark for a language, even without a model.</li>
+  <li>Papers that build a resource for a language, even without a model, if the resource is made for processing text or speech by computers: a corpus, dataset, benchmark, lexicon, treebank or speech dataset for NLP or speech technology. Databases for linguistic or historical study, brain or eye-tracking recordings, psycholinguistic norms and teaching materials do not count (owner's rule; <span data-k="resource_rule.reviewed">…</span> resource papers were re-checked and <span data-k="resource_rule.removed">…</span> removed).</li>
   <li>Speech papers, on the same terms: a pretrained speech model is trained or evaluated, or a speech dataset is built.</li>
   <li>A multilingual paper counts once for each language it studies, including every language of a pretraining mix the paper reports.</li>
   <li>Arabic and Chinese varieties are counted as one language each.</li>
@@ -70,9 +70,11 @@
   <li><strong>English is under-counted for now.</strong> Papers on languages other than English were tagged first. Most English-only papers are not tagged yet; until then they count only where the dictionary pass found a language name, and they have no categories.</li>
   <li><strong>Labels come from a model.</strong> Claude decides whether a paper counts, which languages it studies and its categories. The check set is small: <span data-k="eval.owner_check.checked">…</span> papers checked by the owner and 100 papers labelled from full text, with one annotator and no second opinion yet. Abstracts alone miss about half of the languages a paper studies (recall <span data-k="eval.abstract.lang_r">…</span>); the full-text pass, which fixes most of that, has covered only part of the multilingual papers so far.</li>
   <li><strong>Every studied language counts once.</strong> A paper testing 100 languages adds one paper to each of them, the same as a paper about one language. The "5 languages or fewer" filter shows the map without such papers.</li>
-  <li><strong>Language, not country.</strong> Each country shows one language, chosen by a rule and reviewed by the owner. Research on a language spoken in several countries is shown in each of them, and research done in a country on another language does not show there. Arabic and Chinese varieties are merged; sign languages and historical languages are not on the map.</li>
+  <li><strong>Language, not country.</strong> Each country shows one language, chosen by a rule and reviewed by the owner. Research on a language spoken in several countries is shown in each of them, and research done in a country on another language does not show there. Arabic and Chinese varieties are merged; historical languages are not on the map.</li>
   <li><strong>Speaker numbers are estimates.</strong> LinguaMeta mixes first- and second-language speakers and is wrong for some languages, so the per-million view is rough; it is shown only for languages with at least 10 papers.</li>
   <li><strong>Duplicates and dates.</strong> Papers that appear in several sources are merged by exact title, which misses retitled versions. Months come from different sources (see <code>date_type</code>), and for a few journal papers the month is estimated.</li>
+  <li><strong>Sign languages are an open question.</strong> Papers on sign languages are tagged but not on the map, because each country shows one spoken or written language and sign-language work is mostly vision research. Whether and how to show them is not decided yet.</li>
+  <li><strong>Where a resource ends.</strong> A resource paper without a model counts only if the resource is meant for NLP or speech technology. Telling that apart from a corpus built for linguistic study is a judgment call, made by Claude from the abstract.</li>
   <li><strong>Count, not quality.</strong> A paper counts the same whatever its size, impact or how central the language is to it.</li>
 </ul>
 
@@ -89,5 +91,5 @@
   </ol>
 <p>Code and the full write-up: <a href="https://github.com/ysapenov/ai-language-map/blob/main/docs/methodology.md">methodology</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/GUIDELINES.md">tagging guidelines</a>, <a href="https://github.com/ysapenov/ai-language-map/blob/main/gold/pilot_eval.md">evaluation</a>.</p>
 </main>
-<script type="module" src="method.js?v=202612301930"></script>
+<script type="module" src="method.js?v=202612301959"></script>
 </body></html>

@@ -1,0 +1,50 @@
+{"paper_id": "2203.13430", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2203.12906", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2203.11400", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2203.10024", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2203.04831", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2202.12575", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2202.11929", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2202.02398", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2202.00120", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2201.12793", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2201.12664", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2201.10066", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2201.07434", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2202.00481", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2112.15043", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2112.15124", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2112.13634", "keep": true, "reason": "Survey of NLP datasets/resources for languages."}
+{"paper_id": "2112.09301", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2112.05973", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2112.01894", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.icon-main.28", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.icon-main.45", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.icon-main.72", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.icon-main.73", "keep": true, "reason": "Unsure: tonal speech dataset analysed phonetically, motivated by ASR; kept as speech resource."}
+{"paper_id": "2021.icon-main.74", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.icon-main.75", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.icon-multigen.1", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.nlp4dh-1.15", "keep": false, "reason": "Critical discourse analysis of beauty marketing; topic modeling only, social study purpose."}
+{"paper_id": "2021.nlp4dh-1.3", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.pail-1.1", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.smp-1.2", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2111.15322", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2111.11159", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2111.11170", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2111.10142", "keep": true, "reason": "Unsure: annotated political-claims dataset, political-science aim but annotation for modeling."}
+{"paper_id": "2111.06230", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2111.03108", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2111.02362", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2111.01689", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2021.blackboxnlp-1.5", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.codi-main.8", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.conll-1.51", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.emnlp-demo.32", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.emnlp-main.235", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2021.emnlp-main.377", "keep": true, "reason": "Trains or evaluates language/speech models."}
+{"paper_id": "2021.emnlp-main.394", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.emnlp-main.405", "keep": true, "reason": "Unsure: sign language coreference corpus with unsupervised models; kept as language processing."}
+{"paper_id": "2021.emnlp-main.814", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.eval4nlp-1.20", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}
+{"paper_id": "2021.fever-1.9", "keep": true, "reason": "Builds corpus, dataset or benchmark for NLP or speech technology."}

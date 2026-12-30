@@ -1,0 +1,50 @@
+{"paper_id": "2611.21160", "keep": true, "reason": "Aligned prescriber/patient text corpus for plain-language processing."}
+{"paper_id": "2611.21300", "keep": true, "reason": "Thai word segmenter model and benchmark."}
+{"paper_id": "2611.15661", "keep": true, "reason": "Annotated medieval French gold-standard corpus for NLP."}
+{"paper_id": "2611.13012", "keep": true, "reason": "Thai morpheme segmenter and annotated datasets."}
+{"paper_id": "2611.13058", "keep": true, "reason": "Measures LLM tokenizer disparity for Indian languages."}
+{"paper_id": "2611.13059", "keep": true, "reason": "Trains multilingual tokenizers; tokenizer is a covered resource."}
+{"paper_id": "2611.11426", "keep": true, "reason": "Vietnamese legal knowledge graph built from QA corpus."}
+{"paper_id": "2611.02940", "keep": true, "reason": "Arabic-English plagiarism detection benchmark with LLM reuse."}
+{"paper_id": "2026.aacl-long.265", "keep": true, "reason": "Chinese machine-generated text detection corpus and transformer."}
+{"paper_id": "2026.aacl-long.64", "keep": true, "reason": "Machine-readable Tang poetry corpus; may serve literary study; unsure."}
+{"paper_id": "2026.findings-aacl.123", "keep": true, "reason": "Nüshu TTS dataset and VITS model."}
+{"paper_id": "2026.findings-aacl.56", "keep": true, "reason": "Survey of Tibetan NLP research."}
+{"paper_id": "2026.findings-aacl.94", "keep": true, "reason": "Embedding models on French news topics."}
+{"paper_id": "2026.gebnlp-1.12", "keep": true, "reason": "Position paper on Arabic NLP gender bias evaluation."}
+{"paper_id": "2026.gebnlp-1.2", "keep": true, "reason": "Gender-neutralized learner Italian treebank for GEC evaluation."}
+{"paper_id": "2026.gebnlp-1.6", "keep": true, "reason": "Position paper on gender-fair conversational LLMs."}
+{"paper_id": "2026.mmlow-main.2", "keep": true, "reason": "Malayalam speech-text benchmark with CLIP-style model."}
+{"paper_id": "2026.multilll-1.7", "keep": true, "reason": "Position paper on multimodal LLM language tutors."}
+{"paper_id": "2026.multipsyche-1.11", "keep": true, "reason": "Embedding-based analysis of Arabic mental-health posts."}
+{"paper_id": "2026.rocling-main.4", "keep": true, "reason": "Probes mBERT and Chinese-BERT character embeddings."}
+{"paper_id": "2611.02129", "keep": true, "reason": "French NL-to-FOL inference resource for NLI."}
+{"paper_id": "2612.00019", "keep": true, "reason": "Fongbe speech corpus for ASR."}
+{"paper_id": "2610.40893", "keep": true, "reason": "Protocol and item bank for Arabic LLM fairness evaluation."}
+{"paper_id": "2610.35191", "keep": true, "reason": "Parallel restaurant names dataset with embedding distances."}
+{"paper_id": "2610.34572", "keep": true, "reason": "German academic web text dataset for language modelling."}
+{"paper_id": "2610.32513", "keep": true, "reason": "Punjabi song toxicity detection dataset."}
+{"paper_id": "2610.31116", "keep": true, "reason": "French court rulings dataset via text pipeline; legal-analysis purpose; unsure."}
+{"paper_id": "2611.33173", "keep": true, "reason": "Machine-readable German parliamentary speech corpus for computational analysis."}
+{"paper_id": "2610.25854", "keep": true, "reason": "Survey of Arabic financial NLP."}
+{"paper_id": "2611.00078", "keep": true, "reason": "Kashmiri OCR dataset and framework."}
+{"paper_id": "2610.22071", "keep": true, "reason": "Boundary predictors for byte-level language models."}
+{"paper_id": "2610.15705", "keep": true, "reason": "Machine-translated parallel corpus for 22 Indian languages."}
+{"paper_id": "2610.07700", "keep": true, "reason": "Vietnamese keystroke dataset for LLM-writing detection; unsure."}
+{"paper_id": "2610.05681", "keep": true, "reason": "Review of Sinhala ASR including wav2vec and Whisper."}
+{"paper_id": "2026.arabicnlp-main.11", "keep": true, "reason": "Quranic Arabic morphological annotation corpus for NLP."}
+{"paper_id": "2026.arabicnlp-main.16", "keep": true, "reason": "Machine-readable Emirati Arabic computational lexicon."}
+{"paper_id": "2026.arabicnlp-main.23", "keep": true, "reason": "Arabic metaphor annotation dataset for metaphor identification."}
+{"paper_id": "2026.arabicnlp-main.7", "keep": true, "reason": "Arabic agreement lexical resource evaluated on treebanks."}
+{"paper_id": "2026.blackboxnlp-1.19", "keep": true, "reason": "Probes Finnish BERT difficulty estimator."}
+{"paper_id": "2026.emnlp-main.1331", "keep": true, "reason": "Audits Chinese pretraining corpora with BPE statistics."}
+{"paper_id": "2026.emnlp-main.1437", "keep": true, "reason": "Multilingual values-annotated text dataset for NLP."}
+{"paper_id": "2026.emnlp-main.1535", "keep": true, "reason": "Frozen SBERT representations on depression corpora."}
+{"paper_id": "2026.emnlp-main.2418", "keep": true, "reason": "European Portuguese web corpus for LLM pretraining."}
+{"paper_id": "2026.emnlp-main.498", "keep": true, "reason": "Probes Chinese pretrained language models."}
+{"paper_id": "2026.findings-emnlp.2118", "keep": true, "reason": "Assamese morphological analyser and annotated dataset."}
+{"paper_id": "2026.findings-emnlp.2267", "keep": true, "reason": "Chinese mental-health dataset with classifiers."}
+{"paper_id": "2026.findings-emnlp.782", "keep": true, "reason": "Counselling dialogue annotations; transfer analysis."}
+{"paper_id": "2026.findings-emnlp.900", "keep": true, "reason": "Arabizi lexicon resources across dialects."}
+{"paper_id": "2026.mrl-1.36", "keep": true, "reason": "Hindi prosodic boundary corpus with prediction models."}
+{"paper_id": "2026.mrl-1.5", "keep": true, "reason": "Tokenizer audit including XLM-R on Classical Chinese."}

@@ -1,0 +1,50 @@
+{"paper_id": "2023.at4ssl-1.4", "keep": true, "reason": "NGT-HoReCo parallel corpus: English hotel reviews translated into Dutch and NGT videos; VGT planned"}
+{"paper_id": "2023.cl-2.1", "keep": true, "reason": "Neuron analysis of mBERT and XLM-R on subject-verb agreement challenge sets in five languages"}
+{"paper_id": "2023.crowdmt-1.3", "keep": true, "reason": "Parallel Finnish-Easy Finnish dataset of 1919 Yle News article pairs"}
+{"paper_id": "2023.eamt-1.46", "keep": true, "reason": "EPO parallel patent corpora paired to English: DE, FR, IT, NL, ES, ZH, JA, KO,"}
+{"paper_id": "2023.eamt-1.50", "keep": true, "reason": "Project compiling monolingual and parallel corpora for Asturian, Aragonese, Aranese with SBERT filtering; NMT with"}
+{"paper_id": "2023.eamt-1.54", "keep": true, "reason": "Gold-standard parallel corpus of Flemish Sign Language (VGT) and written Dutch for sign language MT"}
+{"paper_id": "2023.isa-1.6", "keep": true, "reason": "DiaBiz.Kom Polish dialogue corpus annotated with ISO 24617-2 dialogue acts; no language model used"}
+{"paper_id": "2023.iwcs-1.24", "keep": false, "reason": "Psycholinguistic norms; only static word embeddings, no language model"}
+{"paper_id": "2306.00007", "keep": true, "reason": "Four Portuguese legal-domain datasets for semantic textual similarity"}
+{"paper_id": "2305.17580", "keep": true, "reason": "ArPanEmo Arabic emotion dataset of 11,128 online posts"}
+{"paper_id": "2305.13713", "keep": true, "reason": "CALLS Japanese empathetic dialogue speech corpus for speech synthesis"}
+{"paper_id": "2305.11444", "keep": true, "reason": "Japanese travelogue text dataset of 31 million words"}
+{"paper_id": "2305.08433", "keep": true, "reason": "Analysis and annotation of English RACE reading comprehension test set"}
+{"paper_id": "2305.09688", "keep": true, "reason": "OOD-Speech Bengali ASR dataset, 1177.94 hours crowdsourced"}
+{"paper_id": "2305.08187", "keep": true, "reason": "Croatian sentence-level news sentiment dataset with baselines"}
+{"paper_id": "2305.07893", "keep": true, "reason": "PESTS Persian-English semantic textual similarity corpus by linguistic experts"}
+{"paper_id": "2305.06747", "keep": true, "reason": "First Sorani Kurdish to Kurdish Sign Language parallel corpora; SMT"}
+{"paper_id": "2305.04166", "keep": true, "reason": "UIT-OpenViIC Vietnamese image captioning dataset; Transformer baselines"}
+{"paper_id": "2305.04183", "keep": true, "reason": "OpenViVQA Vietnamese open-ended VQA dataset"}
+{"paper_id": "2305.03200", "keep": true, "reason": "New isolated Dari word speech corpus; CNN/RNN models"}
+{"paper_id": "2305.03737", "keep": true, "reason": "Built Pashto corpus; classical classifiers only"}
+{"paper_id": "2305.01965", "keep": true, "reason": "English and French child-centred recordings annotated; self-supervised model analysis"}
+{"paper_id": "2023.bsnlp-1.11", "keep": true, "reason": "Structural probes on mBERT with Universal Dependencies treebanks; Table 1 lists train/test languages (some rows"}
+{"paper_id": "2023.bsnlp-1.17", "keep": true, "reason": "Template dataset in Czech, Polish, Slovak; HONEST gender-bias scores of mono- and multilingual masked LMs"}
+{"paper_id": "2023.c3nlp-1.8", "keep": true, "reason": "Builds Bengali template-based bias evaluation dataset for gender, religion and national identity"}
+{"paper_id": "2023.eacl-main.164", "keep": true, "reason": "Template sentences probing ten masked LMs (BERT, RoBERTa, NorBERT, NB-BERT, CamemBERT, BARThez) in English, French,"}
+{"paper_id": "2023.eacl-main.171", "keep": true, "reason": "IRMA corpus of 600k Italian news articles from untrustworthy sites with topics and LIWC features;"}
+{"paper_id": "2023.eacl-main.265", "keep": true, "reason": "Validity of StereoSet and CrowS-Pairs; new Slovak gender bias dataset"}
+{"paper_id": "2023.eacl-main.99", "keep": true, "reason": "BLM-AgrF French subject-verb agreement dataset with baselines"}
+{"paper_id": "2023.fieldmatters-1.7", "keep": true, "reason": "Southern Kurdish and Laki corpora from news, radio, fieldwork; language identification against Kurdish varieties, Zaza-Gorani,"}
+{"paper_id": "2023.findings-eacl.16", "keep": false, "reason": "Metaphor annotation for linguistic study of registers; no model"}
+{"paper_id": "2023.findings-eacl.51", "keep": true, "reason": "Multilingual corpus of racial hoax reaction tweets in Italian, Spanish, French annotated for stereotypes; no"}
+{"paper_id": "2023.insights-1.13", "keep": true, "reason": "Probing fine-tuned Dutch BERT event coreference model"}
+{"paper_id": "2023.jlcl-2.1", "keep": true, "reason": "Kencorpus text+speech corpus, POS, QA and translation sets for Swahili, Dholuo and Luhya dialects; baseline"}
+{"paper_id": "2023.latechclfl-1.17", "keep": true, "reason": "WarMM-2022 corpus of 1.7M Russian media and social posts"}
+{"paper_id": "2023.mwe-1.14", "keep": true, "reason": "New Spanish gold-standard academic corpus for training and evaluating computational models"}
+{"paper_id": "2023.nodalida-1.11", "keep": true, "reason": "New English/Dutch/German past-tense verb dataset; seq2seq (LSTM) model simulations, no pretrained LM"}
+{"paper_id": "2023.nodalida-1.19", "keep": true, "reason": "Two NE-annotated Estonian UD treebanks, EDT and EWT"}
+{"paper_id": "2023.nodalida-1.39", "keep": true, "reason": "BLI pipeline with pretrained multilingual encoders (LaBSE) for German-Bavarian and German-Alemannic; 1K annotated word-pair evaluation"}
+{"paper_id": "2023.rail-1.1", "keep": true, "reason": "Rule/trie and Levenshtein spell checker for Wolof; new Wolof lexicon and misspelled-word corpus created; no"}
+{"paper_id": "2023.rail-1.10", "keep": true, "reason": "Swahili UD treebank built from Helsinki Corpus of Swahili annotations and Global Voices Swahili with"}
+{"paper_id": "2023.resourceful-1.2", "keep": true, "reason": "DA-ELEXIS sense-annotated Danish corpus with DanNet; parallel ELEXIS annotations in nine other languages done by"}
+{"paper_id": "2023.resourceful-1.3", "keep": true, "reason": "Aligned word embeddings; model trained on English sentiment data, applied to endangered Uralic languages; new"}
+{"paper_id": "2023.resourceful-1.7", "keep": true, "reason": "Creates 5000+ hour Norwegian parliamentary speech dataset for weakly supervised ASR"}
+{"paper_id": "2023.unlp-1.1", "keep": true, "reason": "UberText 2.0: 3.27B-token Ukrainian corpus, construction methodology and release"}
+{"paper_id": "2023.unlp-1.10", "keep": false, "reason": "Code-switching corpus for sociolinguistic study of parliament; no model"}
+{"paper_id": "2023.unlp-1.11", "keep": true, "reason": "BRUK POS gold-standard corpus of Modern Ukrainian"}
+{"paper_id": "2023.unlp-1.12", "keep": true, "reason": "UA-GEC: first Ukrainian GEC and fluency corpus, 33,735 sentences professionally annotated; baseline model trained"}
+{"paper_id": "2023.unlp-1.7", "keep": true, "reason": "Multi30K extended with manually prepared Ukrainian translations of English image captions for multimodal MT"}
+{"paper_id": "2023.vardial-1.11", "keep": true, "reason": "BENCHić-lang Twitter and news benchmark for discriminating Bosnian, Croatian, Montenegrin, Serbian; SVM and Naive Bayes"}

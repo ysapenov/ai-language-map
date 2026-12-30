@@ -1,0 +1,50 @@
+{"paper_id": "2026.lrec-1.130", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.135", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.138", "keep": true, "reason": "unsure: annotation guidelines and annotated narratives, qualitative focus"}
+{"paper_id": "2026.lrec-1.140", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.141", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.145", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.147", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.160", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.213", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.218", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.223", "keep": false, "reason": "Transcripts for studying bureaucratic power dynamics; no model"}
+{"paper_id": "2026.lrec-1.227", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.234", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.241", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.247", "keep": false, "reason": "Phonetic corpus for sociophonetic study; no model evaluated"}
+{"paper_id": "2026.lrec-1.252", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.255", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.265", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.268", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.271", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.290", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.294", "keep": false, "reason": "Linked-data verb dataset for linguistic research; no model"}
+{"paper_id": "2026.lrec-1.295", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.301", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.350", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.379", "keep": true, "reason": "unsure: metaphor-annotated corpus, corpus-linguistic focus"}
+{"paper_id": "2026.lrec-1.447", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.449", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.453", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.459", "keep": false, "reason": "Speech corpus for phonetic study of French evolution; no model"}
+{"paper_id": "2026.lrec-1.465", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.486", "keep": false, "reason": "Eye-tracking corpus; physiological recordings excluded by rule"}
+{"paper_id": "2026.lrec-1.492", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.496", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.498", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.508", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.517", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.518", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.519", "keep": false, "reason": "Conversational corpus for speech alignment research; no models"}
+{"paper_id": "2026.lrec-1.521", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.523", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.524", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.526", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.532", "keep": false, "reason": "Corpus for linguistic study of quantification; no model"}
+{"paper_id": "2026.lrec-1.537", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.539", "keep": false, "reason": "Parliamentary motions corpus for social science; no NLP purpose"}
+{"paper_id": "2026.lrec-1.548", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.550", "keep": true, "reason": "unsure: argument-annotated essays plus keystroke logs, writing research"}
+{"paper_id": "2026.lrec-1.554", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}
+{"paper_id": "2026.lrec-1.560", "keep": true, "reason": "Builds/uses LM or NLP resource (corpus, dataset, treebank, tool)"}

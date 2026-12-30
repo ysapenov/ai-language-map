@@ -1,0 +1,50 @@
+{"paper_id": "2024.lrec-main.614", "keep": true, "reason": "Formal model for sign language synthesis by virtual signer; unsure"}
+{"paper_id": "2024.lrec-main.62", "keep": true, "reason": "UD treebank with entity and coreference annotation"}
+{"paper_id": "2024.lrec-main.624", "keep": true, "reason": "Speech dataset for spoken language understanding"}
+{"paper_id": "2024.lrec-main.638", "keep": true, "reason": "Speech translation corpus with model baselines"}
+{"paper_id": "2024.lrec-main.639", "keep": true, "reason": "German financial text corpus for NLP"}
+{"paper_id": "2024.lrec-main.656", "keep": true, "reason": "Multimodal multilingual frame-annotated dataset"}
+{"paper_id": "2024.lrec-main.657", "keep": true, "reason": "BERT-based annotation projection, clinical NER corpus"}
+{"paper_id": "2024.lrec-main.658", "keep": true, "reason": "Negation-annotated corpus usable as AI training data"}
+{"paper_id": "2024.lrec-main.660", "keep": true, "reason": "Annotated misogyny meme detection dataset"}
+{"paper_id": "2024.lrec-main.671", "keep": true, "reason": "Evaluates gender bias in Icelandic language models"}
+{"paper_id": "2024.lrec-main.681", "keep": true, "reason": "NLP-preprocessed parliamentary text corpus"}
+{"paper_id": "2024.lrec-main.684", "keep": true, "reason": "Corpus for gender-inclusive model training"}
+{"paper_id": "2024.lrec-main.691", "keep": true, "reason": "Spoken corpus with transcriptions incl. ASR data"}
+{"paper_id": "2024.lrec-main.719", "keep": true, "reason": "Evaluates Czech BERT models"}
+{"paper_id": "2024.lrec-main.738", "keep": true, "reason": "Tagged, lemmatised text corpora; mainly for linguists; unsure"}
+{"paper_id": "2024.lrec-main.75", "keep": true, "reason": "Parallel corpus for low-resource language"}
+{"paper_id": "2024.lrec-main.8", "keep": true, "reason": "MWE lexical resource used for automatic corpus queries"}
+{"paper_id": "2024.lrec-main.807", "keep": true, "reason": "Treebank, though for historical syntax; unsure"}
+{"paper_id": "2024.lrec-main.819", "keep": true, "reason": "Large annotated Hebrew text corpus"}
+{"paper_id": "2024.lrec-main.824", "keep": true, "reason": "Trains and evaluates medical word embeddings"}
+{"paper_id": "2024.lrec-main.829", "keep": true, "reason": "Multimodal reference resolution dataset"}
+{"paper_id": "2024.lrec-main.839", "keep": true, "reason": "Supersense annotation corpus with embedding comparison"}
+{"paper_id": "2024.lrec-main.866", "keep": false, "reason": "Word frequency norms for linguistic and cognitive study"}
+{"paper_id": "2024.lrec-main.867", "keep": true, "reason": "Idiom corpus for idiomatic sentence identification"}
+{"paper_id": "2024.lrec-main.904", "keep": true, "reason": "Domain corpus and termbase via term extraction; unsure"}
+{"paper_id": "2024.lrec-main.908", "keep": true, "reason": "Humor corpus with graph neural model"}
+{"paper_id": "2024.lrec-main.912", "keep": true, "reason": "Corpus for training word difficulty classifiers"}
+{"paper_id": "2024.lrec-main.937", "keep": true, "reason": "Morphological lexicon for NLP"}
+{"paper_id": "2024.lrec-main.964", "keep": true, "reason": "Annotated stance corpus with classifier"}
+{"paper_id": "2024.lt4hala-1.1", "keep": false, "reason": "Lexical database for Old Irish morphology research, not NLP"}
+{"paper_id": "2024.lt4hala-1.17", "keep": true, "reason": "Emotion-annotated drama corpus, automatic digitisation; unsure"}
+{"paper_id": "2024.mwe-1.14", "keep": true, "reason": "PARSEME MWE annotation for NLP"}
+{"paper_id": "2024.mwe-1.15", "keep": true, "reason": "Sense and NE annotated benchmark corpus"}
+{"paper_id": "2024.mwe-1.20", "keep": true, "reason": "MWE-annotated training corpus"}
+{"paper_id": "2024.mwe-1.9", "keep": true, "reason": "UD treebank for dependency parsing"}
+{"paper_id": "2024.osact-1.2", "keep": true, "reason": "Corrected NER benchmark dataset"}
+{"paper_id": "2024.osact-1.3", "keep": true, "reason": "Debate speech corpus for NLP"}
+{"paper_id": "2024.osact-1.4", "keep": true, "reason": "Classifiers detect template-translated Wikipedia articles"}
+{"paper_id": "2024.parlaclarin-1.15", "keep": true, "reason": "Pragmatically annotated speech corpus; unsure"}
+{"paper_id": "2024.parlaclarin-1.17", "keep": true, "reason": "ParlaMint annotated parliamentary corpus"}
+{"paper_id": "2024.parlaclarin-1.19", "keep": false, "reason": "Web viewer for historical research on parliamentary records"}
+{"paper_id": "2024.parlaclarin-1.2", "keep": true, "reason": "ParlaMint annotated parliamentary corpus"}
+{"paper_id": "2024.parlaclarin-1.7", "keep": true, "reason": "OCR text corpus in concordancer, historical purpose; unsure"}
+{"paper_id": "2024.politicalnlp-1.4", "keep": true, "reason": "Stance classification dataset"}
+{"paper_id": "2024.rail-1.10", "keep": false, "reason": "Child language assessment instruments and developmental corpora"}
+{"paper_id": "2024.rail-1.15", "keep": true, "reason": "Hate speech annotated dataset"}
+{"paper_id": "2024.rail-1.2", "keep": true, "reason": "Transcribed speech dataset for ASR"}
+{"paper_id": "2024.rail-1.4", "keep": true, "reason": "Bilingual WordNet lexical resource"}
+{"paper_id": "2024.rail-1.5", "keep": true, "reason": "Word list for automatic readability measures; unsure"}
+{"paper_id": "2024.rapid-1.8", "keep": true, "reason": "Control corpora for depression detection"}

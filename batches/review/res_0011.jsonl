@@ -1,0 +1,50 @@
+{"paper_id": "2510.01233", "keep": true, "reason": "unsure: prosody tokenizer and metre checker, cultural preservation aim"}
+{"paper_id": "2509.17988", "keep": true, "reason": "TTS speech dataset with Whisper, wav2vec2"}
+{"paper_id": "2509.18060", "keep": true, "reason": "Tibetan TTS framework generating speech data"}
+{"paper_id": "2509.19343", "keep": true, "reason": "Nagamese POS-annotated corpus and tagger"}
+{"paper_id": "2509.06675", "keep": true, "reason": "Czech speech corpus for speech modeling"}
+{"paper_id": "2509.04066", "keep": true, "reason": "Survey of Arabic educational chatbots"}
+{"paper_id": "2025.gaze4nlp-1.5", "keep": false, "reason": "Eye-tracking corpus; physiological reading data, no model"}
+{"paper_id": "2025.globalnlp-1.1", "keep": true, "reason": "Quechua-Spanish parallel corpus for language technology"}
+{"paper_id": "2025.globalnlp-1.13", "keep": true, "reason": "Arabic offensive language dataset with classifiers"}
+{"paper_id": "2025.iwcs-main.3", "keep": true, "reason": "French AMR corpus with parser"}
+{"paper_id": "2025.ldk-1.12", "keep": true, "reason": "unsure: historical corpus, but HTR and ML processing pipeline built"}
+{"paper_id": "2025.ldk-1.13", "keep": true, "reason": "Bengali code-mixed moderation dataset and model"}
+{"paper_id": "2025.ldk-1.3", "keep": true, "reason": "Hindi term extraction benchmark"}
+{"paper_id": "2025.lowresnlp-1.7", "keep": true, "reason": "Bulgarian dataset for LLM fine-tuning"}
+{"paper_id": "2025.ltedi-1.32", "keep": true, "reason": "Misogyny meme detection shared task with BERT"}
+{"paper_id": "2025.ltedi-1.33", "keep": true, "reason": "Bias and propaganda annotation shared task dataset"}
+{"paper_id": "2025.ltedi-1.37", "keep": true, "reason": "Tamil ASR shared task with transformer models"}
+{"paper_id": "2025.ranlp-1.108", "keep": true, "reason": "Deception detection datasets with classifiers"}
+{"paper_id": "2025.ranlp-1.162", "keep": true, "reason": "Emotion dataset with AraBERT baseline"}
+{"paper_id": "2508.19492", "keep": true, "reason": "Probes LLM embedding models"}
+{"paper_id": "2508.19887", "keep": true, "reason": "Bengali VQA dataset"}
+{"paper_id": "2508.15829", "keep": true, "reason": "Depression detection dataset with ML classifiers"}
+{"paper_id": "2508.06870", "keep": true, "reason": "Meitei TTS system and dataset"}
+{"paper_id": "2508.05374", "keep": true, "reason": "Sign language parallel corpora for translation"}
+{"paper_id": "2508.05722", "keep": true, "reason": "Parallel corpus for MT"}
+{"paper_id": "2508.03112", "keep": true, "reason": "Annotated comparable corpora and affect lexicon"}
+{"paper_id": "2508.02555", "keep": true, "reason": "Comparable corpora for multilingual NLP"}
+{"paper_id": "2508.01411", "keep": true, "reason": "Parallel dataset for MT and LLM fine-tuning"}
+{"paper_id": "2025.ccl-1.64", "keep": true, "reason": "AI-generated text detection dataset"}
+{"paper_id": "2025.ccl-2.7", "keep": true, "reason": "Frame semantic parsing evaluation dataset"}
+{"paper_id": "2025.depling-1.12", "keep": true, "reason": "Tigrinya UD treebank"}
+{"paper_id": "2025.depling-1.5", "keep": true, "reason": "Spoken Italian UD treebank"}
+{"paper_id": "2025.gebnlp-1.10", "keep": true, "reason": "Bengali bias classification dataset"}
+{"paper_id": "2025.gebnlp-1.16", "keep": true, "reason": "Corpus to improve gender inference systems"}
+{"paper_id": "2025.quasy-1.15", "keep": true, "reason": "Probes XLM-R, mBERT, IndicBERT"}
+{"paper_id": "2025.quasy-1.4", "keep": true, "reason": "Readability corpus for automatic assessment"}
+{"paper_id": "2025.sigdial-1.19", "keep": true, "reason": "Annotated dialogue corpus for computational models"}
+{"paper_id": "2025.sigdial-1.36", "keep": true, "reason": "Multimodal dialogue system competition dataset"}
+{"paper_id": "2025.tlt-1.11", "keep": true, "reason": "Historical Hebrew UD treebank for parsing"}
+{"paper_id": "2025.tlt-1.12", "keep": false, "reason": "Linguistic study of learner relative clauses; no model"}
+{"paper_id": "2025.tlt-1.13", "keep": true, "reason": "unsure: treebank, though aimed at intonosyntactic study"}
+{"paper_id": "2025.tlt-1.2", "keep": true, "reason": "Alsatian UD treebank"}
+{"paper_id": "2025.udw-1.16", "keep": true, "reason": "Enhanced UD annotated corpus"}
+{"paper_id": "2025.udw-1.7", "keep": true, "reason": "Coptic UD treebank with parsing"}
+{"paper_id": "2025.wikinlp-1.1", "keep": true, "reason": "Text-encoder embeddings of Wikipedia"}
+{"paper_id": "2025.woah-1.34", "keep": true, "reason": "Uses Swedish Sentence-BERT"}
+{"paper_id": "2025.woah-1.4", "keep": true, "reason": "Hate speech classification dataset"}
+{"paper_id": "2025.woah-1.41", "keep": true, "reason": "Automatic entity and emotion extraction on Telegram"}
+{"paper_id": "2025.yrrsds-1.6", "keep": true, "reason": "Position paper on dialogue systems with dataset"}
+{"paper_id": "2508.00605", "keep": true, "reason": "Bengali topic modeling dataset and model"}

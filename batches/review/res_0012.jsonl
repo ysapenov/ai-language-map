@@ -1,0 +1,50 @@
+{"paper_id": "2507.13563", "keep": true, "reason": "Russian speech corpus via ASR, TTS training"}
+{"paper_id": "2507.09777", "keep": true, "reason": "Clickbait detection dataset with baselines"}
+{"paper_id": "2507.04329", "keep": true, "reason": "Survey of CJK NLP datasets"}
+{"paper_id": "2507.02679", "keep": true, "reason": "Gender bias lexicon and model"}
+{"paper_id": "2025.acl-long.1520", "keep": true, "reason": "Multimodal coreference dataset and benchmark"}
+{"paper_id": "2025.acl-long.166", "keep": true, "reason": "Arabic dialect identification dataset"}
+{"paper_id": "2025.acl-srw.34", "keep": true, "reason": "Russian code documentation dataset for ML"}
+{"paper_id": "2025.acl-srw.56", "keep": true, "reason": "Spanish learner UD treebank"}
+{"paper_id": "2025.africanlp-1.1", "keep": true, "reason": "Yoruba monolingual NLP dataset"}
+{"paper_id": "2025.africanlp-1.27", "keep": true, "reason": "Survey of Hausa NLP and LLMs"}
+{"paper_id": "2025.africanlp-1.32", "keep": true, "reason": "Review of MT for African healthcare"}
+{"paper_id": "2025.bea-1.56", "keep": true, "reason": "unsure: NLP-annotated textbook corpus, educational analysis aim"}
+{"paper_id": "2025.findings-acl.555", "keep": true, "reason": "German newspaper corpus for NLP and CSS"}
+{"paper_id": "2025.findings-acl.566", "keep": true, "reason": "Relatedness dataset evaluating vector representations"}
+{"paper_id": "2025.jclib-1.3", "keep": true, "reason": "WSD corpus annotation"}
+{"paper_id": "2025.law-1.15", "keep": false, "reason": "Learner verb placement annotation for SLA research; no model"}
+{"paper_id": "2025.law-1.16", "keep": false, "reason": "Learner relative-clause corpus for SLA and typology research"}
+{"paper_id": "2025.law-1.21", "keep": true, "reason": "Annotated comment dataset for classification"}
+{"paper_id": "2025.law-1.3", "keep": true, "reason": "Discourse structure dataset"}
+{"paper_id": "2025.law-1.6", "keep": true, "reason": "French idiom identification corpus for NLP"}
+{"paper_id": "2025.nlp4pi-1.14", "keep": true, "reason": "Sentiment and populism classification"}
+{"paper_id": "2025.unlp-1.11", "keep": true, "reason": "Ukrainian TTS stress model and benchmark"}
+{"paper_id": "2025.unlp-1.7", "keep": true, "reason": "Ukrainian UD treebank with UDPipe"}
+{"paper_id": "2506.18148", "keep": true, "reason": "Morphologically annotated Arabic corpus"}
+{"paper_id": "2506.17542", "keep": true, "reason": "Probes Wav2Vec2-BERT and WavLM"}
+{"paper_id": "2506.08981", "keep": false, "reason": "Articulography physiological recordings; no model"}
+{"paper_id": "2506.07541", "keep": true, "reason": "Tokenization with trained translation models"}
+{"paper_id": "2506.06813", "keep": true, "reason": "Political discourse dataset for NLP"}
+{"paper_id": "2506.05927", "keep": true, "reason": "Text simplification dataset"}
+{"paper_id": "2025.at4ssl-1.2", "keep": true, "reason": "Sign recognition dataset and model"}
+{"paper_id": "2025.at4ssl-1.4", "keep": true, "reason": "Sign language translation corpus"}
+{"paper_id": "2025.cl-2.5", "keep": true, "reason": "Language modeling on dotless Arabic"}
+{"paper_id": "2025.mtsummit-2.28", "keep": true, "reason": "Irish datasets for MT"}
+{"paper_id": "2505.20506", "keep": true, "reason": "Arabic TTS speech corpus"}
+{"paper_id": "2505.14351", "keep": true, "reason": "Tibetan TTS and synthetic speech corpus"}
+{"paper_id": "2505.13483", "keep": true, "reason": "Multimodal emotion classification dataset"}
+{"paper_id": "2025.c3nlp-1.6", "keep": true, "reason": "Korean stereotype lexicon and dataset for LMs"}
+{"paper_id": "2025.calcs-1.1", "keep": true, "reason": "Code-switching corpus via language ID models"}
+{"paper_id": "2025.dravidianlangtech-1.124", "keep": true, "reason": "Sentiment shared task with transformers"}
+{"paper_id": "2025.dravidianlangtech-1.20", "keep": true, "reason": "Multimodal hate speech shared task"}
+{"paper_id": "2025.in2writing-1.2", "keep": true, "reason": "Arabic writing assistant with error correction"}
+{"paper_id": "2025.iwsds-1.29", "keep": true, "reason": "Human-machine dialogue corpus"}
+{"paper_id": "2025.latechclfl-1.1", "keep": true, "reason": "Sentence embeddings and transformer classifier"}
+{"paper_id": "2025.loresmt-1.17", "keep": true, "reason": "Kiriol MT dataset and models"}
+{"paper_id": "2025.mwe-1.5", "keep": true, "reason": "MWE compositionality dataset for evaluating LMs"}
+{"paper_id": "2025.mwe-1.7", "keep": true, "reason": "Idiom-annotated corpus for NLP systems"}
+{"paper_id": "2025.nlp4dh-1.20", "keep": true, "reason": "Evaluates computational morality measures"}
+{"paper_id": "2025.nlp4dh-1.26", "keep": true, "reason": "Dialect literary corpus for NLP"}
+{"paper_id": "2025.nlp4dh-1.32", "keep": true, "reason": "Stance and sentiment annotated corpus"}
+{"paper_id": "2025.wnut-1.16", "keep": true, "reason": "Normalization improves BERT sentiment classification"}

@@ -1,0 +1,50 @@
+{"paper_id": "2020.globalex-1.2", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.isa-1.10", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.isa-1.12", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.isa-1.2", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.isa-1.6", "keep": false, "reason": "Linguistic study of Croatian metonymy coercions; no model, not built for NLP"}
+{"paper_id": "2020.iwltp-1.4", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.ldl-1.11", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.100", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.103", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.105", "keep": false, "reason": "Corpus-linguistic resource of German lyrics for empirical language research; no model"}
+{"paper_id": "2020.lrec-1.106", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.107", "keep": false, "reason": "Diachronic cognate frequency dataset for historical language study; no model"}
+{"paper_id": "2020.lrec-1.114", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.115", "keep": true, "reason": "unsure: political-science claim dataset, but annotated text usable for claim detection"}
+{"paper_id": "2020.lrec-1.116", "keep": true, "reason": "unsure: speech corpus with NLTK/spaCy interface; partly for public exploration"}
+{"paper_id": "2020.lrec-1.119", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.121", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.122", "keep": false, "reason": "Searchable historical music newspaper archive for scholars; no model"}
+{"paper_id": "2020.lrec-1.129", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.131", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.133", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.137", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.138", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.160", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.161", "keep": false, "reason": "Corpus-linguistic study of Dutch fact-checks; no model, not NLP resource"}
+{"paper_id": "2020.lrec-1.165", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.169", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.174", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.175", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.180", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.186", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.189", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.199", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.203", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.204", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.227", "keep": true, "reason": "unsure: lexico-semantic corpus annotation, may serve metaphor linguistics"}
+{"paper_id": "2020.lrec-1.24", "keep": false, "reason": "EEG recordings corpus; physiological resource, no model"}
+{"paper_id": "2020.lrec-1.251", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.253", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.265", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.275", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.279", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.289", "keep": true, "reason": "unsure: Wikipedia coverage analysis corpus aimed at IR community"}
+{"paper_id": "2020.lrec-1.290", "keep": false, "reason": "Historical propaganda corpus for discourse research; no model"}
+{"paper_id": "2020.lrec-1.292", "keep": false, "reason": "Eye-tracking dataset; physiological recordings, no model"}
+{"paper_id": "2020.lrec-1.3", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.308", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.309", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}
+{"paper_id": "2020.lrec-1.311", "keep": true, "reason": "unsure: ancient-script dataset with computational symbol prediction experiments"}
+{"paper_id": "2020.lrec-1.312", "keep": true, "reason": "Language model work or resource made for computational text/speech processing"}

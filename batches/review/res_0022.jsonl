@@ -1,0 +1,50 @@
+{"paper_id": "2311.04189", "keep": true, "reason": "SpaDeLeF Spanish verb-noun collocation dataset with baselines"}
+{"paper_id": "2311.02699", "keep": true, "reason": "MSVD captions translated to Nepali; pretrained CNN + RNN decoders trained"}
+{"paper_id": "2311.01149", "keep": true, "reason": "ChineseWebText 1.42TB Chinese pretraining corpus with quality scores"}
+{"paper_id": "2310.18046", "keep": true, "reason": "ViCLEVR Vietnamese visual reasoning QA dataset; transformer fusion model"}
+{"paper_id": "2310.15602", "keep": true, "reason": "MUSER similar case retrieval dataset from Chinese civil cases"}
+{"paper_id": "2310.14654", "keep": true, "reason": "2000-hour transcribed ASR speech corpus in ten Indian languages"}
+{"paper_id": "2310.10397", "keep": true, "reason": "Pretrained MLM embeddings for semantic change in English, German, Swedish, Latin"}
+{"paper_id": "2310.09494", "keep": true, "reason": "unsure: ML score prediction on Japanese speech reports; clinical purpose"}
+{"paper_id": "2310.06228", "keep": true, "reason": "Report on NLP progress from a Japanese viewpoint; section 3.1 on accommodating Japanese, Table 1"}
+{"paper_id": "2310.06536", "keep": true, "reason": "EmoTwiCS corpus of 9,489 Dutch customer service Twitter dialogues"}
+{"paper_id": "2310.05381", "keep": true, "reason": "Corpus of Asian Englishes for language modelling and NLP"}
+{"paper_id": "2310.04753", "keep": true, "reason": "29,653 Greek Sign Language video-translation pairs; transformer SLT trained"}
+{"paper_id": "2310.01271", "keep": true, "reason": "LEEC Chinese criminal legal element extraction dataset"}
+{"paper_id": "2310.00572", "keep": true, "reason": "CPPOS colloquial Persian POS corpus, 520K labeled tokens"}
+{"paper_id": "2309.12810", "keep": true, "reason": "StyloMetrix tool for Polish, English, Ukrainian, Russian; transformer embeddings"}
+{"paper_id": "2309.12998", "keep": true, "reason": "Extract explanations from parallel corpora, English to German, French, Chinese"}
+{"paper_id": "2309.11849", "keep": true, "reason": "New Discourse-level Chinese Audiobook speech dataset for prosody prediction"}
+{"paper_id": "2309.12137", "keep": true, "reason": "English tweets translated into Gulf, Yemeni, Iraqi, Levantine Arabic"}
+{"paper_id": "2309.12443", "keep": true, "reason": "unsure: pretraining models on sign fingerspelling corpora"}
+{"paper_id": "2309.13079", "keep": true, "reason": "MiChao-HuaFen 1.0 pretraining corpus for Chinese news and government domains"}
+{"paper_id": "2309.11611", "keep": true, "reason": "13.5K-document Algerian dialect hate speech corpus; deep learning evaluated"}
+{"paper_id": "2309.09069", "keep": true, "reason": "Vietnamese legal case corpus and knowledge graph; unsupervised baseline"}
+{"paper_id": "2309.07015", "keep": true, "reason": "Resume parsing corpora in seven languages; sequence labeling models"}
+{"paper_id": "2309.06163", "keep": true, "reason": "GUA-SPA shared task; annotated Guarani-Spanish code-switched corpus"}
+{"paper_id": "2023.alp-1.18", "keep": true, "reason": "WSD training data derived from Ancient Greek parallel texts"}
+{"paper_id": "2023.clasp-1.7", "keep": true, "reason": "Annotated corpus of spoken Xhosa with regional and social variation"}
+{"paper_id": "2023.dravidianlangtech-1.11", "keep": true, "reason": "Shared task overview: YouTube abusive comments in Tamil, Tamil-English and Telugu-English code-mixed; teams used mBERT,"}
+{"paper_id": "2023.dravidianlangtech-1.16", "keep": true, "reason": "New code-mixed Tulu sentiment corpus from YouTube (Tulu, English, Kannada mix); Tamil-English data; classical ML"}
+{"paper_id": "2023.dravidianlangtech-1.5", "keep": true, "reason": "Lunar Lander instructions in English, Telugu, Tamil, Malayalam encoded with pretrained BERT embeddings to train"}
+{"paper_id": "2023.dravidianlangtech-1.6", "keep": true, "reason": "Collected 3064 Malayalam YouTube comments; ML and DL models"}
+{"paper_id": "2023.ltedi-1.5", "keep": true, "reason": "Shared task overview: Tamil elderly speech dataset; pretrained transformer ASR models"}
+{"paper_id": "2023.ranlp-1.10", "keep": true, "reason": "HAQA and QUQA Arabic Hadith and Quran QA datasets"}
+{"paper_id": "2023.ranlp-1.123", "keep": true, "reason": "New corpus of Russian Telegram propaganda posts; text classification"}
+{"paper_id": "2023.ranlp-1.127", "keep": true, "reason": "FactNews: 6,191 Brazilian Portuguese sentences annotated for factuality and bias"}
+{"paper_id": "2023.ranlp-1.134", "keep": true, "reason": "Word2Vec-type embeddings on six Slavic languages; builds cross-lingual microsyntactic unit inventory; no pretrained transformer LM"}
+{"paper_id": "2023.ranlp-1.16", "keep": true, "reason": "unsure: learner corpus, auto POS annotation, error correction planned"}
+{"paper_id": "2023.ranlp-1.26", "keep": false, "reason": "Academic word list for L1/L2 teaching; no language model"}
+{"paper_id": "2023.ranlp-1.32", "keep": true, "reason": "Wikipedia biography corpora in English, Swedish, Russian, Chinese (Table 1); topic modelling and embedding clustering;"}
+{"paper_id": "2023.ranlp-1.97", "keep": true, "reason": "huPWKP Hungarian simplification corpus translated from PWKP; seq2seq trained"}
+{"paper_id": "2023.ranlp-stud.8", "keep": true, "reason": "Crowdsourced Spanish veridicality annotations released; agreement analysis"}
+{"paper_id": "2023.sigdial-1.29", "keep": true, "reason": "UD annotation for spoken Japanese CEJC; UD parsing accuracy evaluated"}
+{"paper_id": "2309.00238", "keep": true, "reason": "Arabic personal status judgment dataset; SVM, LSTM, word2vec; no pretrained LM"}
+{"paper_id": "2308.10592", "keep": true, "reason": "BAN-PL: 691,662 banned Polish Wykop.pl posts and comments"}
+{"paper_id": "2308.09186", "keep": false, "reason": "Linguistic analysis of learner Chinese argument errors; no model"}
+{"paper_id": "2308.05336", "keep": true, "reason": "Builds 50,000-pair informal-formal Persian parallel corpus"}
+{"paper_id": "2308.03531", "keep": true, "reason": "unsure: computational media diversity analysis; headline dataset"}
+{"paper_id": "2308.02234", "keep": true, "reason": "Three English-Sinhala parallel word dictionary datasets introduced"}
+{"paper_id": "2023.ccl-1.13", "keep": true, "reason": "TiKG-30K Tibetan knowledge graph dataset released"}
+{"paper_id": "2023.ccl-3.31", "keep": true, "reason": "Chinese Essay Fluency Evaluation shared task dataset released"}
+{"paper_id": "2023.ccl-3.8", "keep": true, "reason": "Chinese AMR parsing evaluation with new interrogative test set"}

@@ -1,0 +1,136 @@
+{"paper_id": "2612.06184", "source": "owner", "reason": "owner: EEG corpus, not for text or speech processing"}
+{"paper_id": "2026.lrec-1.13", "source": "owner", "reason": "owner: historical linguistics database"}
+{"paper_id": "2605.03799", "source": "owner", "reason": "owner: NLP course guide, teaching material"}
+{"paper_id": "2026.iwclul-1.19", "source": "resource_rule_review", "reason": "Literary novel corpus for searchable statistical literary analysis; no model."}
+{"paper_id": "2605.04857", "source": "resource_rule_review", "reason": "Eye-tracking dataset for L2 idiom processing; no model"}
+{"paper_id": "2026.cas-1.5", "source": "resource_rule_review", "reason": "Psycholinguistic lexical ratings; no model"}
+{"paper_id": "2026.dialres-1.22", "source": "resource_rule_review", "reason": "Dialect archive for language contact study; no model"}
+{"paper_id": "2026.dialres-1.23", "source": "resource_rule_review", "reason": "Speech corpus for dialectology and language contact study; no model"}
+{"paper_id": "2026.dialres-1.28", "source": "resource_rule_review", "reason": "Lexical database for dialectometry and comparative linguistics; no model"}
+{"paper_id": "2026.gaze4nlp-1.2", "source": "resource_rule_review", "reason": "Eye-tracking corpus; physiological recordings excluded by rule"}
+{"paper_id": "2026.llms4ssh-1.16", "source": "resource_rule_review", "reason": "Pragmatics corpus of interpreted calls for SSH research; no model"}
+{"paper_id": "2026.lrec-1.223", "source": "resource_rule_review", "reason": "Transcripts for studying bureaucratic power dynamics; no model"}
+{"paper_id": "2026.lrec-1.247", "source": "resource_rule_review", "reason": "Phonetic corpus for sociophonetic study; no model evaluated"}
+{"paper_id": "2026.lrec-1.294", "source": "resource_rule_review", "reason": "Linked-data verb dataset for linguistic research; no model"}
+{"paper_id": "2026.lrec-1.459", "source": "resource_rule_review", "reason": "Speech corpus for phonetic study of French evolution; no model"}
+{"paper_id": "2026.lrec-1.486", "source": "resource_rule_review", "reason": "Eye-tracking corpus; physiological recordings excluded by rule"}
+{"paper_id": "2026.lrec-1.519", "source": "resource_rule_review", "reason": "Conversational corpus for speech alignment research; no models"}
+{"paper_id": "2026.lrec-1.532", "source": "resource_rule_review", "reason": "Corpus for linguistic study of quantification; no model"}
+{"paper_id": "2026.lrec-1.539", "source": "resource_rule_review", "reason": "Parliamentary motions corpus for social science; no NLP purpose"}
+{"paper_id": "2026.lrec-1.57", "source": "resource_rule_review", "reason": "Historical dictionary digitized for linguistic and historical research; no model"}
+{"paper_id": "2026.lrec-1.720", "source": "resource_rule_review", "reason": "Linguistic study of pronoun and gesture in debates; no model"}
+{"paper_id": "2026.lrec-1.880", "source": "resource_rule_review", "reason": "EEG and self-paced reading corpus; physiological recordings, no model"}
+{"paper_id": "2026.lrec-1.895", "source": "resource_rule_review", "reason": "Psycholinguistic sensorimotor norms; no model"}
+{"paper_id": "2026.signlang-1.15", "source": "resource_rule_review", "reason": "Sign language corpus for linguistic documentation; no model"}
+{"paper_id": "2026.slide-1.17", "source": "resource_rule_review", "reason": "Lexicon for linguistic study of German NP inflection; no model"}
+{"paper_id": "2026.abjadnlp-1.1", "source": "resource_rule_review", "reason": "Language-learning phrase resource and quiz platform; teaching material, no model"}
+{"paper_id": "2025.wslp-main.9", "source": "resource_rule_review", "reason": "Phonological similarity study of signs; no model, linguistic analysis"}
+{"paper_id": "2510.14128", "source": "resource_rule_review", "reason": "Recipe dataset for computational gastronomy; not language processing"}
+{"paper_id": "2025.gaze4nlp-1.5", "source": "resource_rule_review", "reason": "Eye-tracking corpus; physiological reading data, no model"}
+{"paper_id": "2025.tlt-1.12", "source": "resource_rule_review", "reason": "Linguistic study of learner relative clauses; no model"}
+{"paper_id": "2025.law-1.15", "source": "resource_rule_review", "reason": "Learner verb placement annotation for SLA research; no model"}
+{"paper_id": "2025.law-1.16", "source": "resource_rule_review", "reason": "Learner relative-clause corpus for SLA and typology research"}
+{"paper_id": "2506.08981", "source": "resource_rule_review", "reason": "Articulography physiological recordings; no model"}
+{"paper_id": "2503.00444", "source": "resource_rule_review", "reason": "Italian metaphor norms database for psycholinguistic studies; no model"}
+{"paper_id": "2024.clicit-1.32", "source": "resource_rule_review", "reason": "Diachronic pragmatics corpus for linguistic study; no model or NLP aim"}
+{"paper_id": "2024.icon-1.8", "source": "resource_rule_review", "reason": "Spoken Hindi annotation for linguistic hypothesis testing, not NLP; no model"}
+{"paper_id": "2024.nlp4dh-1.27", "source": "resource_rule_review", "reason": "Historical parliament corpus for humanities exploration; no model or NLP aim"}
+{"paper_id": "2024.clib-1.21", "source": "resource_rule_review", "reason": "Hymn corpus for literary and theological history; no model"}
+{"paper_id": "2024.clib-1.34", "source": "resource_rule_review", "reason": "Example corpus for contrastive linguistic study of verbs; no model"}
+{"paper_id": "2024.acl-srw.27", "source": "resource_rule_review", "reason": "Linguistic/cultural study of borrowings in rap lyrics; no language model"}
+{"paper_id": "2024.cmcl-1.12", "source": "resource_rule_review", "reason": "Infant auditory recordings for language-development research; no language model"}
+{"paper_id": "2407.12451", "source": "resource_rule_review", "reason": "Legal compliance study of influencer posts; not about processing language"}
+{"paper_id": "2024.figlang-1.14", "source": "resource_rule_review", "reason": "Corpus for linguistic study of Hungarian personification; no language model"}
+{"paper_id": "2405.10133", "source": "resource_rule_review", "reason": "Diachronic corpus for studying Turkish language evolution; no language model"}
+{"paper_id": "2405.06702", "source": "resource_rule_review", "reason": "Vision model on sign-language letter images; no text, speech or LM"}
+{"paper_id": "2024.lrec-main.1068", "source": "resource_rule_review", "reason": "Prosodic treebank built for linguistic study of intonosyntax; no model"}
+{"paper_id": "2024.lrec-main.1322", "source": "resource_rule_review", "reason": "Human-robot game corpus for studying convention formation; no language model"}
+{"paper_id": "2024.lrec-main.137", "source": "resource_rule_review", "reason": "Speech corpus for studying entrainment and imitation; no speech technology"}
+{"paper_id": "2024.lrec-main.1399", "source": "resource_rule_review", "reason": "Child speech corpus for autism communication research; no model"}
+{"paper_id": "2024.lrec-main.1400", "source": "resource_rule_review", "reason": "Parliament corpus for social science and humanities research; no model"}
+{"paper_id": "2024.lrec-main.1448", "source": "resource_rule_review", "reason": "WhatsApp corpus for linguistic research on Italian; no model"}
+{"paper_id": "2024.lrec-main.1541", "source": "resource_rule_review", "reason": "Wearable sensor sign-language dataset; no text, speech or LM"}
+{"paper_id": "2024.lrec-main.866", "source": "resource_rule_review", "reason": "Word frequency norms for linguistic and cognitive study"}
+{"paper_id": "2024.lt4hala-1.1", "source": "resource_rule_review", "reason": "Lexical database for Old Irish morphology research, not NLP"}
+{"paper_id": "2024.parlaclarin-1.19", "source": "resource_rule_review", "reason": "Web viewer for historical research on parliamentary records"}
+{"paper_id": "2024.rail-1.10", "source": "resource_rule_review", "reason": "Child language assessment instruments and developmental corpora"}
+{"paper_id": "2024.sigul-1.43", "source": "resource_rule_review", "reason": "Historical terminology from explorer notebooks, linguistic heritage study"}
+{"paper_id": "2403.00506", "source": "resource_rule_review", "reason": "Eye-tracking reading corpus"}
+{"paper_id": "2023.conll-1.30", "source": "resource_rule_review", "reason": "Object naming norms for cognitive science study"}
+{"paper_id": "2023.ranlp-1.26", "source": "resource_rule_review", "reason": "Academic word list for L1/L2 teaching; no language model"}
+{"paper_id": "2308.09186", "source": "resource_rule_review", "reason": "Linguistic analysis of learner Chinese argument errors; no model"}
+{"paper_id": "2023.law-1.15", "source": "resource_rule_review", "reason": "Pragmatic annotation for study of moral predicates; no model"}
+{"paper_id": "2023.law-1.7", "source": "resource_rule_review", "reason": "Annotated corpora for linguistic study of referent prominence; no model"}
+{"paper_id": "2023.iwcs-1.24", "source": "resource_rule_review", "reason": "Psycholinguistic norms; only static word embeddings, no language model"}
+{"paper_id": "2023.findings-eacl.16", "source": "resource_rule_review", "reason": "Metaphor annotation for linguistic study of registers; no model"}
+{"paper_id": "2023.unlp-1.10", "source": "resource_rule_review", "reason": "Code-switching corpus for sociolinguistic study of parliament; no model"}
+{"paper_id": "2304.09616", "source": "resource_rule_review", "reason": "Psycholinguistic similarity norms for lexical processing research; no model."}
+{"paper_id": "2303.17876", "source": "resource_rule_review", "reason": "Webcam eye-tracking reading recordings; physiological data, no model trained."}
+{"paper_id": "2022.nlp4dh-1.4", "source": "resource_rule_review", "reason": "Phraseology corpus and web app for corpus-linguistics study; no model trained."}
+{"paper_id": "2022.latechclfl-1.14", "source": "resource_rule_review", "reason": "Historical literary corpus for literary-studies emotion analysis; no model."}
+{"paper_id": "2022.bucc-1.8", "source": "resource_rule_review", "reason": "Latin-French comparable corpora for linguistic study of modality; no model"}
+{"paper_id": "2022.csrnlp-1.4", "source": "resource_rule_review", "reason": "CSR report corpus for metaphor/discourse analysis; no model, not NLP resource"}
+{"paper_id": "2022.eamt-1.58", "source": "resource_rule_review", "reason": "parallel corpus for translation studies analysis; no model"}
+{"paper_id": "2022.lrec-1.182", "source": "resource_rule_review", "reason": "eye-tracking reading corpus; physiological recordings, no model"}
+{"paper_id": "2022.lrec-1.184", "source": "resource_rule_review", "reason": "keystroke logs for writing-process study; no model"}
+{"paper_id": "2022.lrec-1.185", "source": "resource_rule_review", "reason": "acceptability judgements via game; psycholinguistic ratings, no model"}
+{"paper_id": "2022.lrec-1.186", "source": "resource_rule_review", "reason": "parallel corpus for translation studies analysis; no model"}
+{"paper_id": "2022.lrec-1.292", "source": "resource_rule_review", "reason": "personification corpus for cognitive-linguistic study; no model"}
+{"paper_id": "2022.lrec-1.362", "source": "resource_rule_review", "reason": "database for syntactic study of German verbs; no model"}
+{"paper_id": "2022.lrec-1.539", "source": "resource_rule_review", "reason": "Spoken corpora for sociolinguistic variation study; no model"}
+{"paper_id": "2022.lrec-1.559", "source": "resource_rule_review", "reason": "Corpus built to test pragmatic theory; linguistic study, no model"}
+{"paper_id": "2022.lrec-1.572", "source": "resource_rule_review", "reason": "Poetry platform for literary/prosody scholarship; not NLP resource"}
+{"paper_id": "2022.lrec-1.590", "source": "resource_rule_review", "reason": "Bilingual stories corpus for language contact research; no model"}
+{"paper_id": "2022.lrec-1.599", "source": "resource_rule_review", "reason": "Conversation corpus for studying social behaviour; no model or NLP purpose"}
+{"paper_id": "2022.nidcp-1.6", "source": "resource_rule_review", "reason": "Dialect documentation speech corpus; no speech-technology purpose"}
+{"paper_id": "2022.parlaclarin-1.15", "source": "resource_rule_review", "reason": "Parliament corpus for content studies; no model"}
+{"paper_id": "2022.parlaclarin-1.19", "source": "resource_rule_review", "reason": "Parliament corpus used for linguistic analysis of tense; no model"}
+{"paper_id": "2022.signlang-1.18", "source": "resource_rule_review", "reason": "Sign language repository for community, teaching, research; no model"}
+{"paper_id": "2022.signlang-1.23", "source": "resource_rule_review", "reason": "Sign lexicon with frequency/iconicity ratings for researchers, educators"}
+{"paper_id": "2022.signlang-1.6", "source": "resource_rule_review", "reason": "Sign language documentation recordings; no model or NLP purpose"}
+{"paper_id": "2022.computel-1.1", "source": "resource_rule_review", "reason": "Endangered-language documentation speech corpus; no speech-technology purpose"}
+{"paper_id": "2204.02905", "source": "resource_rule_review", "reason": "Eye-tracking and EEG recordings corpus; physiological data"}
+{"paper_id": "2021.nlp4dh-1.15", "source": "resource_rule_review", "reason": "Critical discourse analysis of beauty marketing; topic modeling only, social study purpose."}
+{"paper_id": "2021.ranlp-srw.14", "source": "resource_rule_review", "reason": "Corpus for human translation studies of style; no model, not for NLP."}
+{"paper_id": "2106.04831", "source": "resource_rule_review", "reason": "Emotion word list plus speaker rating survey; linguistic/psycholinguistic study, no model"}
+{"paper_id": "2020.latechclfl-1.13", "source": "resource_rule_review", "reason": "Historical encyclopedias TEI corpus for digital humanities study, no model"}
+{"paper_id": "2020.nlptea-1.18", "source": "resource_rule_review", "reason": "Pop-lyrics corpus built to assess teaching material; no model"}
+{"paper_id": "2020.vardial-1.14", "source": "resource_rule_review", "reason": "Historical corpus for dialectology and diachronic study; no model"}
+{"paper_id": "2020.nlpcss-1.18", "source": "resource_rule_review", "reason": "Sociolinguistic corpus study with type-token ratios; no model"}
+{"paper_id": "2020.nlpmc-1.3", "source": "resource_rule_review", "reason": "Conversation-analysis corpus of medical talk; no model"}
+{"paper_id": "2020.jeptalnrecital-taln.30", "source": "resource_rule_review", "reason": "Derivational database for morphology research; no model"}
+{"paper_id": "2006.00113", "source": "resource_rule_review", "reason": "Frame-semantics linguistic study of novels; no model"}
+{"paper_id": "2005.13316", "source": "resource_rule_review", "reason": "Corpus and viewer tracking pandemic language change; no model"}
+{"paper_id": "2020.isa-1.6", "source": "resource_rule_review", "reason": "Linguistic study of Croatian metonymy coercions; no model, not built for NLP"}
+{"paper_id": "2020.lrec-1.105", "source": "resource_rule_review", "reason": "Corpus-linguistic resource of German lyrics for empirical language research; no model"}
+{"paper_id": "2020.lrec-1.107", "source": "resource_rule_review", "reason": "Diachronic cognate frequency dataset for historical language study; no model"}
+{"paper_id": "2020.lrec-1.122", "source": "resource_rule_review", "reason": "Searchable historical music newspaper archive for scholars; no model"}
+{"paper_id": "2020.lrec-1.161", "source": "resource_rule_review", "reason": "Corpus-linguistic study of Dutch fact-checks; no model, not NLP resource"}
+{"paper_id": "2020.lrec-1.24", "source": "resource_rule_review", "reason": "EEG recordings corpus; physiological resource, no model"}
+{"paper_id": "2020.lrec-1.290", "source": "resource_rule_review", "reason": "Historical propaganda corpus for discourse research; no model"}
+{"paper_id": "2020.lrec-1.292", "source": "resource_rule_review", "reason": "Eye-tracking dataset; physiological recordings, no model"}
+{"paper_id": "2020.lrec-1.323", "source": "resource_rule_review", "reason": "Fieldwork documentation, community booklet and school lexicon; not for NLP"}
+{"paper_id": "2020.lrec-1.355", "source": "resource_rule_review", "reason": "Spoken Cantonese corpus for phonology and semantics study; no model"}
+{"paper_id": "2020.lrec-1.402", "source": "resource_rule_review", "reason": "Romanian corpus explicitly built for linguistic studies; no model"}
+{"paper_id": "2020.lrec-1.498", "source": "resource_rule_review", "reason": "Subtitle corpus for subtitling and accessibility studies; no model"}
+{"paper_id": "2020.lrec-1.507", "source": "resource_rule_review", "reason": "Code-switching corpus built for sociolinguistic study; no model"}
+{"paper_id": "2020.lrec-1.510", "source": "resource_rule_review", "reason": "Web corpus explicitly not for NLP; discourse research"}
+{"paper_id": "2020.lrec-1.532", "source": "resource_rule_review", "reason": "Gesture and posture annotation for communication analysis; no model"}
+{"paper_id": "2020.lrec-1.59", "source": "resource_rule_review", "reason": "Conversation corpus for smiling and humor behaviour study; no model"}
+{"paper_id": "2020.lrec-1.644", "source": "resource_rule_review", "reason": "Diachronic Bible corpus for contrastive linguistic study; no model"}
+{"paper_id": "2020.lrec-1.657", "source": "resource_rule_review", "reason": "Speech rhythm corpus for phonetic study; no model"}
+{"paper_id": "2020.lrec-1.79", "source": "resource_rule_review", "reason": "Corpus for studying common ground and smiles in interaction; no model"}
+{"paper_id": "2020.lrec-1.807", "source": "resource_rule_review", "reason": "Speech corpus for phonetic entrainment research; no model"}
+{"paper_id": "2020.lrec-1.886", "source": "resource_rule_review", "reason": "Lemmatised Middle English corpora for historical syntax study; no model"}
+{"paper_id": "2020.lrec-1.96", "source": "resource_rule_review", "reason": "Historical treebank built for syntax studies of Middle Low German; no model"}
+{"paper_id": "2020.lt4hala-1.5", "source": "resource_rule_review", "reason": "Historical phonology rule tool and Latin-French reflex data; linguistic study"}
+{"paper_id": "2020.parlaclarin-1.12", "source": "resource_rule_review", "reason": "Political science study of migration debates via topic modelling; no LM"}
+{"paper_id": "2020.signlang-1.13", "source": "resource_rule_review", "reason": "Sign elicitation tool for human dictionary and corpus; no model"}
+{"paper_id": "2020.signlang-1.32", "source": "resource_rule_review", "reason": "Sign language video corpus for linguistic research and teaching; no model"}
+{"paper_id": "W7225194368", "source": "resource_rule_review", "reason": "Articulatory physiological recordings for phonetic research; no model"}
+{"paper_id": "W4402111263", "source": "resource_rule_review", "reason": "Mandible movement corpus for phonetic study; physiological recordings, no model"}
+{"paper_id": "W4402112116", "source": "resource_rule_review", "reason": "Child L2 speech database for acquisition study; error analysis, no model"}
+{"paper_id": "W4392903821", "source": "resource_rule_review", "reason": "Lombard effect phonetic study corpus; no model"}
+{"paper_id": "W4372346131", "source": "resource_rule_review", "reason": "EEG recordings database for brain-computer interfaces; brain data"}
+{"paper_id": "W4372346371", "source": "resource_rule_review", "reason": "EEG brain-feature study of intent; no language model"}
+{"paper_id": "W4372347118", "source": "resource_rule_review", "reason": "Intelligibility test dataset for perception research; no model"}

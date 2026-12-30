@@ -1,0 +1,50 @@
+{"paper_id": "2025.clrel-1.7", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.coling-main.236", "keep": true, "reason": "Trains, probes or evaluates language models"}
+{"paper_id": "2025.coling-main.414", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.comedi-1.15", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.dnd-16.2", "keep": true, "reason": "unsure: dialogue-act annotated corpus, mostly theoretical study"}
+{"paper_id": "2025.indonlp-1.7", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.loreslm-1.29", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.nakbanlp-1.13", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.nakbanlp-1.6", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2025.wacl-1.7", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2412.17562", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2412.13146", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2412.15259", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2412.10870", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2412.03334", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.101", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.103", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.108", "keep": true, "reason": "unsure: annotated stereotype corpus, detection-oriented"}
+{"paper_id": "2024.clicit-1.21", "keep": true, "reason": "unsure: news corpus for framing analysis at CL venue"}
+{"paper_id": "2024.clicit-1.23", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.32", "keep": false, "reason": "Diachronic pragmatics corpus for linguistic study; no model or NLP aim"}
+{"paper_id": "2024.clicit-1.38", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.4", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.51", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.70", "keep": true, "reason": "Trains, probes or evaluates language models"}
+{"paper_id": "2024.clicit-1.74", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.clicit-1.87", "keep": true, "reason": "Trains, probes or evaluates language models"}
+{"paper_id": "2024.icon-1.10", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.icon-1.37", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.icon-1.41", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.icon-1.62", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.icon-1.8", "keep": false, "reason": "Spoken Hindi annotation for linguistic hypothesis testing, not NLP; no model"}
+{"paper_id": "2024.nejlt-1.4", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.tlt-1.4", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2411.19668", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2412.00230", "keep": true, "reason": "Survey or position paper on NLP/LMs for the language"}
+{"paper_id": "2411.17181", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2411.13409", "keep": true, "reason": "Survey or position paper on NLP/LMs for the language"}
+{"paper_id": "2411.12865", "keep": true, "reason": "Sign language dataset with baseline translation software"}
+{"paper_id": "2411.10955", "keep": true, "reason": "unsure: comparable social media corpus, purpose not stated"}
+{"paper_id": "2411.10724", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2411.08347", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2411.06554", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2411.05503", "keep": true, "reason": "Survey or position paper on NLP/LMs for the language"}
+{"paper_id": "2411.05085", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2411.03895", "keep": true, "reason": "Trains, probes or evaluates language models"}
+{"paper_id": "2024.conll-1.35", "keep": true, "reason": "Trains, probes or evaluates language models"}
+{"paper_id": "2024.emnlp-main.1026", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.emnlp-main.1041", "keep": true, "reason": "Builds NLP/speech dataset or resource for computational processing"}
+{"paper_id": "2024.emnlp-main.34", "keep": true, "reason": "Trains, probes or evaluates language models"}

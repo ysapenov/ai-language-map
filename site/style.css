@@ -47,3 +47,9 @@ table.small { border-collapse:collapse; font-size:13px; margin:8px 0; } table.sm
 .hero { margin:4px 0 12px; } .hero .title { font-size:26px; margin:0 0 4px; line-height:1.2; }
 .hero .subtitle { margin:0; font-size:15px; color:var(--muted); max-width:760px; line-height:1.4; }
 p.small { font-size:12px; margin:-6px 0 8px; }
+
+.slicer { gap:8px; align-items:center; }
+.chip { font:inherit; font-size:13px; padding:4px 12px; border-radius:999px; border:1px solid #c8c8c8; background:#fff; color:inherit; cursor:pointer; }
+.chip:hover { border-color:#888; }
+.chip[aria-pressed="true"] { background:#1f3b57; border-color:#1f3b57; color:#fff; }
+.chip:focus-visible { outline:2px solid #1f6fb2; outline-offset:2px; }

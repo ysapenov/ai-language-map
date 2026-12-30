@@ -1,0 +1,50 @@
+{"paper_id": "W7225202268", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4417119521", "keep": true, "reason": "Trains singing voice synthesis model with LLM lyrics; unsure, singing"}
+{"paper_id": "W7155100022", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4415432665", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4415432879", "keep": true, "reason": "Analyses self-supervised speech model representations"}
+{"paper_id": "W4415432928", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4415433149", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4415433248", "keep": true, "reason": "Reading-error dataset; tests automatic phone recognizer; unsure"}
+{"paper_id": "W4415433357", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4415433481", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4408346018", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4408352988", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4408353753", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4408354108", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4408354624", "keep": true, "reason": "Handwriting recognition model and dataset; unsure, OCR rather than language"}
+{"paper_id": "W4408355111", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4408355595", "keep": true, "reason": "Audio/text-driven cued speech gesture generation model and dataset; unsure"}
+{"paper_id": "W4408355944", "keep": true, "reason": "Scene text recognition with Uyghur dataset; unsure, OCR task"}
+{"paper_id": "W4402111253", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4402111263", "keep": false, "reason": "Mandible movement corpus for phonetic study; physiological recordings, no model"}
+{"paper_id": "W4402112096", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4402112116", "keep": false, "reason": "Child L2 speech database for acquisition study; error analysis, no model"}
+{"paper_id": "W4392903821", "keep": false, "reason": "Lombard effect phonetic study corpus; no model"}
+{"paper_id": "W4392904243", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4392909474", "keep": true, "reason": "Historical Mongolian word-spotting dataset and model; unsure, document images"}
+{"paper_id": "W4392909558", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385807460", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385807464", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385822258", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385822270", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385822480", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385822617", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385822726", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385822744", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385823030", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385823273", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385823420", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4385823507", "keep": true, "reason": "Analyses self-supervised speech model representations"}
+{"paper_id": "W4391828777", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4372317224", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4372346131", "keep": false, "reason": "EEG recordings database for brain-computer interfaces; brain data"}
+{"paper_id": "W4372346371", "keep": false, "reason": "EEG brain-feature study of intent; no language model"}
+{"paper_id": "W4372347118", "keep": false, "reason": "Intelligibility test dataset for perception research; no model"}
+{"paper_id": "W4296068757", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4296068791", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4296068806", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4296068807", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4296069322", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4297841341", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}
+{"paper_id": "W4297841387", "keep": true, "reason": "Builds speech/text dataset for speech or NLP technology"}

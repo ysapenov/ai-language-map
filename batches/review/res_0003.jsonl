@@ -1,0 +1,50 @@
+{"paper_id": "2026.mrl-1.9", "keep": true, "reason": "Hindi noun dataset with neural classifiers; mainly linguistic study; unsure."}
+{"paper_id": "2026.nlp4pi-1.32", "keep": true, "reason": "Classifiers on German song lyrics; computational text analysis."}
+{"paper_id": "2026.stil-1.12", "keep": true, "reason": "Brazilian Portuguese tweet treebank."}
+{"paper_id": "2026.stil-1.17", "keep": true, "reason": "UD and PARSEME annotated corpus for NLP."}
+{"paper_id": "2026.stil-1.24", "keep": true, "reason": "Brazilian Portuguese UMR-annotated dataset."}
+{"paper_id": "2026.stil-1.9", "keep": true, "reason": "BERT-based semantic change on Portuguese discourse."}
+{"paper_id": "2026.wac-1.11", "keep": true, "reason": "Analyses Finnish LLM pretraining corpus filtering."}
+{"paper_id": "2026.wac-1.14", "keep": true, "reason": "Analyses transformer register classifiers."}
+{"paper_id": "2026.wac-1.15", "keep": true, "reason": "Language identification audit of web corpora."}
+{"paper_id": "2026.wac-1.20", "keep": true, "reason": "Audit of web corpora and LID for Muskogean languages."}
+{"paper_id": "2026.winlp-main.12", "keep": true, "reason": "Multilingual E5 embeddings analysed for semantic IDs."}
+{"paper_id": "2026.wmt-main.192", "keep": true, "reason": "Chakma FLORES+ MT evaluation dataset."}
+{"paper_id": "2026.wslp-1.1", "keep": true, "reason": "Sign language processing workshop overview."}
+{"paper_id": "2026.wslp-1.15", "keep": true, "reason": "Russian fingerspelling dataset with recognition baseline."}
+{"paper_id": "2026.wslp-1.18", "keep": true, "reason": "Sign handshape recognition models including SHuBERT."}
+{"paper_id": "2026.wslp-1.20", "keep": true, "reason": "Russian fingerspelling dataset with neural baselines."}
+{"paper_id": "2610.01150", "keep": true, "reason": "Bangla dialect identification dataset."}
+{"paper_id": "2610.00402", "keep": true, "reason": "Multimodal meme analysis with text perplexity features; unsure."}
+{"paper_id": "2609.37755", "keep": true, "reason": "Greek papyri HTR tolerance with classification models."}
+{"paper_id": "2609.34152", "keep": true, "reason": "LaBSE and mBERT language distance measurement."}
+{"paper_id": "2609.38219", "keep": true, "reason": "Tamazight speech dataset for speech technology."}
+{"paper_id": "2609.32234", "keep": true, "reason": "Kinyarwanda urgency corpus for classifier building."}
+{"paper_id": "2609.30974", "keep": true, "reason": "Lexical semantic change modelling on DWUG."}
+{"paper_id": "2609.31553", "keep": true, "reason": "Mexican Spanish hate speech video dataset."}
+{"paper_id": "2609.30075", "keep": true, "reason": "Self-supervised speech representations for pronunciation analysis."}
+{"paper_id": "2609.27558", "keep": true, "reason": "Automatically parsed Thai corpus; machine-readable NLP resource."}
+{"paper_id": "2609.18529", "keep": true, "reason": "English-Syriac parallel corpus and SMT."}
+{"paper_id": "2609.14967", "keep": true, "reason": "Quranic orthography mapping for Arabic NLP tools."}
+{"paper_id": "2609.14542", "keep": true, "reason": "Persian read-speech corpus for ASR."}
+{"paper_id": "2609.12960", "keep": true, "reason": "Sanskrit tokenization cost under LLM tokenizers."}
+{"paper_id": "2609.05022", "keep": true, "reason": "Irish tokenization resources and tokenizer evaluation."}
+{"paper_id": "2026.latell-1.1", "keep": true, "reason": "Kazakh-Russian corpus for low-resource NLP and tokenization."}
+{"paper_id": "2026.latell-1.12", "keep": true, "reason": "Valencian corpus for language modelling."}
+{"paper_id": "2026.latell-1.4", "keep": true, "reason": "Tarifit UD treebank."}
+{"paper_id": "2026.latell-1.46", "keep": true, "reason": "Arabic multimodal pretraining corpus pipeline."}
+{"paper_id": "2609.00802", "keep": true, "reason": "Multiparty dialogue corpus for human-agent interaction research."}
+{"paper_id": "2608.26921", "keep": true, "reason": "Arabic manuscript HTR dataset with baselines."}
+{"paper_id": "2608.24698", "keep": true, "reason": "Survey of Persian NLP annotation resources."}
+{"paper_id": "2608.23120", "keep": true, "reason": "English-Pnar parallel corpus and SMT."}
+{"paper_id": "2608.23421", "keep": true, "reason": "Bibliometric survey of Arabic NLP."}
+{"paper_id": "2608.23645", "keep": true, "reason": "Urdu BERT contextual embedding probing."}
+{"paper_id": "2608.22071", "keep": true, "reason": "Turkish turn-taking corpus for dialog systems."}
+{"paper_id": "2609.22125", "keep": true, "reason": "Tokenizer fix for Brahmic scripts."}
+{"paper_id": "2608.15080", "keep": true, "reason": "Byte-level LM compression for MT."}
+{"paper_id": "2608.12278", "keep": true, "reason": "Position paper on Bengali AI infrastructure."}
+{"paper_id": "2608.10688", "keep": true, "reason": "Eye-tracking features used to train keyphrase extraction models."}
+{"paper_id": "2608.09046", "keep": true, "reason": "Tokenizer cost audit across languages."}
+{"paper_id": "2608.04186", "keep": true, "reason": "LLM-based Tajik dictionary framework."}
+{"paper_id": "2608.01935", "keep": true, "reason": "Ancient Greek macronizer with character transformer."}
+{"paper_id": "2608.18138", "keep": true, "reason": "Survey of Portuguese language models."}

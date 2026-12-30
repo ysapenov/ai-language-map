@@ -81,3 +81,9 @@ See the README. Fact table `fact_paper_language` at paper × language × categor
 ## Papers per million speakers
 
 The map's second view divides a country's paper count by the estimated number of speakers of its state language worldwide (LinguaMeta `estimated_number_of_speakers`, in millions). It measures research relative to the size of the language community. Languages with very few speakers would get high values from one or two papers (Manx: 2 papers, 1,176 per million), so the rate is shown only for languages with at least 10 papers (owner's rule, Dec 30, 2026); the others are grey in this view and blank in the CSV. Languages without a speaker estimate are shown grey in this view.
+
+## Resources without a model (owner's rule, Dec 30, 2026)
+
+A paper that builds a resource but trains or evaluates no language model counts only if the resource is made for processing text or speech by computers (corpus, dataset, benchmark, lexicon, treebank, speech dataset for NLP or speech technology). Databases for linguistic or historical study, brain, eye-tracking or other physiological recordings, psycholinguistic norms and teaching materials do not count. All 2,474 in-scope papers whose only categories were dataset, analysis or survey and that use no generative LLM were re-checked from their abstracts against this rule (`batches/review/`); 136 were removed (3 by the owner, 133 by the check), listed in `batches/exclusions/resource_rule.jsonl`. Sign-language papers stay off the map; how to show them is an open question.
+
+The same change fixed a bug: papers that Claude had judged out of scope still reached the map through the keyword dictionary. Every paper Claude has judged is now kept off the dictionary fallback (table `claude_tagged`).

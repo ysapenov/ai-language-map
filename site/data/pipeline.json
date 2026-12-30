@@ -37,7 +37,11 @@
   "wide_done": 5643,
   "wide_selected": 7077
  },
- "on_map": 15734,
+ "resource_rule": {
+  "reviewed": 2474,
+  "removed": 136
+ },
+ "on_map": 15609,
  "eval": {
   "abstract": {
    "lang_p": 0.99,

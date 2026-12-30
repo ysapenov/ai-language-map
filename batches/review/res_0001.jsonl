@@ -1,0 +1,50 @@
+{"paper_id": "2608.18268", "keep": true, "reason": "Automated political text analysis of German media; computational text processing."}
+{"paper_id": "2608.13695", "keep": true, "reason": "Audit of LLM safety datasets for Hausa, Swahili, French."}
+{"paper_id": "2607.20385", "keep": true, "reason": "Persian OCR dataset made for text recognition by computers."}
+{"paper_id": "2607.14683", "keep": true, "reason": "Multimodal dataset with Chinese dialogue for emotion recognition models."}
+{"paper_id": "2605.29765", "keep": true, "reason": "ASR and BERTopic pipeline; German news corpus released."}
+{"paper_id": "2602.05406", "keep": true, "reason": "Akan impaired-speech corpus for disordered speech recognition."}
+{"paper_id": "2601.18694", "keep": true, "reason": "Nepali voice cloning; trains Tacotron2 TTS on new datasets."}
+{"paper_id": "2512.21694", "keep": true, "reason": "Bengali handwriting generation model and dataset; text processing; unsure."}
+{"paper_id": "2512.19899", "keep": true, "reason": "Spanish cyberbullying corpus used to train a CNN classifier."}
+{"paper_id": "2507.22956", "keep": true, "reason": "Keystroke dataset for detecting LLM-assisted Korean writing; unsure."}
+{"paper_id": "2507.00038", "keep": true, "reason": "Data reduction evaluated with Chinese NLP models."}
+{"paper_id": "2507.01024", "keep": true, "reason": "Kinyarwanda speech command corpus and model."}
+{"paper_id": "2506.06334", "keep": true, "reason": "Headline recommender on French news text; text modelling."}
+{"paper_id": "2505.10885", "keep": true, "reason": "Bengali deepfake speech dataset built with TTS models."}
+{"paper_id": "2505.02154", "keep": true, "reason": "Interprets neural retrieval models on Spanish and Chinese data."}
+{"paper_id": "2504.00754", "keep": true, "reason": "Uses a language model as discriminator for feature labels."}
+{"paper_id": "2411.05043", "keep": true, "reason": "Thai subtitle text-recognition dataset for OCR."}
+{"paper_id": "2409.19474", "keep": true, "reason": "Bias evaluation of CLIP adapted to Portuguese."}
+{"paper_id": "2407.08417", "keep": true, "reason": "BERTopic with sentence embeddings; German fake news dataset."}
+{"paper_id": "2404.15168", "keep": true, "reason": "Bengali speech dataset and neural classifier for speech technology."}
+{"paper_id": "2403.09753", "keep": true, "reason": "Spoken-number benchmark for speech recognition models."}
+{"paper_id": "2312.02781", "keep": true, "reason": "Speech-driven animation using speech recognition features; Chinese dataset."}
+{"paper_id": "2307.09688", "keep": true, "reason": "Multilingual shopping dataset with text generation task."}
+{"paper_id": "2307.05501", "keep": true, "reason": "Russian NLP voice assistant system."}
+{"paper_id": "2306.15782", "keep": true, "reason": "Urdu OCR model and text-recognition datasets."}
+{"paper_id": "2211.09956", "keep": true, "reason": "Persian speech database fixed with ASR and language models."}
+{"paper_id": "2211.05180", "keep": true, "reason": "Romanian authorship attribution dataset with ML classifiers."}
+{"paper_id": "2211.03612", "keep": true, "reason": "Chinese knowledge graph of hypernym relations for NLP."}
+{"paper_id": "2209.12573", "keep": true, "reason": "Fake speech detection model and new speech datasets."}
+{"paper_id": "2209.10848", "keep": true, "reason": "Mongolian TTS dataset with neural baseline."}
+{"paper_id": "2206.06588", "keep": true, "reason": "Product search query dataset with relevance labels and baselines."}
+{"paper_id": "2205.00916", "keep": true, "reason": "Mandarin speech-animation dataset; adapts trained speech recognition model."}
+{"paper_id": "2112.14678", "keep": true, "reason": "Arabic multi-dialect ASR corpus and acoustic model."}
+{"paper_id": "2107.01091", "keep": true, "reason": "Crowdsourced transcription benchmark datasets for speech recognition."}
+{"paper_id": "2102.07539", "keep": true, "reason": "English-Oromo parallel corpus for neural MT."}
+{"paper_id": "2101.05626", "keep": true, "reason": "Arabic misinformation tweet dataset with embeddings and classifiers."}
+{"paper_id": "2010.14108", "keep": true, "reason": "Chinese query-based summarization dataset with baselines."}
+{"paper_id": "2006.06434", "keep": true, "reason": "Chinese text-to-SQL dataset and models."}
+{"paper_id": "2004.09607", "keep": true, "reason": "Vietnamese TTS data processing; end-to-end TTS trained."}
+{"paper_id": "2612.42015", "keep": true, "reason": "Urdu SMS spam corpus with neural baselines."}
+{"paper_id": "2612.41323", "keep": true, "reason": "Italian clinical notes corpus for clinical NLP and LM adaptation."}
+{"paper_id": "2612.32580", "keep": true, "reason": "Probes frozen transformers on English and Russian text."}
+{"paper_id": "2612.30698", "keep": true, "reason": "Hindi word-order benchmark for representation models."}
+{"paper_id": "2612.20018", "keep": true, "reason": "Khmer sign language recognition with transformer transfer learning."}
+{"paper_id": "2026.iwclul-1.16", "keep": true, "reason": "Keyboard layouts and predictive-text dictionaries; covered resource type."}
+{"paper_id": "2026.iwclul-1.18", "keep": true, "reason": "Manually annotated POS/morphology poetry corpus; partly literary study; unsure."}
+{"paper_id": "2026.iwclul-1.19", "keep": false, "reason": "Literary novel corpus for searchable statistical literary analysis; no model."}
+{"paper_id": "2026.iwclul-1.5", "keep": true, "reason": "Erzya/Moksha corpus with FST analyser and UD annotation."}
+{"paper_id": "2612.01863", "keep": true, "reason": "Russian topic-model dataset with LLM annotation."}
+{"paper_id": "2611.20868", "keep": true, "reason": "Annotated Dutch judicial decisions dataset for NLP classification."}

@@ -1,0 +1,50 @@
+{"paper_id": "2022.lrec-1.539", "keep": false, "reason": "Spoken corpora for sociolinguistic variation study; no model"}
+{"paper_id": "2022.lrec-1.541", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.544", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.546", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.548", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.553", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.559", "keep": false, "reason": "Corpus built to test pragmatic theory; linguistic study, no model"}
+{"paper_id": "2022.lrec-1.570", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.571", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.572", "keep": false, "reason": "Poetry platform for literary/prosody scholarship; not NLP resource"}
+{"paper_id": "2022.lrec-1.578", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.585", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.588", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.590", "keep": false, "reason": "Bilingual stories corpus for language contact research; no model"}
+{"paper_id": "2022.lrec-1.594", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.596", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.598", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.599", "keep": false, "reason": "Conversation corpus for studying social behaviour; no model or NLP purpose"}
+{"paper_id": "2022.lrec-1.602", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.603", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.604", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.606", "keep": true, "reason": "unsure: metaphor-annotated corpus, could serve metaphor detection"}
+{"paper_id": "2022.lrec-1.607", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.613", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.615", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.621", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.622", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.627", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.64", "keep": true, "reason": "unsure: emotion-annotated French corpus related to NLP emotion work"}
+{"paper_id": "2022.lrec-1.65", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.659", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.685", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.694", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.705", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.708", "keep": true, "reason": "unsure: HTR dataset and model for Greek manuscripts"}
+{"paper_id": "2022.lrec-1.715", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.716", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.722", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.727", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.73", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.734", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.737", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.74", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.759", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.76", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.767", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.77", "keep": true, "reason": "unsure: annotated learner corpus with error tags"}
+{"paper_id": "2022.lrec-1.777", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.78", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
+{"paper_id": "2022.lrec-1.784", "keep": true, "reason": "Trains/evaluates a model or builds NLP/speech resource"}
